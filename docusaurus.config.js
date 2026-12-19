@@ -48,7 +48,7 @@ const config = {
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
       navbar: {
         title: 'Membership Support',
-        logo: { alt: 'Appia Foundation', src: ICON_WHITE, href: SITE, target: '_self' },
+        logo: { alt: 'Appia Membership Support home', src: ICON_WHITE },
         items: [
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
           { to: '/docs/executive-director', label: 'Executive Director', position: 'left' },
