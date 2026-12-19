@@ -124,3 +124,20 @@ table { display: table; width: 100%; }
 .theme-doc-sidebar-container .menu__link--active { font-weight: 700; border-left: 3px solid var(--appia-teal); }
 .theme-doc-sidebar-container .menu__list-item-collapsible .menu__link { font-weight: 600; }
 article .badge, .markdown strong { letter-spacing: 0; }
+
+/* Copy buttons under each email template */
+.email-copy-bar { display: flex; gap: 0.6rem; margin: 1rem 0 0.5rem; flex-wrap: wrap; }
+.email-copy-btn {
+  cursor: pointer;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--appia-teal);
+  background: transparent;
+  color: var(--appia-teal);
+  font-weight: 700;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+.email-copy-btn:hover { background: var(--appia-teal); color: #fff; }
+.email-copy-primary { background: var(--appia-teal); color: #fff; }
+.email-copy-primary:hover { background: #468780; }
