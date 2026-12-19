@@ -93,3 +93,14 @@
 :global([data-theme='dark']) .navy { --accent: #8fb0e3; }
 .icon { font-size: 1.8rem; line-height: 1; }
 .cta { margin-top: auto; padding-top: 0.5rem; font-weight: 600; color: var(--ifm-color-primary); }
+
+.textButton {
+  color: #ffffff !important;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  text-decoration: none !important;
+}
+.textButton:hover { text-decoration: underline !important; }
+.sectionCard { border-radius: 14px; border-width: 1px; }
+.sectionCard h3 { font-size: 1.35rem; }

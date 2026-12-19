@@ -17,12 +17,15 @@ const SITUATIONS = [
   { icon: '✉️', accent: 'blue', title: 'I need an email template', cta: 'Copy and send, with To/Cc', to: '/docs/emails' },
 ];
 
-const RESOURCES = [
-  { step: 'Who does what', title: 'Roles and responsibilities', description: 'One owner at every step.', to: '/docs/process/roles' },
-  { step: 'The detail', title: 'Process overview', description: 'Each stage in full, with service levels.', to: '/docs/process/overview' },
-  { step: 'Copy and send', title: 'Email templates', description: 'Boilerplate emails and who to copy on each.', to: '/docs/emails' },
-  { step: 'Reference', title: 'Levels and fees', description: 'Steering, General and Contributor membership.', to: '/docs/reference/membership-levels' },
-  { step: 'Reference', title: 'FAQ', description: 'Standard answers to common questions.', to: '/docs/reference/faq' },
+const SECTIONS = [
+  { title: 'Getting started', description: 'Who is involved, how the guide works and where to begin.', to: '/docs/getting-started' },
+  { title: 'Process overview', description: 'The whole journey from first enquiry to onboarded member, with service levels.', to: '/docs/process/overview' },
+  { title: 'Roles and responsibilities', description: 'Who owns each step: Executive Director, LF project lead, membership ops, Chair.', to: '/docs/process/roles' },
+  { title: 'Email templates', description: 'Boilerplate emails for prospects, agreements and onboarding, with To/Cc rules.', to: '/docs/emails' },
+  { title: 'Levels and fees', description: 'Steering, General and Contributor membership, and the non-negotiable agreement.', to: '/docs/reference/membership-levels' },
+  { title: 'FAQ', description: 'Standard answers to the questions applicants ask most.', to: '/docs/reference/faq' },
+  { title: 'Tracker', description: 'What to record for every prospect and application.', to: '/docs/reference/tracker' },
+  { title: 'Links', description: 'AutoJoin, DocuSign, registration form, GitHub and Drive in one place.', to: '/docs/reference/links' },
 ];
 
 function HomepageHeader() {
@@ -34,19 +37,16 @@ function HomepageHeader() {
           Membership Support
         </Heading>
         <p className="hero__subtitle">
-          How an organisation joins the Appia Foundation, from first enquiry to
-          onboarded member: the steps, who owns each one, and the emails to use.
+          Everything needed to bring a new organisation into the Appia Foundation:
+          the steps, who owns each one, the emails to send and the answers to common questions.
         </p>
         <div className={styles.buttons}>
-          <a className="button button--secondary button--lg" href="#how-joining-works">
+          <Link className="button button--secondary button--lg" to="/docs/getting-started">
+            Start here
+          </Link>
+          <a className={styles.textButton} href="#how-joining-works">
             See the steps
           </a>
-          <Link
-            className="button button--outline button--lg"
-            style={{color: '#ffffff', borderColor: '#ffffff'}}
-            to="/docs/emails">
-            Email templates
-          </Link>
         </div>
       </div>
     </header>
@@ -81,7 +81,6 @@ function Cards({title, items}) {
         <div className={styles.sectionGrid}>
           {items.map((item) => (
             <Link key={item.to} className={styles.sectionCard} to={item.to}>
-              <span className={styles.step}>{item.step}</span>
               <Heading as="h3">{item.title}</Heading>
               <p>{item.description}</p>
             </Link>
@@ -99,9 +98,10 @@ export default function Home() {
       description="How an organisation joins the Appia Foundation: process, roles, email templates and reference.">
       <HomepageHeader />
       <main>
+        <Cards title="Guide sections" items={SECTIONS} />
         <Situations />
         <JoiningFlow />
-        <Cards title="Tools and reference" items={RESOURCES} />
+        
       </main>
     </Layout>
   );
