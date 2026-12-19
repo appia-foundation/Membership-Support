@@ -9,8 +9,8 @@ title: Links and Tools
 | --- | --- |
 | Appia Foundation website | https://appiafoundation.org/ |
 | Join page | https://appiafoundation.org/join/ |
-| Online application (AutoJoin) | https://join.appiafoundation.org/ |
-| Linux Foundation enrolment link for Appia | https://enrollment.lfx.linuxfoundation.org/?project=appia-fund |
+| Online application (AutoJoin). **Use this link.** | https://join.appiafoundation.org/ |
+| Where the AutoJoin link redirects to (LFX Member Enrollment) | https://enrollment.lfx.linuxfoundation.org/?project=appia-fund |
 | LFX Member Enrollment documentation | https://docs.linuxfoundation.org/lfx/member-enrollment |
 | Membership Agreement Package | [Full text](../membership-agreement.md) and [PDF](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf) |
 | Appia governance and process guide | https://appia-foundation.github.io/governance_and_process/ |
@@ -20,7 +20,7 @@ title: Links and Tools
 | JDF Antitrust Policy | https://jointdevelopment.org/policies/antitrust-policy/ |
 | Trademark policy | https://jointdevelopment.org/policies/trademark-policy/ |
 
-Two application links are in use. **[TO CONFIRM which one to use everywhere.]** ([T4](open-questions.md#t4))
+The two application links are the same application: the AutoJoin link redirects to the LFX enrolment address (checked 19 December 2026). Use the AutoJoin link in emails and on the website.
 
 ## Mailboxes
 

@@ -23,7 +23,7 @@ Every item in this guide marked **TO CONFIRM**, with an identifier so other page
 | <span id="t1">T1</span> | Who validates an application? | LF project lead | LF project lead |
 | <span id="t2">T2</span> | Which is the single record: the tracker or HubSpot? | Tracker for the pipeline, checked weekly against HubSpot | LF project lead, LF membership ops |
 | <span id="t3">T3</span> | How is LF membership ops asked to send an agreement, and to which address? | One standard request ([A1](../emails/agreement-emails.md#a1-request-to-send-the-agreement)) | LF membership ops |
-| <span id="t4">T4</span> | Which application link do we use everywhere? | One link | LF project lead |
+| <span id="t4">T4</span> | Which application link do we use everywhere? | Resolved 19 December 2026: the AutoJoin link, https://join.appiafoundation.org/. It redirects to the LFX enrolment address, so both reach the same application. | LF project lead |
 | <span id="t5">T5</span> | Which registration form do we use? One has failed for several people. | One working form | LF project lead |
 | <span id="t6">T6</span> | How do new HubSpot registrations reach the LF project lead? | | LF membership ops |
 | <span id="t7">T7</span> | Who announces a new member to the Steering Committee? | Executive Director | Executive Director |

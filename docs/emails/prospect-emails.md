@@ -78,7 +78,7 @@ Thank you for your interest in the Appia Foundation. I'm [PL], the Linux Foundat
 **How joining works**
 
 1. **Review the Membership Agreement Package.** It is on our website: [link]. It sets out the terms and the three membership levels (Steering, General and Contributor), with their annual fees.
-2. **Apply online.** Use the online application here: [join link]. You will be asked for your organisation's details, the level you are joining at, and three contacts: an authorised signatory, a primary contact and a billing contact.
+2. **Apply online.** Use the online application here: https://join.appiafoundation.org/ You will be asked for your organisation's details, the level you are joining at, and three contacts: an authorised signatory, a primary contact and a billing contact.
 3. **We review your application and send the agreement.** Once we have validated your application, the agreement is sent to your authorised signatory by DocuSign.
 4. **You review and sign.** Your legal team may want to review it first. That is expected.
 5. **The Chair countersigns.** The Appia Steering Committee Chair countersigns for the Project, and the agreement is then in force.
@@ -111,7 +111,7 @@ Hi [Name],
 
 I wanted to check in on [Organisation]'s plans for joining the Appia Foundation. Is there anything we can help with, for example a call with your legal or procurement team, or more background for your internal discussions?
 
-When you are ready, the online application is here: [join link].
+When you are ready, the online application is here: https://join.appiafoundation.org/
 
 Kind regards,
 [PL]
