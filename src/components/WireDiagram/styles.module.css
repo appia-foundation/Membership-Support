@@ -50,9 +50,9 @@
   flex-direction: column;
   gap: 0.15rem;
   min-width: 280px;
-  max-width: 440px;
+  max-width: 520px;
   flex: 1 1 280px;
-  padding: 0.7rem 1rem 0.7rem 3rem;
+  padding: 0;
   border: 2px solid var(--w);
   border-radius: 8px;
   background: var(--ifm-background-surface-color);
@@ -83,3 +83,44 @@
   border-radius: 0 6px 6px 0;
 }
 .arrow { font-size: 1.4rem; line-height: 1.6rem; color: var(--ifm-color-emphasis-600); font-weight: 700; }
+
+.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.top .legend { margin: 0; }
+.expandAll {
+  cursor: pointer; font: inherit; font-weight: 700; font-size: 0.85rem;
+  padding: 0.3rem 0.9rem; border-radius: 999px;
+  border: 1px solid var(--ifm-color-emphasis-400); background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base);
+}
+.expandAll:hover { border-color: var(--ifm-color-primary); }
+.gear { display: inline-grid; place-items: center; width: 0.9rem; font-size: 0.85rem; }
+.head {
+  all: unset; box-sizing: border-box; cursor: pointer; width: 100%;
+  display: flex; align-items: center; gap: 0.75rem; padding: 0.7rem 1rem;
+}
+.head:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; border-radius: 6px; }
+.num { position: static; transform: none; flex: 0 0 auto; }
+.titleBlock { display: flex; flex-direction: column; gap: 0.15rem; flex: 1; }
+.chev { flex: 0 0 auto; transition: transform 0.15s ease; font-size: 1.1rem; }
+.chevOpen { transform: rotate(180deg); }
+.autoTag {
+  margin-left: 0.6rem; padding: 0 0.5rem; border-radius: 999px; font-size: 0.7rem; font-weight: 700;
+  background: color-mix(in srgb, var(--c-auto) 22%, transparent); color: var(--ifm-font-color-base);
+}
+.body { padding: 0.2rem 1rem 1rem 3.4rem; }
+.body ul { margin: 0.2rem 0 0.6rem; padding-left: 1.1rem; }
+.body li { margin-bottom: 0.3rem; line-height: 1.45; }
+.autoNote {
+  margin: 0 0 0.5rem; padding: 0.4rem 0.7rem; font-size: 0.85rem; font-weight: 600;
+  border-left: 3px solid var(--c-auto); background: color-mix(in srgb, var(--c-auto) 12%, transparent); border-radius: 0 6px 6px 0;
+}
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.linkBtn {
+  padding: 0.1rem 0.7rem; border-radius: 999px; font-size: 0.82rem; font-weight: 600;
+  border: 1px solid var(--w); color: var(--ifm-font-color-base) !important; text-decoration: none !important;
+}
+.linkBtn:hover { background: var(--w); color: #fff !important; }
+.boxOpen { box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12); }
+.done .head, .done .body { color: #fff; }
+:global([data-theme='dark']) .done .head, :global([data-theme='dark']) .done .body { color: #10172e; }
+.done .linkBtn { color: inherit !important; border-color: currentColor; }
+.done .autoTag { color: inherit; }

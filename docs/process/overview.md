@@ -11,6 +11,17 @@ This page shows the whole journey from first contact to an active member, with t
 
 <WireDiagram />
 
+## What is automated
+
+| Step | How it is automated |
+| --- | --- |
+| Online application (AutoJoin) | The submission is recorded automatically. HubSpot holds all registration submissions. |
+| Notification to the Project Team | An email goes to the Project Team mailbox as soon as an application is submitted. |
+| Chair countersignature | DocuSign sends the Chair an automatic reminder. |
+| Individual registration form | HubSpot holds all registration submissions. **[TO CONFIRM how new registrations reach the LF project lead.]** |
+
+Everything else is done by a person: validating the application, sending the agreement, check-ins, the onboarding and notification emails, and granting access. The check-ins and reminders are candidates for automation later.
+
 ## Stages, triggers and outputs
 
 | Stage | Trigger | Output | Handoff to |
