@@ -10,7 +10,8 @@ Content is written as a Docusaurus site, following the structure of the [SWI Gui
 
 | Path | Contents |
 | --- | --- |
-| `docs/getting-started.md` | Landing page: the process at a glance and the ground rules |
+| `src/pages/index.js` | Home page: hero and cards linking to each stage |
+| `docs/getting-started.md` | Process at a glance and the ground rules |
 | `docs/process/` | The end-to-end process, one page per stage, plus roles and responsibilities |
 | `docs/emails/` | Boilerplate emails with To/Cc rules |
 | `docs/reference/` | Membership levels and fees, FAQ, tracker fields, links |
@@ -30,6 +31,14 @@ The site is built with Docusaurus 3. Broken internal links fail the build.
 ## Publishing
 
 Every push to `main` builds the site and deploys it to GitHub Pages through `.github/workflows/deploy.yml`. In the repository settings, under Pages, set the source to **GitHub Actions**. The site is then at https://appia-foundation.github.io/Membership-Support/.
+
+## Look and feel
+
+The structure follows the OpenSTX documentation site (dark mode by default, gradient hero, card grid, structured footer, a draft banner on every page). Branding follows appiafoundation.org: the white horizontal Appia logo in the header, a "Become a Member" button, and the Joint Development Foundation line in the footer.
+
+All colours are set in one block at the top of `src/css/custom.css`. The logo and favicon are loaded from appiafoundation.org; to self-host them, save the files in `static/img/` and update the two constants at the top of `docusaurus.config.js`.
+
+The draft banner is added by `src/theme/DocItem/Content/index.js`. Delete that file's banner when the guide is approved.
 
 ## Conventions
 

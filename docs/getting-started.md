@@ -1,12 +1,7 @@
 ---
 sidebar_position: 1
 title: Getting Started
-slug: /
 ---
-
-:::caution Draft
-This guide is a working draft. Steps marked **[TO CONFIRM]** have not yet been agreed by the Appia Foundation and the Linux Foundation team.
-:::
 
 ## In short
 
