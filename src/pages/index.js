@@ -23,7 +23,7 @@ const SECTIONS = [
   { title: 'Process overview', description: 'The whole journey on one page. Click a step to see what to do.', to: '/docs/process/overview' },
   { title: 'Email templates', description: 'Ready-to-copy emails with To and Cc for every step.', to: '/docs/emails' },
   { title: 'Levels and fees', description: 'Steering, General and Contributor, and the payment terms.', to: '/docs/reference/membership-levels' },
-  { title: 'The agreement at a glance', description: 'What the Membership Agreement Package says, in plain terms.', to: '/docs/reference/agreement-package' },
+  { title: 'The agreement at a glance', description: 'A plain summary of the Membership Agreement Package, with the full text and PDF.', to: '/docs/reference/agreement-package' },
   { title: 'FAQ', description: 'Standard answers to the questions applicants ask.', to: '/docs/reference/faq' },
   { title: 'Open questions', description: 'Everything not yet agreed, with a proposed owner.', to: '/docs/reference/open-questions' },
 ];

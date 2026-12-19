@@ -31,7 +31,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 | # | Point |
 | --- | --- |
-| 1 | Where to read the Membership Agreement Package. **[TO CONFIRM: the package is not yet linked on the website.]** |
+| 1 | Where to read the [Membership Agreement Package](../reference/membership-agreement.md). **[TO CONFIRM: it is not yet linked from the Appia website.]** |
 | 2 | How to start: the online application, and what it asks for. |
 | 3 | The agreement is the same for every member and is signed as is. No changes, no side letters. |
 | 4 | What happens next: agreement by DocuSign, Chair countersigns, onboarding starts. |

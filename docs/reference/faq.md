@@ -17,7 +17,7 @@ No. It is the same for every member and is signed as is. Redlines, amendments an
 <details>
 <summary>Where can we read the agreement before applying?</summary>
 
-In the Membership Agreement Package: the Membership Agreement, Project Charter, Working Group Charter and Project Sponsorship Agreement. **[TO CONFIRM: the package is not yet linked on the website. Until it is, the LF project lead sends the current PDF.]** See [The agreement at a glance](agreement-package.md).
+In this guide: the [full text](membership-agreement.md), or the [PDF (27 pages)](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf). It contains the Membership Agreement, Project Charter, Working Group Charter and Project Sponsorship Agreement. It is not yet linked from the Appia website. **[TO CONFIRM which link the joining pack should use.]** For a summary, see [The agreement at a glance](agreement-package.md).
 
 </details>
 
