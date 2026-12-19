@@ -94,6 +94,8 @@ I'm pleased to let you know that [Organisation] has joined the Appia Foundation 
 Thanks,
 [ED]
 
+**Short form** (as used in recent announcements to a Steering Committee list): "I am pleased to announce that [Organisation] has joined [Appia] as a [level] member. The onboarding of their members is now underway." Sent by [PL] where the Executive Director is away. **[TO CONFIRM who sends it.]**
+
 ## O5. Marketing notification
 
 **From:** PL  **To:** Marketing team  **Cc:** ED
@@ -172,6 +174,57 @@ Thank you for letting us know about the change. We have updated our records as f
 - PR or marketing contact: [name]
 
 [If the primary contact has changed: The primary contact holds voting rights on behalf of [Organisation]. Please confirm in writing that [new name] is authorised to vote on your behalf.]
+
+Regards,
+[PL]
+
+## O9. Payment link expired or invoice query
+
+**From:** PL  **To:** Member project contact or billing contact  **Cc:** ED, MO
+**When:** A member says a payment link no longer works, or an invoice reminder has arrived. Drawn from emails already sent.
+
+**Subject:** Re: [Invoice reference]: [Organisation] membership
+
+Hi [Name],
+
+Thank you for letting us know. Secure payment links normally expire after 30 days. [I have asked the Linux Foundation finance team to send a new link / Here is a new secure link: [link]].
+
+[If they ask about access while the invoice is open: **[TO CONFIRM: whether access to meetings and repositories depends on payment. Do not answer until this is agreed. See the FAQ.]**]
+
+Regards,
+[PL]
+
+## O10. Adding a colleague, or a non-member joining a meeting
+
+**From:** PL  **To:** Member contact  **Cc:** ED
+**When:** A member asks to bring in an extra colleague or an outside expert. Drawn from emails already sent.
+
+**Subject:** Re: [Subject]
+
+Hi [Name],
+
+[If the person works for the member: The simplest route is to add them as part of your team. Please ask them to complete the registration form: [link], using their [Organisation] email address. All their contributions will be subject to the membership terms.]
+
+[If the person is an outside guest: That is fine. We need to tell the meeting attendees that a non-member will be joining and which company they are from. The Steering Committee's policy is that non-members can join [number] meetings before they need to become members. **[TO CONFIRM: confirm the current policy.]**]
+
+Regards,
+[PL]
+
+## O11. Upcoming in-person meeting for a new member
+
+**From:** PL  **To:** Member project contact  **Cc:** ED
+**When:** A new member should know about the next in-person meeting. Drawn from emails already sent.
+
+**Subject:** Appia in-person meeting: [city], [dates]
+
+Hi [Name],
+
+For your diary, the next in-person meeting is:
+
+- Dates: [dates]
+- Location: [venue and address]
+
+I will send the registration form at the start of [month] and make sure you are included in the notification. If [Organisation] will not be able to attend, I can still keep you updated on the schedule.
 
 Regards,
 [PL]

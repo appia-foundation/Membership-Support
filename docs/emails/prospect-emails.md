@@ -56,6 +56,8 @@ If it would help, I am happy to arrange a short call to go through the process. 
 Kind regards,
 [PL]
 
+**Extras that have been sent with the joining pack.** Recent emails have also attached the Governance Summary, the Launch White Paper, the Membership Tiers document and a one-page "internal support" note for the applicant to use inside their own organisation. **[TO CONFIRM: put the current versions on the website and link to them here, rather than attaching copies.]**
+
 ## P3. Follow-up after the joining pack
 
 **From:** PL  **To:** Prospect  **Cc:** ED, MO
@@ -93,4 +95,67 @@ Thank you for applying to join the Appia Foundation as a [level] member. We have
 **Please note:** organisations' internal legal reviews can take some time, so we will check in with you periodically. If anything is holding things up, tell us and we will help where we can.
 
 Kind regards,
+[PL]
+
+## P5. Offer a short call
+
+**From:** PL  **To:** Prospect  **Cc:** ED, MO
+**When:** After an introduction from the Executive Director, or when the Executive Director is away. Drawn from emails already sent.
+
+**Subject:** Re: [Existing thread subject]
+
+Hi [Name],
+
+[If the Executive Director is away: While [ED] is out of the office, ] we could arrange a short call to go through any questions you have about the membership process and how [Organisation] could take part.
+
+Let me know your availability and I will send an invitation. I am based in the UK (GMT), but I am happy to meet at a time that suits you. You can also pick a slot here: [booking link].
+
+Regards,
+[PL]
+
+## P6. Meeting information for a prospect
+
+**From:** PL  **To:** Prospect (or observer)  **Cc:** ED
+**When:** A prospect asks what the Foundation does day to day or which meetings to join. Drawn from emails already sent.
+
+**Subject:** Appia Foundation: upcoming meetings and how we work
+
+Hi [Name],
+
+Here is what is coming up and how the groups meet.
+
+**Next in-person meeting: [city], [dates]**
+
+- [Day and dates]: Steering Committee [time], Working Group [time]
+- [Day]: [session, for example "Steering Committee members only"], [time]
+- Registration: [link]
+- General information and recommended hotels: [link]
+
+**Task forces:** [list the current task forces]
+
+**Virtual meetings:** the Working Group meets [frequency]. Task forces and subgroups meet on varying schedules, usually [frequency].
+
+[If they are not yet a member: Non-members can join [number] meetings before they need to become members. **[TO CONFIRM: confirm the current Steering Committee policy and wording.]**]
+
+Please let me know if you have any questions.
+
+Regards,
+[PL]
+
+## P7. Holding reply: fault with the online application
+
+**From:** PL  **To:** Applicant  **Cc:** ED, MO
+**When:** An applicant reports that the form does not offer an option they need or does not work. Drawn from emails already sent.
+
+**Subject:** Re: [Applicant's subject]
+
+Hi [Name],
+
+Thank you for raising this. I am contacting the Linux Foundation IT team to look into it and will come back to you as soon as I can.
+
+[If the issue is the level or tier: The agreement has three levels (Steering, General and Contributor): [link]. I will confirm what is available to [Organisation] when I have an answer.]
+
+[After a few days with no fix: I am still looking into this and will update you by [date].]
+
+Regards,
 [PL]

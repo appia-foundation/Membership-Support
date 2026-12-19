@@ -55,6 +55,6 @@ Every applicant is told the same four things:
 
 ## Observers and early participation
 
-Prospective members sometimes ask to attend meetings before joining. Who may invite them, and on what terms, is not yet written down. **[TO CONFIRM]** Until it is, refer the request to the Executive Director and the Working Group Chair and say it is being arranged.
+Prospective members sometimes ask to attend meetings before joining. Who may invite them, and on what terms, is not yet written down. A recent email said the Steering Committee has a policy that non-members can join only 3 meetings before they must become members. **[TO CONFIRM against the ratified policy or approved minutes.]** Until it is confirmed, refer the request to the Executive Director and the Working Group Chair and say it is being arranged.
 
 </details>

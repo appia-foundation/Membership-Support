@@ -22,6 +22,8 @@ Hi [MO],
 
 Please send the Membership Agreement and the Project Sponsorship Agreement by DocuSign and reply here to confirm. I will update the tracker.
 
+**[TO CONFIRM]** Recent requests have been sent to the Joint Development Foundation support mailbox (support@jointdevelopment.org), addressed to the membership operations contact, in a short form: "Could you forward the Appia membership agreement to [Organisation] at the [level] level?" Confirm which address is the right route.
+
 Thanks,
 [PL]
 
@@ -128,3 +130,28 @@ Your Membership Agreement is now fully signed. Welcome to the Appia Foundation. 
 
 Kind regards,
 [PL]
+
+## A8. Non-membership agreement (Advisory Committee or other non-members)
+
+**From:** PL  **To:** Individual or organisation  **Cc:** ED
+**When:** Someone has been invited to the Advisory Committee, or to take part without joining as a member. The agreement is the Non-Member Agreement in Appendix C of the Charter. Drawn from an email already sent.
+
+**Subject:** [Committee name]: Non-Membership Agreement
+
+Hi [Name],
+
+[Steering Committee member's name], who represents [organisation] on our Steering Committee, has shared the news that you have been invited to join the [Committee name]. Congratulations and welcome.
+
+Before we form the group and meet, each incoming member needs to sign the attached Non-Membership Agreement. In short, it:
+
+- grants the project permission to receive, use and distribute any feedback or contributions you provide
+- confirms that you will keep non-public project drafts confidential and not share them with third parties
+
+Please read it in full, then sign it and return it to me so we can finish your onboarding. If you have any questions, I am happy to help.
+
+Welcome again to the committee.
+
+Regards,
+[PL]
+
+**After it is returned:** forward it to [ED] and the Steering Committee Chair, and record it in the tracker.

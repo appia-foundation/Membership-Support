@@ -28,7 +28,7 @@ title: Links and Tools
 
 | What | Notes |
 | --- | --- |
-| Registration form for individuals | Link in the marketing onboarding templates. **[TO CONFIRM]** A second form has also been used. Retire one. |
+| Registration form for individuals | Link in the marketing onboarding templates. **[TO CONFIRM]** A second form (a Google Form) has also been used. In November 2026 one applicant could not reach the first form (server not found) and was sent the second. Check the first link works, then retire one. |
 | Onboarding responses sheet | Shared Drive: Appia member onboarding |
 | Member onboarding email templates and tracker | Shared Drive: Marketing, Member Onboarding |
 | Project formation and hand-off checklist | Shared Drive |

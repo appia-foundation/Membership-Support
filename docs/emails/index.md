@@ -13,6 +13,7 @@ title: Email Rules and Index
 6. **Replace everything in [square brackets]** and delete any guidance notes before sending.
 7. **Use the website for documents.** Link to the Membership Agreement Package on the website instead of attaching different versions.
 8. **Never promise** a change to the agreement, a fee waiver, or a free tier.
+9. **Offer a call, and state the time zone.** Say where you are based and that you are flexible, or link to a booking page.
 
 ## Abbreviations used in the "Cc" lines
 
@@ -33,6 +34,9 @@ title: Email Rules and Index
 | P2 | Joining pack | PL | Prospect | ED, MO |
 | P3 | Follow-up after the joining pack | PL | Prospect | ED, MO |
 | P4 | Application received | PL | Applicant | ED, MO |
+| P5 | Offer a short call | PL | Prospect | ED, MO |
+| P6 | Meeting information for a prospect | PL | Prospect or observer | ED |
+| P7 | Holding reply: fault with the online application | PL | Applicant | ED, MO |
 
 ### Agreement
 
@@ -45,6 +49,7 @@ title: Email Rules and Index
 | A5 | Request to countersign | MO | Chair | ED, PL |
 | A6 | Chair reminder | PL | Chair | ED, MO |
 | A7 | Agreement fully executed | PL | Applicant | ED, MO |
+| A8 | Non-membership agreement | PL | Individual or organisation | ED |
 
 ### Onboarding
 
@@ -58,6 +63,9 @@ title: Email Rules and Index
 | O6 | Registration received and access confirmed | PL | Each participant | Project contact, ED |
 | O7 | 30-day check-in | ED | Member project contact | PL, MO |
 | O8 | Contact change confirmation | PL | Member project contact | ED, MO |
+| O9 | Payment link expired or invoice query | PL | Member project or billing contact | ED, MO |
+| O10 | Adding a colleague, or a non-member joining a meeting | PL | Member contact | ED |
+| O11 | Upcoming in-person meeting for a new member | PL | Member project contact | ED |
 
 :::note Existing marketing templates
 The marketing team already has onboarding emails, Q&A, social and press templates in the shared Drive. These pages are aligned with them. Where they overlap (O1 to O3, O6 to O8), use whichever is current and keep them in step.
