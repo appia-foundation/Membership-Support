@@ -19,7 +19,7 @@ The whole journey on one page. Click any box to see what to do and which email t
 | Chair countersignature | DocuSign sends the Chair an automatic reminder. |
 | Individual registration form | HubSpot holds all registration submissions. **[TO CONFIRM how new registrations reach the LF project lead.]** ([T6](../reference/open-questions.md#t6)) |
 
-Everything else is done by a person.
+Everything else is done by a person. For what could be automated next, see [Automation](../reference/automation.md).
 
 </details>
 

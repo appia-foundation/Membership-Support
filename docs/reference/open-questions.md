@@ -38,3 +38,5 @@ Every item in this guide marked **TO CONFIRM**, with an identifier so other page
 | <span id="w1">W1</span> | Remove the Non-Profit and University tier from the Join page | Still shown |
 | <span id="w2">W2</span> | Remove the drafting note on the Contributor tier | Still shown |
 | <span id="w3">W3</span> | Link the Join page to the Membership Agreement Package | Not linked. The [full text and PDF](../membership-agreement.md) are now in this guide. |
+
+Proposals to automate steps of the process are on the [Automation](automation.md) page.
