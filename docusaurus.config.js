@@ -3,8 +3,8 @@
 const SITE = 'https://appiafoundation.org';
 // Brand assets are loaded from the Appia Foundation website so they stay in step with it.
 // To self-host instead, save the files to static/img/ and change these to 'img/<file>'.
-const LOGO_WHITE = `${SITE}/wp-content/uploads/sites/6/2026/06/Appia-logo_horizontal-white.svg`;
-const ICON_COLOUR = `${SITE}/wp-content/uploads/sites/6/2026/06/cropped-Appia-logo_icon-color-270x270.png`;
+const LOGO_WHITE = 'img/Appia-logo_horizontal-white.svg';
+const ICON_COLOUR = 'img/Appia-logo_icon-color.svg';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {

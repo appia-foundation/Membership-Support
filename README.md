@@ -36,7 +36,7 @@ Every push to `main` builds the site and deploys it to GitHub Pages through `.gi
 
 The structure follows the OpenSTX documentation site (dark mode by default, gradient hero, card grid, structured footer, a draft banner on every page). Branding follows appiafoundation.org: the white horizontal Appia logo in the header, a "Become a Member" button, and the Joint Development Foundation line in the footer.
 
-All colours are set in one block at the top of `src/css/custom.css`. The logo and favicon are loaded from appiafoundation.org; to self-host them, save the files in `static/img/` and update the two constants at the top of `docusaurus.config.js`.
+All colours are set in one block at the top of `src/css/custom.css`. The official Appia logo files and the brand colours (sampled from them) are in `static/img/` and the top of `src/css/custom.css`.
 
 The draft banner is added by `src/theme/DocItem/Content/index.js`. Delete that file's banner when the guide is approved.
 

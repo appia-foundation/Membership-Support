@@ -1,39 +1,44 @@
 /**
  * Appia Foundation brand palette.
  *
- * TODO: replace the values in this block with the exact colours used on
- * https://appiafoundation.org/. Every colour on the site comes from these
- * variables, so this is the only place that needs to change.
+ * Sampled from the official logo files. Every colour on the site comes from
+ * these variables, so this is the only place that needs to change.
  */
 :root {
-  --appia-brand: #1f4e79;          /* primary brand colour: links, buttons, card accents */
-  --appia-brand-dark: #16385a;
-  --appia-brand-light: #2a6ea6;
-  --appia-hero-start: #0b1b2e;     /* hero and header gradient */
-  --appia-hero-mid: #123552;
-  --appia-hero-end: #1f4e79;
+  /* Brand colours sampled from the official Appia logo files */
+  --appia-navy: #25346c;
+  --appia-blue: #668dce;
+  --appia-teal: #549e98;
+  --appia-amber: #edb56b;
+
+  --appia-brand: var(--appia-navy);
+  --appia-brand-dark: #1b2750;
+  --appia-brand-light: var(--appia-blue);
+  --appia-hero-start: #151f42;
+  --appia-hero-mid: #25346c;
+  --appia-hero-end: #3f5ea3;
   --appia-on-dark: #ffffff;
-  --appia-on-dark-muted: #c7d6e6;
+  --appia-on-dark-muted: #d3dcf0;
 
   --ifm-color-primary: var(--appia-brand);
-  --ifm-color-primary-dark: #1c4670;
-  --ifm-color-primary-darker: #1b436c;
+  --ifm-color-primary-dark: #212e61;
+  --ifm-color-primary-darker: #202c5d;
   --ifm-color-primary-darkest: var(--appia-brand-dark);
-  --ifm-color-primary-light: #225782;
-  --ifm-color-primary-lighter: #235b87;
-  --ifm-color-primary-lightest: var(--appia-brand-light);
+  --ifm-color-primary-light: #2a3b77;
+  --ifm-color-primary-lighter: #2d3f7d;
+  --ifm-color-primary-lightest: #3a509f;
   --ifm-table-cell-padding: 0.5rem 0.75rem;
   --appia-gradient: linear-gradient(135deg, var(--appia-hero-start) 0%, var(--appia-hero-mid) 55%, var(--appia-hero-end) 100%);
 }
 
 [data-theme='dark'] {
-  --ifm-color-primary: #6aa9dc;
-  --ifm-color-primary-dark: #4f99d3;
-  --ifm-color-primary-darker: #4292d0;
-  --ifm-color-primary-darkest: #2a77b3;
-  --ifm-color-primary-light: #85b9e3;
-  --ifm-color-primary-lighter: #92c0e6;
-  --ifm-color-primary-lightest: #b5d4ee;
+  --ifm-color-primary: #8fb0e3;
+  --ifm-color-primary-dark: #7aa0de;
+  --ifm-color-primary-darker: #6e98dc;
+  --ifm-color-primary-darkest: #4a7cd0;
+  --ifm-color-primary-light: #a4c0ea;
+  --ifm-color-primary-lighter: #b0c9ed;
+  --ifm-color-primary-lightest: #cfdef5;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
 
@@ -54,14 +59,14 @@
 
 /* "Become a Member" call to action, like the main Appia site */
 .navbar-cta {
-  background: var(--appia-brand-light);
+  background: var(--appia-teal);
   color: #ffffff !important;
   border-radius: 6px;
   padding: 0.35rem 0.9rem;
   margin-left: 0.5rem;
   font-weight: 600;
 }
-.navbar-cta:hover { background: #3b82c4; text-decoration: none; }
+.navbar-cta:hover { background: #468780; text-decoration: none; }
 
 .header-github-link:hover { opacity: 0.6; }
 .header-github-link:before {

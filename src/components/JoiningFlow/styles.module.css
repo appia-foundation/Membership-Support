@@ -176,3 +176,83 @@
   .badge { display: none; }
   .summary { font-size: 0.85rem; }
 }
+
+/* Boxes-and-arrows diagram */
+.diagram {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 0 0 2.5rem;
+  padding: 1.5rem;
+  border-radius: 14px;
+  border: 1px dashed var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-surface-color);
+}
+.dnode {
+  --actor: var(--c-ed);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
+  padding: 0.8rem 1rem 0.8rem 3rem;
+  border: 2px solid var(--actor);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--actor) 10%, var(--ifm-background-surface-color));
+  color: var(--ifm-font-color-base);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.dnode:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15); }
+.dnode[data-actor='ed'] { --actor: var(--c-ed); }
+.dnode[data-actor='pl'] { --actor: var(--c-pl); }
+.dnode[data-actor='mo'] { --actor: var(--c-mo); }
+.dnode[data-actor='chair'] { --actor: var(--c-chair); }
+.dnode[data-actor='org'] { --actor: var(--c-org); }
+.dnum {
+  position: absolute;
+  left: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  background: var(--actor);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: grid;
+  place-items: center;
+}
+.dtitle { font-weight: 700; line-height: 1.25; }
+.dwho { font-size: 0.78rem; color: var(--ifm-color-emphasis-700); }
+.darrow { display: none; }
+.dnode:not(:last-child)::after {
+  content: '↓';
+  position: absolute;
+  left: 50%;
+  bottom: -1.2rem;
+  color: var(--ifm-color-emphasis-600);
+  font-size: 1.1rem;
+}
+@media (min-width: 769px) {
+  .diagram {
+    display: grid;
+    grid-template-columns: 1fr 2.5rem 1fr 2.5rem 1fr;
+    grid-template-rows: auto 2rem auto 2rem auto;
+    align-items: stretch;
+    gap: 0;
+  }
+  .dnode { grid-row: var(--r); grid-column: var(--c); }
+  .dnode::after { display: none; }
+  .darrow {
+    display: grid;
+    place-items: center;
+    grid-row: var(--r);
+    grid-column: var(--c);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--ifm-color-emphasis-600);
+  }
+}

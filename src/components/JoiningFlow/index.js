@@ -4,6 +4,40 @@ import Link from '@docusaurus/Link';
 import {ACTORS, STEPS} from './steps';
 import styles from './styles.module.css';
 
+// Desktop grid position of each step (snaking left-right, right-left, left-right).
+const POS = [[1,1],[1,3],[1,5],[3,5],[3,3],[3,1],[5,1],[5,3],[5,5]];
+const ARROWS = [
+  {r:1,c:2,t:'→'},{r:1,c:4,t:'→'},{r:2,c:5,t:'↓'},
+  {r:3,c:4,t:'←'},{r:3,c:2,t:'←'},{r:4,c:1,t:'↓'},
+  {r:5,c:2,t:'→'},{r:5,c:4,t:'→'},
+];
+
+function Diagram({filter, onPick}) {
+  return (
+    <div className={styles.diagram} role="group" aria-label="Joining process diagram">
+      {STEPS.map((s, i) => {
+        const dim = filter !== 'all' && filter !== s.actor;
+        return (
+          <button
+            key={s.title}
+            type="button"
+            data-actor={s.actor}
+            className={clsx(styles.dnode, dim && styles.dim)}
+            style={{'--r': POS[i][0], '--c': POS[i][1]}}
+            onClick={() => onPick(i)}>
+            <span className={styles.dnum}>{i + 1}</span>
+            <span className={styles.dtitle}>{s.title}</span>
+            <span className={styles.dwho}>{ACTORS[s.actor].person || 'Organisation'}</span>
+          </button>
+        );
+      })}
+      {ARROWS.map((a) => (
+        <span key={`${a.r}-${a.c}`} className={styles.darrow} style={{'--r': a.r, '--c': a.c}} aria-hidden="true">{a.t}</span>
+      ))}
+    </div>
+  );
+}
+
 export default function JoiningFlow() {
   const [open, setOpen] = useState(new Set([0]));
   const [filter, setFilter] = useState('all');
@@ -14,6 +48,13 @@ export default function JoiningFlow() {
     setOpen(next);
   };
   const allOpen = open.size === STEPS.length;
+  const pick = (i) => {
+    setOpen(new Set([...open, i]));
+    setTimeout(() => {
+      const el = document.getElementById(`step-${i + 1}`);
+      if (el) el.scrollIntoView({behavior: 'smooth', block: 'center'});
+    }, 50);
+  };
 
   return (
     <section id="how-joining-works" className={styles.flow}>
@@ -54,6 +95,8 @@ export default function JoiningFlow() {
           </button>
         </div>
 
+        <Diagram filter={filter} onPick={pick} />
+
         <ol className={styles.steps}>
           {STEPS.map((s, i) => {
             const actor = ACTORS[s.actor];
@@ -62,6 +105,7 @@ export default function JoiningFlow() {
             return (
               <li
                 key={s.title}
+                id={`step-${i + 1}`}
                 data-actor={s.actor}
                 className={clsx(styles.step, dim && styles.dim, isOpen && styles.open)}>
                 <div className={styles.node} aria-hidden="true">{i + 1}</div>

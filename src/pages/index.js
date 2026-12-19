@@ -8,6 +8,15 @@ import JoiningFlow from '@site/src/components/JoiningFlow';
 
 import styles from './index.module.css';
 
+const SITUATIONS = [
+  { icon: '👋', accent: 'navy', title: 'A new organisation has shown interest', cta: 'Hand off and send the joining pack', to: '/docs/process/enquiry' },
+  { icon: '📥', accent: 'blue', title: 'An application has come in', cta: 'Review it and trigger DocuSign', to: '/docs/process/application' },
+  { icon: '✍️', accent: 'amber', title: 'An agreement is out for signature', cta: 'Check in, handle requests for changes', to: '/docs/process/agreement' },
+  { icon: '🖋️', accent: 'teal', title: 'Signed: the Chair needs to countersign', cta: 'Countersign and confirm', to: '/docs/process/countersignature' },
+  { icon: '🎉', accent: 'navy', title: 'Onboard a new member', cta: 'Welcome, notify, give access', to: '/docs/process/onboarding' },
+  { icon: '✉️', accent: 'blue', title: 'I need an email template', cta: 'Copy and send, with To/Cc', to: '/docs/emails' },
+];
+
 const RESOURCES = [
   { step: 'Who does what', title: 'Roles and responsibilities', description: 'One owner at every step.', to: '/docs/process/roles' },
   { step: 'The detail', title: 'Process overview', description: 'Each stage in full, with service levels.', to: '/docs/process/overview' },
@@ -44,6 +53,26 @@ function HomepageHeader() {
   );
 }
 
+function Situations() {
+  return (
+    <section className={styles.situations}>
+      <div className="container">
+        <Heading as="h2">What do you need to do?</Heading>
+        <p className={styles.lede}>Pick the situation you are in. Each page tells you who does what, what to send, and what happens next.</p>
+        <div className={styles.situationGrid}>
+          {SITUATIONS.map((item) => (
+            <Link key={item.to} className={clsx(styles.situationCard, styles[item.accent])} to={item.to}>
+              <span className={styles.icon} aria-hidden="true">{item.icon}</span>
+              <Heading as="h3">{item.title}</Heading>
+              <span className={styles.cta}>{item.cta} →</span>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function Cards({title, items}) {
   return (
     <section className={styles.sections}>
@@ -70,6 +99,7 @@ export default function Home() {
       description="How an organisation joins the Appia Foundation: process, roles, email templates and reference.">
       <HomepageHeader />
       <main>
+        <Situations />
         <JoiningFlow />
         <Cards title="Tools and reference" items={RESOURCES} />
       </main>
