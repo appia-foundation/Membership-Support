@@ -61,7 +61,7 @@ Leads are proposed. **[TO CONFIRM]** ([T1](reference/open-questions.md#t1))
 | **Member project lead** | The person a member names to lead its day-to-day participation. Not the LF project lead. |
 | **Online application** | LFX Member Enrollment, also called AutoJoin. See [Stage 2](process/application.md). |
 | **Project Team mailbox** | The shared mailbox that receives application notifications. See [Links and tools](reference/links.md). |
-| **HubSpot** | The Linux Foundation system that records submissions and pipeline stage. |
+| **HubSpot** | The Linux Foundation system that records every AutoJoin submission and its pipeline stage. [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia). |
 | **LFID** | A Linux Foundation account, needed for the online application and LFX meeting tools. |
 | **Appia Fund** | The Linux Foundation Directed Fund that receives participation fees ([Project Sponsorship Agreement](membership-agreement.md#project-sponsorship-agreement)). |
 | **TO CONFIRM** | Not yet agreed. Each one is listed, with an identifier, in [Open questions](reference/open-questions.md). |

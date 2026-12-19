@@ -28,7 +28,7 @@ From the Linux Foundation's [Member Enrollment documentation](https://docs.linux
 | 4. Contacts | Names an Authorized Signatory, a Primary Contact and a Billing Contact, each with a corporate email address | Where Linux Foundation membership is also required, a separate set of the three contacts is needed for it |
 | 5. Review and submit | Submits for Linux Foundation review and approval | The applicant gets a confirmation email |
 
-After submission: on approval the Authorized Signatory receives the agreement by DocuSign. Once both parties have signed, the membership record is created and the Billing Contact is invoiced. If a purchase order is required, the Linux Foundation coordinates it before invoicing. A change of signatory must be requested before countersignature. HubSpot holds the submission, and a notification goes to the Project Team mailbox.
+After submission: on approval the Authorized Signatory receives the agreement by DocuSign. Once both parties have signed, the membership record is created and the Billing Contact is invoiced. If a purchase order is required, the Linux Foundation coordinates it before invoicing. A change of signatory must be requested before countersignature. Every submission is recorded in HubSpot ([Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia), login required), and a notification goes to the Project Team mailbox.
 
 </details>
 
@@ -53,7 +53,7 @@ If anything is missing, ask the applicant. Never forward an incomplete applicati
 
 | Step | Action |
 | --- | --- |
-| 1 | Check the Project Team mailbox, its spam folder and HubSpot. |
+| 1 | Check the [HubSpot board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia), then the Project Team mailbox and its spam folder. |
 | 2 | Ask the applicant for the date, the level chosen and a screenshot of any error. |
 | 3 | Ask whether they signed through their own process instead of the online application. If so, see [Agreement](agreement.md). |
 | 4 | Raise any form fault with Linux Foundation IT and send the [holding reply](../emails/prospect-emails.md#p7-holding-reply-fault-with-the-online-application). |

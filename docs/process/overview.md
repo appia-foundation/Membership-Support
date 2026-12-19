@@ -14,7 +14,7 @@ The whole journey on one page. Click any box to see what to do and which email t
 
 | Step | How |
 | --- | --- |
-| Online application (AutoJoin) | The submission is recorded automatically. HubSpot holds all submissions. |
+| Online application (AutoJoin) | Every submission is recorded automatically in HubSpot. See the [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia). |
 | Notification to the Project Team | An email goes to the Project Team mailbox as soon as an application is submitted. |
 | Chair countersignature | DocuSign sends the Chair an automatic reminder. |
 | Individual registration form | HubSpot holds all registration submissions. **[TO CONFIRM how new registrations reach the LF project lead.]** ([T6](../reference/open-questions.md#t6)) |

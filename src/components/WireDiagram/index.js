@@ -34,7 +34,7 @@ const PHASES = [
   {
     name: '2. Application',
     nodes: [
-      {who: 'org', text: 'Applicant completes the online application (AutoJoin)', auto: 'Submission is recorded automatically. HubSpot holds all registration submissions.',
+      {who: 'org', text: 'Applicant completes the online application (AutoJoin)', auto: 'Every submission is recorded automatically in HubSpot.',
        details: ['The applicant gives the organisation details, the level, the authorised signatory, the primary (voting) contact and the billing contact.', 'The submission is recorded automatically and HubSpot holds all registration submissions.']},
       {who: 'auto', text: 'Automatic notification to the Project Team', auto: 'Sent automatically on submission.',
        details: ['An email goes to the Project Team mailbox saying who applied, at what level and fee, and who the contacts are.', 'It is easy to miss. The LF project lead checks the mailbox every working day.']},

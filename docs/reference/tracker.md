@@ -8,7 +8,7 @@ All three people must be able to see where every organisation stands without cha
 | Rule | Detail |
 | --- | --- |
 | **Update it the same day** | Every enquiry, application, signature and handoff |
-| **Cross-check HubSpot weekly** | HubSpot holds the actual submissions. If an organisation says it has applied, check there. |
+| **Cross-check HubSpot weekly** | Every AutoJoin submission goes to HubSpot. If an organisation says it has applied, check the [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia). |
 | **Review it weekly** | Anything with no action for 2 weeks, anything waiting on the Chair, anything signed but not onboarded |
 
 Which system is the single record has not been settled. **[TO CONFIRM]** ([T2](open-questions.md#t2))

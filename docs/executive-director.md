@@ -14,6 +14,7 @@ The Executive Director's responsibilities in the joining process, on one page. T
 | --- | --- | --- |
 | **An organisation shows interest** | Tell them the four standard points below. Introduce the LF project lead as their contact for joining. Copy LF membership ops. | [P0 Introduction](emails/prospect-emails.md#p0-introduction-to-the-lf-project-lead) |
 | **You passed it on without an email to them** | Hand over internally and name the owner. | [P1 Handoff](emails/prospect-emails.md#p1-handoff-to-the-lf-team) |
+| **You want to know where an application stands** | Open the [HubSpot board for Appia](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia). Every AutoJoin submission is recorded there, with its pipeline stage. | |
 | **Each week** | Review the [tracker](reference/tracker.md) with the LF project lead and LF membership ops. Ask about anything stuck for more than 2 weeks. | |
 | **Agreement unsigned after 5 weeks** | Contact your sponsor at the organisation directly. See the [follow-up schedule](process/agreement.md). | |
 | **Chair has not countersigned after 5 working days** | Tell the organisation it is in hand. See [Countersignature](process/countersignature.md). | |
@@ -41,7 +42,7 @@ The Executive Director's responsibilities in the joining process, on one page. T
     {text: 'Introduced the LF project lead and copied LF membership ops'},
     {text: 'LF project lead has replied "I have this"'},
     {text: 'It is on the tracker with a level and a named contact'},
-    {text: 'Application submitted (confirmed by the LF project lead, not only by the organisation)'},
+    {text: 'Application submitted (seen on the HubSpot board, not only reported by the organisation)'},
     {text: 'Agreement sent by DocuSign'},
     {text: 'Organisation has signed'},
     {text: 'Chair has countersigned: they are now a member'},
@@ -78,12 +79,12 @@ The Executive Director's responsibilities in the joining process, on one page. T
 <details>
 <summary>Systems of record</summary>
 
-The Executive Director does not need access to these, but status reports will refer to them. Links are in [Links and tools](reference/links.md).
+The Executive Director checks progress on the [HubSpot board for Appia](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia), which needs a HubSpot login. **[TO CONFIRM that the Executive Director has access.]** The other systems are used by the LF team. Links are in [Links and tools](reference/links.md).
 
 | Tool | What it is | Who uses it |
 | --- | --- | --- |
 | **LFX Member Enrollment (AutoJoin)** | The online application. On submission it creates the record and notifies the Project Team mailbox. See [Stage 2](process/application.md). | Applicant |
-| **HubSpot** | The Linux Foundation record of each submission and its pipeline stage. A claim that an organisation has applied is verified here. | LF project lead, LF membership ops |
+| **HubSpot** | The Linux Foundation record of every AutoJoin submission and its pipeline stage. A claim that an organisation has applied is verified on the [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia). | Executive Director, LF project lead, LF membership ops |
 | **DocuSign** | Routes the agreement to the authorised signatory, then to the Chair, with automatic reminders. | LF membership ops |
 | **Tracker** | The shared pipeline record, with the [statuses](reference/tracker.md#statuses) used in this guide. | All three |
 | **Registration form** | Completed by each individual at a member to request GitHub, Drive and Slack access. See [Onboarding](process/onboarding.md). | Member's people |
@@ -97,6 +98,6 @@ The Executive Director does not need access to these, but status reports will re
 | --- | --- |
 | If you were not copied, it probably did not happen. | That other correspondence is going on that you cannot see. |
 | The LF project lead owns it once they reply "I have this". | That copying several people means one of them has picked it up. |
-| An organisation that says "we signed" may have signed nothing we have received. Ask the LF project lead to check. | That a quote is an invoice, or that an application was submitted. |
+| An organisation that says "we applied" or "we signed" may have done neither through our systems. Check the HubSpot board, then ask the LF project lead. | That a quote is an invoice, or that an application was submitted. |
 
 </details>
