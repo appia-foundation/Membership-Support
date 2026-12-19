@@ -100,8 +100,18 @@
 .head:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; border-radius: 6px; }
 .num { position: static; transform: none; flex: 0 0 auto; }
 .titleBlock { display: flex; flex-direction: column; gap: 0.15rem; flex: 1; }
-.chev { flex: 0 0 auto; transition: transform 0.15s ease; font-size: 1.1rem; }
-.chevOpen { transform: rotate(180deg); }
+.chev {
+  flex: none;
+  font-size: 0;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin: 0 0.5rem 0.35rem 0.25rem;
+  border-right: 4px solid currentColor;
+  border-bottom: 4px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+.chevOpen { transform: rotate(225deg); margin-bottom: -0.2rem; }
 .autoTag {
   margin-left: 0.6rem; padding: 0 0.5rem; border-radius: 999px; font-size: 0.7rem; font-weight: 700;
   background: color-mix(in srgb, var(--c-auto) 22%, transparent); color: var(--ifm-font-color-base);

@@ -140,8 +140,18 @@
   white-space: nowrap;
 }
 :global([data-theme='dark']) .badge { color: #0b1220; }
-.chev { flex: none; transition: transform 0.2s; color: var(--ifm-color-emphasis-600); }
-.chevOpen { transform: rotate(180deg); }
+.chev {
+  flex: none;
+  font-size: 0;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin: 0 0.5rem 0.35rem 0.25rem;
+  border-right: 4px solid currentColor;
+  border-bottom: 4px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+.chevOpen { transform: rotate(225deg); margin-bottom: -0.2rem; }
 
 .body { padding: 0 1rem 1rem; animation: fade 0.2s ease; }
 @keyframes fade { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
