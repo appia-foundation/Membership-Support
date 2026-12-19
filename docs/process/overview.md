@@ -3,26 +3,13 @@ sidebar_position: 1
 title: Process Overview
 ---
 
+import WireDiagram from '@site/src/components/WireDiagram';
+
 This page shows the whole journey from first contact to an active member, with the handoff points where applications most often stall.
 
 ## End-to-end flow
 
-```text
-Enquiry
-  -> Joining pack sent, logged in tracker
-  -> Applicant completes online application (AutoJoin)
-  -> Automatic notification to the Project Team
-  -> Submission reviewed and validated
-  -> Membership operations sends the agreement by DocuSign
-  -> Member reviews and signs (may involve their legal team)
-  -> Steering Committee Chair countersigns (automated reminder)
-  -> Agreement fully executed
-  -> Onboarding email to the member's project point of contact
-  -> Steering Committee and marketing notified
-  -> Individuals complete the registration form
-  -> Access to GitHub, Google Drive, Slack and mailing lists
-  -> 30-day check-in
-```
+<WireDiagram />
 
 ## Stages, triggers and outputs
 
