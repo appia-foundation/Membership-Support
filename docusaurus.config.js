@@ -4,6 +4,7 @@ const SITE = 'https://appiafoundation.org';
 // Brand assets are loaded from the Appia Foundation website so they stay in step with it.
 // To self-host instead, save the files to static/img/ and change these to 'img/<file>'.
 const LOGO_WHITE = 'img/Appia-logo_horizontal-white.svg';
+const ICON_WHITE = 'img/Appia-logo_icon-white.svg';
 const ICON_COLOUR = 'img/Appia-logo_icon-color.svg';
 
 /** @type {import('@docusaurus/types').Config} */
@@ -47,14 +48,13 @@ const config = {
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
       navbar: {
         title: 'Membership Support',
-        logo: { alt: 'Appia Foundation', src: LOGO_WHITE, href: SITE, target: '_self' },
+        logo: { alt: 'Appia Foundation', src: ICON_WHITE, href: SITE, target: '_self' },
         items: [
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
           { to: '/docs/emails', label: 'Email templates', position: 'left' },
           { to: '/docs/reference/faq', label: 'FAQ', position: 'left' },
           { href: SITE, label: 'Appia Foundation', position: 'right' },
           { href: 'https://github.com/appia-foundation/Membership-Support', position: 'right', className: 'header-github-link', 'aria-label': 'GitHub repository' },
-          { href: 'https://join.appiafoundation.org', label: 'Become a Member', position: 'right', className: 'navbar-cta' },
         ],
       },
       footer: {

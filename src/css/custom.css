@@ -52,21 +52,11 @@
   color: var(--appia-on-dark);
 }
 .navbar__title { color: var(--appia-on-dark); font-weight: 700; letter-spacing: 0.02em; }
-.navbar__logo img { height: 1.6rem; }
+.navbar__logo img { height: 2rem; width: auto; }
 .navbar .navbar__toggle,
 .navbar .clean-btn { color: var(--appia-on-dark); }
 .navbar svg[aria-label='(opens in new tab)'] { display: none; }
 
-/* "Become a Member" call to action, like the main Appia site */
-.navbar-cta {
-  background: var(--appia-teal);
-  color: #ffffff !important;
-  border-radius: 6px;
-  padding: 0.35rem 0.9rem;
-  margin-left: 0.5rem;
-  font-weight: 600;
-}
-.navbar-cta:hover { background: #468780; text-decoration: none; }
 
 .header-github-link:hover { opacity: 0.6; }
 .header-github-link:before {
