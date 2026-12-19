@@ -1,0 +1,177 @@
+---
+sidebar_position: 4
+title: Onboarding Emails
+---
+
+## O1. Welcome and onboarding request
+
+**From:** PL  **To:** Member project contact  **Cc:** ED, MO
+**When:** The same working day the agreement is fully executed.
+
+**Subject:** Welcome to the Appia Foundation: next steps for [Organisation]
+
+Dear [Name],
+
+Welcome to the [Appia Foundation](https://appiafoundation.org/). We are delighted to have [Organisation] on board.
+
+To complete your onboarding, there are three steps.
+
+**Step 1: Confirm your contacts and send us your details.** Please reply with:
+
+- **Project lead:** the person who will lead [Organisation]'s participation day to day
+- **Primary contact:** the person who represents your organisation and holds voting rights
+- **Alternate contact:** someone who can act for the primary contact
+- **PR or marketing contact:** your communications lead
+- **Company logo:** an SVG (preferred), or .ai, .eps or a high-resolution PNG, with the web address it should link to
+- **Publicity permission:** please confirm we may show your logo on the Appia website and announce your membership on our website and social media
+
+**Step 2: Ask your colleagues to register.** Each person taking part should complete the registration form: [registration form link]. They will need a Linux Foundation ID (LFID). Once they have registered, they will get access to GitHub, the shared drives, Slack and the meeting series they choose.
+
+**Step 3 (optional): Tell your story.** We would love to feature [Organisation] on the website. If someone is open to a short written interview with our editor, I will send details separately.
+
+In parallel, we are letting our Steering Committee and marketing team know you have joined. We will not publish or announce anything until you have confirmed permission.
+
+If you have any questions, or would like an orientation call, please get in touch.
+
+Regards,
+[PL]
+
+## O2. Reminder 1 (day 5)
+
+**From:** PL  **To:** Member project contact  **Cc:** ED, MO
+
+**Subject:** Re: Welcome to the Appia Foundation: next steps for [Organisation]
+
+Dear [Name],
+
+I wanted to check in on your onboarding. We are still waiting for:
+
+- [ ] Project lead
+- [ ] Primary, alternate and PR contacts
+- [ ] Company logo and link
+- [ ] Publicity permission
+- [ ] Registration forms from your colleagues
+
+[Delete any items already received.]
+
+Once the registration forms are in, we can set up access straight away. Happy to talk anything through.
+
+Regards,
+[PL]
+
+## O3. Reminder 2 (day 10)
+
+**From:** PL  **To:** Member project contact  **Cc:** ED, MO
+
+**Subject:** Quick follow-up: Appia Foundation onboarding for [Organisation]
+
+Dear [Name],
+
+A quick follow-up on the items below. If another colleague is better placed to help, please feel free to pass this on or copy them in.
+
+[List remaining items.]
+
+If anything is holding this up, please let me know.
+
+Regards,
+[PL]
+
+## O4. Steering Committee notification
+
+**From:** ED  **To:** Steering Committee list  **Cc:** PL
+
+**Subject:** New member: [Organisation] ([level])
+
+Dear Steering Committee members,
+
+I'm pleased to let you know that [Organisation] has joined the Appia Foundation as a [level] member. Their Membership Agreement was fully executed on [date].
+
+- Project lead: [name]
+- Primary contact: [name]
+
+[PL] is onboarding them now. Please do not share the news outside the Steering Committee until we have confirmed publicity permission with [Organisation].
+
+Thanks,
+[ED]
+
+## O5. Marketing notification
+
+**From:** PL  **To:** Marketing team  **Cc:** ED
+
+**Subject:** New member: [Organisation] ([level])
+
+Hi all,
+
+[Organisation] has joined the Appia Foundation as a [level] member.
+
+| | |
+| --- | --- |
+| Join date | [date] |
+| Project lead | [name, email] |
+| PR or marketing contact | [name, email] |
+| Logo | [received / pending] |
+| Publicity permission | [yes / no / pending] |
+| Tracker row | [link] |
+
+Please coordinate with their PR contact on any announcement. **Do not publish or post anything until the tracker shows permission is confirmed.**
+
+Thanks,
+[PL]
+
+## O6. Registration received and access confirmed
+
+**From:** PL  **To:** Each participant  **Cc:** Member project contact, ED
+
+**Subject:** You're registered: access for [Organisation]
+
+Hi [Name],
+
+Thank you for registering. I have set up your access as follows:
+
+- GitHub: [done / invitation sent to GitHub username]
+- Shared drives: [done]
+- Slack: [invitation sent]
+- Meeting series and mailing lists: [list]
+
+If anything has not arrived within two working days, please let me know. A short getting started guide is [here / attached].
+
+Regards,
+[PL]
+
+## O7. 30-day check-in
+
+**From:** ED  **To:** Member project contact  **Cc:** PL, MO
+
+**Subject:** How is it going at Appia?
+
+Dear [Name],
+
+It has been about a month since [Organisation] joined the Appia Foundation, so I wanted to check in.
+
+- Has everyone who needs it got access to the tools and channels?
+- Have colleagues been able to join the working groups they are interested in?
+- Is there anything you would like help with, or an introduction to someone in the community?
+
+We would also welcome any feedback on the joining and onboarding process.
+
+Regards,
+[ED]
+
+## O8. Contact change confirmation
+
+**From:** PL  **To:** Member project contact  **Cc:** ED, MO
+
+**Subject:** Updated contacts for [Organisation]
+
+Dear [Name],
+
+Thank you for letting us know about the change. We have updated our records as follows:
+
+- Primary contact: [name]
+- Alternate contact: [name]
+- PR or marketing contact: [name]
+
+[If the primary contact has changed: The primary contact holds voting rights on behalf of [Organisation]. Please confirm in writing that [new name] is authorised to vote on your behalf.]
+
+Regards,
+[PL]

@@ -1,0 +1,14 @@
+:root {
+  --ifm-color-primary: #1f4e79;
+  --ifm-color-primary-dark: #1c4670;
+  --ifm-color-primary-darker: #1b436c;
+  --ifm-color-primary-darkest: #16385a;
+  --ifm-color-primary-light: #225782;
+  --ifm-color-primary-lighter: #235b87;
+  --ifm-color-primary-lightest: #2a6ea6;
+  --ifm-table-cell-padding: 0.5rem 0.75rem;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #6aa9dc;
+}
+table { display: table; width: 100%; }
