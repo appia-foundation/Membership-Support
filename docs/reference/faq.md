@@ -31,7 +31,7 @@ Steering $50,000, General $25,000, Contributor $1,000 a year, due within 30 days
 <details>
 <summary>Do we need to be a Linux Foundation member?</summary>
 
-Yes for Steering and General. We can check your status. **[TO CONFIRM for Contributor.]**
+Yes for Steering and General. We can check your status. **[TO CONFIRM for Contributor.]** ([G6](open-questions.md#g6))
 
 </details>
 
@@ -66,7 +66,7 @@ That is normal. Send them to LF membership ops, who work with Linux Foundation f
 <details>
 <summary>Can we take part before we join?</summary>
 
-Only with the Working Group's approval and a signed Non-Member Agreement. **[TO CONFIRM the limit on the number of meetings.]** Refer requests to the Executive Director.
+Only with the Working Group's approval and a signed Non-Member Agreement. **[TO CONFIRM the limit on the number of meetings.]** ([G5](open-questions.md#g5)) Refer requests to the Executive Director.
 
 </details>
 
@@ -82,21 +82,21 @@ A membership covers the organisation and its affiliates (more than 50% control).
 <details>
 <summary>Can a member start before its payment arrives?</summary>
 
-**[TO CONFIRM]** Practice so far has been to welcome members once the agreement is fully executed. Whether that is standing practice has not been decided. Do not tell members either way.
+**[TO CONFIRM]** ([G1](open-questions.md#g1)) Practice so far has been to welcome members once the agreement is fully executed. Whether that is standing practice has not been decided. Do not tell members either way.
 
 </details>
 
 <details>
 <summary>Does the Steering Committee approve each new member?</summary>
 
-**[TO CONFIRM]** The Charter says new parties join "upon Approval of the Steering Committee" (section 3). How that approval is given, or delegated, is not documented. Do not tell applicants they have been "approved".
+**[TO CONFIRM]** ([G2](open-questions.md#g2)) The Charter says new parties join "upon Approval of the Steering Committee" ([Charter §3](../membership-agreement.md#pc-3)). How that approval is given, or delegated, is not documented. Do not tell applicants they have been "approved".
 
 </details>
 
 <details>
 <summary>How does an organisation get a Steering seat?</summary>
 
-**[TO CONFIRM]** The Steering level is not in the online application, and how seats open up is not documented for applicants. Refer the question to the Executive Director.
+**[TO CONFIRM]** ([G4](open-questions.md#g4)) The Steering level is not in the online application, and how seats open up is not documented for applicants. Refer the question to the Executive Director.
 
 </details>
 

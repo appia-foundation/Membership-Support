@@ -133,7 +133,7 @@ export default function WireDiagram() {
                         <ul>{node.details.map((d) => <li key={d}>{d}</li>)}</ul>
                         {node.links && (
                           <div className={styles.links}>
-                            {node.links.map((l) => <Link key={l.to} className={styles.linkBtn} to={l.to}>✉ {l.label}</Link>)}
+                            {node.links.map((l) => <Link key={l.to} className={styles.linkBtn} to={l.to} target="_blank" rel="noopener noreferrer">✉ {l.label}</Link>)}
                           </div>
                         )}
                       </div>

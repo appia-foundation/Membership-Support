@@ -20,7 +20,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 | Document | Member side | Our side | Applies to |
 | --- | --- | --- | --- |
 | **Membership Agreement** (binds the member to the Project Charter and Working Group Charters) | Authorised signatory | Chairperson of the Steering Committee, for the Project | All levels |
-| **Project Sponsorship Agreement** (fees, with The Linux Foundation) | Authorised signatory | A Linux Foundation signatory | Steering and General. **[TO CONFIRM for Contributor]** |
+| **Project Sponsorship Agreement** (fees, with The Linux Foundation) | Authorised signatory | A Linux Foundation signatory | Steering and General. **[TO CONFIRM for Contributor]** ([G6](../reference/open-questions.md#g6)) |
 
 The Membership Agreement takes effect when the Project countersigns it. The fee is due within 30 days of signing.
 
@@ -36,7 +36,7 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 | 5 weeks | Raise it with the organisation's sponsor | Executive Director |
 | 8 weeks | Agree whether to put it on hold or close it | All three |
 
-**[TO CONFIRM]** These intervals are proposals.
+**[TO CONFIRM]** ([T9](../reference/open-questions.md#t9)) These intervals are proposals.
 
 </details>
 
@@ -55,10 +55,12 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 </details>
 
 <details>
-<summary>Be honest about timing</summary>
+<summary>Timing and evidence</summary>
 
 - Legal and procurement reviews on the member side often take weeks.
 - Some organisations never sign. Keep follow-ups friendly and agree when to stop.
-- A quote is not an invoice, and "we signed" is not a signature until LF membership ops has the document.
+- A quote is not an invoice. A signature is not recorded until LF membership ops holds the signed document. Update the [tracker](../reference/tracker.md#statuses) only on that evidence.
 
 </details>
+
+**References:** [Package instructions](../membership-agreement.md#package-instructions) · [Membership Agreement §2](../membership-agreement.md#ma-2) · [Project Sponsorship Agreement](../membership-agreement.md#project-sponsorship-agreement) · [Payment terms](../reference/membership-levels.md) · [FAQ](../reference/faq.md)

@@ -24,7 +24,7 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 | Membership Agreement | Chairperson of the Steering Committee, for the Project |
 | Project Sponsorship Agreement | A Linux Foundation signatory |
 
-**[TO CONFIRM]** the order of the two signatures.
+**[TO CONFIRM]** ([T8](../reference/open-questions.md#t8)) the order of the two signatures.
 
 </details>
 
@@ -34,7 +34,7 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 | The Chair... | Notes |
 | --- | --- |
 | Countersigns within 3 working days | Proposed target |
-| Says so when away | The Charter lets the Chairperson delegate responsibilities (section 6.2). **[TO CONFIRM who the delegate is.]** |
+| Says so when away | The Chairperson may delegate responsibilities ([Charter §6.2](../membership-agreement.md#pc-6-2)). **[TO CONFIRM who the delegate is.]** ([T8](../reference/open-questions.md#t8)) |
 | Raises any concern about an organisation before signing | With the Executive Director |
 
 </details>
@@ -48,3 +48,5 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 | 5 working days | Tell the organisation it is in hand | Executive Director |
 
 </details>
+
+**References:** [Membership Agreement §2](../membership-agreement.md#ma-2) · [Signature block](../membership-agreement.md#ma-signature) · [Charter §6.2, Chairperson](../membership-agreement.md#pc-6-2) · [Roles](roles.md)

@@ -15,17 +15,20 @@ import QuickGuide from '@site/src/components/QuickGuide';
 />
 
 <details>
-<summary>What the online application asks for</summary>
+<summary>What the applicant does in LFX Member Enrollment</summary>
 
-| Item | Notes |
-| --- | --- |
-| Organisation details | Legal entity name |
-| Membership level | Steering, General or Contributor |
-| Authorised signatory | The person who can bind the organisation. The agreement is sent to them. |
-| Primary contact | Holds the vote |
-| Billing contact | Receives the invoice |
+From the Linux Foundation's [Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment). It describes the tool in general. **[TO CONFIRM against the Appia configuration.]**
 
-On submission, the record is created automatically, HubSpot holds the submission, and a notification goes to the Project Team mailbox.
+| Step | The applicant | Worth knowing |
+| --- | --- | --- |
+| Before starting | Signs in with a Linux Foundation account (LFID) | The form takes 10 to 15 minutes and does not save progress |
+| 1. Organisation | Confirms the organisation name, website, employee count and type. Can upload an SVG logo and opt in to the member page and announcement. | Check the submission before asking again for a logo in onboarding |
+| 2. Membership tier | Chooses a level. Tiers and pricing are calculated from employee count and existing Linux Foundation membership. Each tier has a "Preview Agreement" PDF. | The level offered depends on what was entered in step 1 |
+| 3. Billing | Chooses invoice delivery, says whether a purchase order is required, gives a billing address | A purchase order requirement is flagged here |
+| 4. Contacts | Names an Authorized Signatory, a Primary Contact and a Billing Contact, each with a corporate email address | Where Linux Foundation membership is also required, a separate set of the three contacts is needed for it |
+| 5. Review and submit | Submits for Linux Foundation review and approval | The applicant gets a confirmation email |
+
+After submission: on approval the Authorized Signatory receives the agreement by DocuSign. Once both parties have signed, the membership record is created and the Billing Contact is invoiced. If a purchase order is required, the Linux Foundation coordinates it before invoicing. A change of signatory must be requested before countersignature. HubSpot holds the submission, and a notification goes to the Project Team mailbox.
 
 </details>
 
@@ -36,10 +39,10 @@ On submission, the record is created automatically, HubSpot holds the submission
 | --- | --- |
 | Legal entity is right and not a duplicate | The agreement is made out to it |
 | Level matches what was discussed | The fee follows the level |
-| Signatory can bind the organisation | Avoids the agreement going to the wrong person |
-| Primary and billing contacts are filled in | Needed for voting and invoicing |
-| Linux Foundation membership is in place (Steering and General) | Charter section 4 requires it |
-| Whether Steering Committee approval is needed | **[TO CONFIRM]** See [Open questions](../reference/open-questions.md) |
+| Authorized Signatory can bind the organisation | The agreement is routed to this person by DocuSign |
+| Primary Contact and Billing Contact are filled in | The Primary Contact receives official notices and votes. The Billing Contact receives the invoice. |
+| Linux Foundation membership is in place (Steering and General) | [Charter §4](../membership-agreement.md#pc-4) requires it |
+| Whether Steering Committee approval is needed | **[TO CONFIRM]** ([G2](../reference/open-questions.md#g2)) See [Open questions](../reference/open-questions.md) |
 
 If anything is missing, ask the applicant. Never forward an incomplete application.
 
@@ -65,7 +68,9 @@ If anything is missing, ask the applicant. Never forward an incomplete applicati
 | --- | --- |
 | The Join page shows a Non-Profit and University tier at $0. The agreement has three levels and the online application offers no free option. | Still on the website when checked on 18 December 2026. Page to be corrected. |
 | The Join page carries a drafting note about whether Contributor members need Linux Foundation membership. | Still on the website when checked on 18 December 2026. |
-| The Steering level does not appear in the online application. | **[TO CONFIRM]** how Steering members apply. |
+| The Steering level does not appear in the online application. | **[TO CONFIRM]** ([T10](../reference/open-questions.md#t10)) how Steering members apply. |
 | Two application links are in circulation. | Standardise on one. See [Links](../reference/links.md). |
 
 </details>
+
+**References:** [LFX Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment) · [Charter §3, Project Initiation](../membership-agreement.md#pc-3) · [Charter §4, Project Sponsorship](../membership-agreement.md#pc-4) · [Tracker statuses](../reference/tracker.md#statuses) · [Links and tools](../reference/links.md)

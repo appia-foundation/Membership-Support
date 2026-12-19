@@ -21,7 +21,7 @@ export default function QuickGuide({who, when, goal, steps, next, trouble}) {
             <span className={styles.t}>
               {s.text}
               {s.email && (
-                <Link className={styles.email} to={s.email.to}>✉ {s.email.label}</Link>
+                <Link className={styles.email} to={s.email.to} target="_blank" rel="noopener noreferrer">✉ {s.email.label}</Link>
               )}
             </span>
           </li>

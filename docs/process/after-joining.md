@@ -22,8 +22,8 @@ import QuickGuide from '@site/src/components/QuickGuide';
 | 30 days | [Check-in](../emails/onboarding-emails.md#o7-30-day-check-in): access, working groups, how to get help | Executive Director |
 | 90 days | Is anyone from the member in a working group? If not, find out why. | Executive Director |
 | A contact changes | [Confirm in writing](../emails/onboarding-emails.md#o8-contact-change-confirmation). A new primary contact must be confirmed as able to vote. | LF project lead |
-| A colleague or guest wants to join | [Reply](../emails/onboarding-emails.md#o10-adding-a-colleague-or-a-non-member-joining-a-meeting). A member's affiliates are covered by its membership (Charter section 22.10). | LF project lead |
-| The member wants to leave | Withdrawal is by written notice to the Chairperson (Charter section 11.2). Fees are not refunded. | Chair, LF membership ops |
+| A colleague or guest wants to join | [Reply](../emails/onboarding-emails.md#o10-adding-a-colleague-or-a-non-member-joining-a-meeting). A member's affiliates are covered by its membership ([Charter §22.10](../membership-agreement.md#pc-22-10)). | LF project lead |
+| The member wants to leave | Withdrawal is by written notice to the Chairperson ([Charter §11.2](../membership-agreement.md#pc-11-2)). Fees are not refunded. | Chair, LF membership ops |
 
 </details>
 
@@ -33,3 +33,5 @@ import QuickGuide from '@site/src/components/QuickGuide';
 Review it every six months, and after any change to the levels, the agreement, the website or the online application.
 
 </details>
+
+**References:** [Charter §11.2, Withdrawal](../membership-agreement.md#pc-11-2) · [Charter §11.5, Good Standing](../membership-agreement.md#pc-11-5) · [Charter §22.2, Affiliate](../membership-agreement.md#pc-22-2) · [Executive Director tasks](../executive-director.md)

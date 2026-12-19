@@ -11,13 +11,16 @@ title: Links and Tools
 | Join page | https://appiafoundation.org/join/ |
 | Online application (AutoJoin) | https://join.appiafoundation.org/ |
 | Linux Foundation enrolment link for Appia | https://enrollment.lfx.linuxfoundation.org/?project=appia-fund |
+| LFX Member Enrollment documentation | https://docs.linuxfoundation.org/lfx/member-enrollment |
+| Membership Agreement Package | [Full text](../membership-agreement.md) and [PDF](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf) |
+| Appia governance and process guide | https://appia-foundation.github.io/governance_and_process/ |
 | White paper (executive summary) | https://appiafoundation.org/executive-summary |
 | GitHub organisation | https://github.com/appia-foundation |
 | JDF Good Standing Policy | https://jointdevelopment.org/policies/good-standing-policy |
 | JDF Antitrust Policy | https://jointdevelopment.org/policies/antitrust-policy/ |
 | Trademark policy | https://jointdevelopment.org/policies/trademark-policy/ |
 
-Two application links are in use. **[TO CONFIRM which one to use everywhere.]**
+Two application links are in use. **[TO CONFIRM which one to use everywhere.]** ([T4](open-questions.md#t4))
 
 ## Mailboxes
 
@@ -30,11 +33,11 @@ Two application links are in use. **[TO CONFIRM which one to use everywhere.]**
 
 | Tool | Used for | Used by |
 | --- | --- | --- |
-| Online application (AutoJoin) | Applications | Applicants |
+| LFX Member Enrollment (AutoJoin) | Applications. See [Stage 2](../process/application.md). | Applicants |
 | HubSpot | The record of submissions and where each application stands | LF project lead, LF membership ops |
 | DocuSign | Sending the agreement and collecting signatures | LF membership ops |
-| Shared tracker | Pipeline status everyone can see | All three |
-| Registration form | Individuals asking for access | Member's people |
+| Shared tracker | Pipeline status. See [Tracker and statuses](tracker.md). | All three |
+| Registration form | Individual access requests. See [Onboarding](../process/onboarding.md). | Individuals at a member |
 | GitHub, Google Drive, Slack, LFX meetings | Collaboration after onboarding | Members |
 
 <details>
@@ -46,7 +49,7 @@ Two application links are in use. **[TO CONFIRM which one to use everywhere.]**
 | Form on the submissions subdomain | "Server not found" or an error page | November and December 2026 |
 | Google Form ("Appia member onboarding") | Used as the fallback | November and December 2026 |
 
-**[TO CONFIRM]** Check the first form works, then use one form only.
+**[TO CONFIRM]** ([T5](open-questions.md#t5)) Check the first form works, then use one form only.
 
 </details>
 

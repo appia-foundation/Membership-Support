@@ -135,7 +135,7 @@ export default function JoiningFlow() {
                       </ul>
                       <div className={styles.links}>
                         {s.links.map((l) => (
-                          <Link key={l.to} className={styles.linkBtn} to={l.to}>
+                          <Link key={l.to} className={styles.linkBtn} to={l.to} target="_blank" rel="noopener noreferrer">
                             {l.label} →
                           </Link>
                         ))}

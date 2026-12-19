@@ -114,7 +114,7 @@ Thanks,
 
 </details>
 
-**Short form** (as used in recent announcements to a Steering Committee list): "I am pleased to announce that [Organisation] has joined [Appia] as a [level] member. The onboarding of their members is now underway." Sent by [PL] where the Executive Director is away. **[TO CONFIRM who sends it.]**
+**Short form** (as used in recent announcements to a Steering Committee list): "I am pleased to announce that [Organisation] has joined [Appia] as a [level] member. The onboarding of their members is now underway." Sent by [PL] where the Executive Director is away. **[TO CONFIRM who sends it.]** ([T7](../reference/open-questions.md#t7))
 
 ## O5. Marketing notification
 

@@ -13,8 +13,8 @@ title: Email Rules and Index
 | **Name the owner** | Say who the applicant should write to. |
 | **Say what happens next** | And roughly when. |
 | **Fill every [square bracket]** | Delete any guidance before sending. |
-| **Link, do not attach** | Point to the documents on the website so everyone has the same version. |
-| **Never promise** | A change to the agreement, a fee waiver or a free tier. |
+| **Link, do not attach** | Point to the [Membership Agreement Package](../membership-agreement.md) so everyone has the same version. |
+| **Never promise** | A change to the agreement, a fee waiver or a free tier. See [Open questions](../reference/open-questions.md). |
 | **Offer a call and state your time zone** | Or link to a booking page. |
 
 Each template has a **Copy email** and a **Copy subject** button. Open "Show the email" to read it first.

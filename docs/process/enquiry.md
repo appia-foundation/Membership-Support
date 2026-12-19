@@ -55,10 +55,12 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 | Rule | Source | Status |
 | --- | --- | --- |
-| A non-member may give feedback or take part in a Working Group only if the Working Group Participants approve it and the non-member signs the Non-Member Agreement (Appendix C). | Working Group Charter, section 3 | In the agreement package |
-| The organisation's name is circulated to members first, in case of objections. | Team email, December 2026 | **[TO CONFIRM]** |
-| Non-members may attend 3 meetings before they must join. | Team email describing a Steering Committee policy, December 2026 | **[TO CONFIRM against approved minutes]** |
+| A non-member may give feedback or take part in a Working Group only if the Working Group Participants approve it and the non-member signs the [Non-Member Agreement (Appendix C)](../membership-agreement.md#appendix-c-non-member-agreement). | [Working Group Charter, non-member participation](../membership-agreement.md#wgc-non-member) | In the agreement package |
+| The organisation's name is circulated to members first, in case of objections. | Team email, December 2026 | **[TO CONFIRM]** ([G5](../reference/open-questions.md#g5)) |
+| Non-members may attend 3 meetings before they must join. | Team email describing a Steering Committee policy, December 2026 | **[TO CONFIRM against approved minutes]** ([G5](../reference/open-questions.md#g5)) |
 
 Until these are confirmed, refer requests to the Executive Director and the Working Group Chair. Use the [non-membership agreement email](../emails/agreement-emails.md#a8-non-membership-agreement-advisory-committee-or-other-non-members).
 
 </details>
+
+**References:** [Email rules](../emails/index.md) · [Levels and fees](../reference/membership-levels.md) · [Tracker statuses](../reference/tracker.md#statuses) · [Charter §7, Openness](../membership-agreement.md#pc-7) · [Working Group Charter, non-member participation](../membership-agreement.md#wgc-non-member) · [Appendix C](../membership-agreement.md#appendix-c-non-member-agreement)

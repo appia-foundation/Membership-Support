@@ -26,24 +26,44 @@ The single place that says how an organisation joins the Appia Foundation: the s
 
 ## The six stages
 
-| Stage | In one line | Lead |
-| --- | --- | --- |
-| [1. Enquiry](process/enquiry.md) | Reply fast, send the joining pack, log it. | LF project lead |
-| [2. Application](process/application.md) | Online application arrives, is checked and passed on. | LF project lead |
-| [3. Agreement](process/agreement.md) | Agreement goes out by DocuSign and the organisation signs. | LF membership ops |
-| [4. Countersignature](process/countersignature.md) | The Chair countersigns. Membership starts. | Chair |
-| [5. Onboarding](process/onboarding.md) | Contacts, logo, announcements and access. | LF project lead |
-| [6. After joining](process/after-joining.md) | Check in at 30 and 90 days. | Executive Director |
+| Stage | Entry condition | Exit condition | Lead | [Diagram](process/overview.md) steps |
+| --- | --- | --- | --- | --- |
+| [1. Enquiry](process/enquiry.md) | An organisation expresses interest | Joining pack sent, tracker row created | LF project lead | 1 to 2 |
+| [2. Application](process/application.md) | Online application submitted | Application validated against HubSpot | LF project lead | 3 to 5 |
+| [3. Agreement](process/agreement.md) | Application validated | Member signature received | LF membership ops | 6 to 7 |
+| [4. Countersignature](process/countersignature.md) | Member has signed | Agreement fully executed | Chair | 8 to 9 |
+| [5. Onboarding](process/onboarding.md) | Agreement fully executed | Contacts recorded, access granted | LF project lead | 10 to 13 |
+| [6. After joining](process/after-joining.md) | Onboarding complete | Member active in a working group | Executive Director | 14 |
 
-Leads are proposed. **[TO CONFIRM]**
+Leads are proposed. **[TO CONFIRM]** ([T1](reference/open-questions.md#t1))
 
 ## Six ground rules
 
 | Rule | What it means |
 | --- | --- |
-| **One owner** | Every enquiry has one named owner at every stage. When you pick it up, reply "I have this". |
-| **Copy the three** | The Executive Director, LF project lead and LF membership ops are copied on every email to a prospect or member. |
-| **One agreement** | The Membership Agreement is the same for everyone and is signed as is. No changes, no side letters. |
-| **Log it** | Record every enquiry, application and agreement in the tracker the same day. |
+| **One owner** | Every enquiry has one named owner at every stage. When you pick it up, reply "I have this". See [Roles](process/roles.md). |
+| **Copy the three** | The Executive Director, LF project lead and LF membership ops are copied on every email to a prospect or member. See [Email rules](emails/index.md). |
+| **One agreement** | The Membership Agreement is the same for everyone and is signed as is. No changes, no side letters. See the [package instructions](membership-agreement.md#package-instructions). |
+| **Log it** | Record every enquiry, application and agreement in the [tracker](reference/tracker.md) the same day, and cross-check HubSpot weekly. |
 | **Say what happens next** | Every message tells the applicant what to expect and roughly when. |
 | **Do not assume** | If you did not see a message, ask. What you can see is probably all there is. |
+
+<details>
+<summary>Terms and abbreviations</summary>
+
+| Term | Meaning |
+| --- | --- |
+| **ED, PL, MO** | Executive Director, LF project lead, LF membership operations. "The three" means all of them. |
+| **Chair** | The Chairperson of the Steering Committee ([Charter §6.2](membership-agreement.md#pc-6-2)), who countersigns for the Project. |
+| **Package** | The [Membership Agreement Package](membership-agreement.md): Membership Agreement, Project Charter, Working Group Charter, appendices and Project Sponsorship Agreement. |
+| **Fully executed** | Signed by the member and countersigned by the Project. Membership takes effect at this point ([Membership Agreement §2](membership-agreement.md#ma-2)). |
+| **Member** | The signing organisation and its Affiliates ([Charter §22.10](membership-agreement.md#pc-22-10)). |
+| **Member project lead** | The person a member names to lead its day-to-day participation. Not the LF project lead. |
+| **Online application** | LFX Member Enrollment, also called AutoJoin. See [Stage 2](process/application.md). |
+| **Project Team mailbox** | The shared mailbox that receives application notifications. See [Links and tools](reference/links.md). |
+| **HubSpot** | The Linux Foundation system that records submissions and pipeline stage. |
+| **LFID** | A Linux Foundation account, needed for the online application and LFX meeting tools. |
+| **Appia Fund** | The Linux Foundation Directed Fund that receives participation fees ([Project Sponsorship Agreement](membership-agreement.md#project-sponsorship-agreement)). |
+| **TO CONFIRM** | Not yet agreed. Each one is listed, with an identifier, in [Open questions](reference/open-questions.md). |
+
+</details>

@@ -3,7 +3,7 @@ sidebar_position: 2
 title: Roles and Responsibilities
 ---
 
-Owners are proposed and reflect how the work is done today. **[TO CONFIRM]**
+Owners are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T1](../reference/open-questions.md#t1))
 
 ## Who does what
 
@@ -20,7 +20,7 @@ Owners are proposed and reflect how the work is done today. **[TO CONFIRM]**
 
 | Role | Part |
 | --- | --- |
-| **Steering Committee** | Is told about each new member. Decides membership policy. **[TO CONFIRM whether it approves each new member.]** |
+| **Steering Committee** | Is told about each new member. Decides membership policy. **[TO CONFIRM whether it approves each new member.]** ([G2](../reference/open-questions.md#g2)) |
 | **LF / JDF governance and legal contact** | Answers legal and governance questions and any request for an exception. Escalation only. |
 | **Marketing team** | Coordinates announcements and the member listing once publicity is agreed. |
 | **Linux Foundation finance** | Invoices, payment links, supplier and tax forms. |

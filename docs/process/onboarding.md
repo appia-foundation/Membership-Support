@@ -21,8 +21,8 @@ import Checklist from '@site/src/components/Checklist';
 | Rule | Status |
 | --- | --- |
 | No access until the agreement is fully executed. | Standing practice. The onboarding emails have said this since May 2026. |
-| Whether a member can take part before its fee is paid. | **[TO CONFIRM]** Open question. Do not tell a member either way. |
-| The Project may use a member's name and logo to identify it as a member, subject to the member's branding guidelines (Charter section 13.1). | We still ask for permission before any announcement. |
+| Whether a member can take part before its fee is paid. | **[TO CONFIRM]** ([G1](../reference/open-questions.md#g1)) Open question. Do not tell a member either way. |
+| The Project may use a member's name and logo to identify it as a member, subject to the member's branding guidelines ([Charter §13.1](../membership-agreement.md#pc-13-1)). | We still ask for permission before any announcement. |
 
 </details>
 
@@ -35,7 +35,7 @@ import Checklist from '@site/src/components/Checklist';
 | Primary contact | Holds the vote |
 | Alternate contact | Stands in for the primary contact |
 | PR or marketing contact | Announcements |
-| Logo (SVG preferred) and link | Website member listing |
+| Logo (SVG preferred) and link | Website member listing. Check the [application](application.md) first: the applicant may already have uploaded one and opted in. |
 | Publicity permission | Nothing is published without it |
 
 </details>
@@ -74,7 +74,7 @@ HubSpot holds the registration submissions. The registration form has failed for
     {text: 'Registration received for each person'},
     {text: 'GitHub, Drive, Slack and mailing list access granted', email: {label: 'O6', to: '/docs/emails/onboarding-emails#o6-registration-received-and-access-confirmed'}},
     {text: 'Invoice raised and payment tracked by LF membership ops'},
-    {text: '30-day check-in in the diary'},
+    {text: '30-day check-in scheduled'},
   ]}
 />
 
@@ -90,3 +90,5 @@ HubSpot holds the registration submissions. The registration form has failed for
 | After that | Personal contact. Check the emails are going to the right person. | Executive Director |
 
 </details>
+
+**References:** [Charter §13.1, Participant Name or Marks](../membership-agreement.md#pc-13-1) · [Charter §22.10, Member](../membership-agreement.md#pc-22-10) · [Registration form faults](../reference/links.md) · [Onboarding emails](../emails/onboarding-emails.md)

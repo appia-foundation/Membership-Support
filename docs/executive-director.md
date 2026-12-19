@@ -6,7 +6,7 @@ description: The Executive Director's part in bringing in a new member, on one p
 
 import Checklist from '@site/src/components/Checklist';
 
-Your part in bringing in a new member, on one page. You open the door and keep the relationship. The LF project lead runs the paperwork and tells you where things stand.
+The Executive Director's responsibilities in the joining process, on one page. The Executive Director owns the relationship and any governance escalation. The LF project lead owns process execution and the system records. Full allocation: [Roles and responsibilities](process/roles.md).
 
 ## Your tasks
 
@@ -14,12 +14,12 @@ Your part in bringing in a new member, on one page. You open the door and keep t
 | --- | --- | --- |
 | **An organisation shows interest** | Tell them the four standard points below. Introduce the LF project lead as their contact for joining. Copy LF membership ops. | [P0 Introduction](emails/prospect-emails.md#p0-introduction-to-the-lf-project-lead) |
 | **You passed it on without an email to them** | Hand over internally and name the owner. | [P1 Handoff](emails/prospect-emails.md#p1-handoff-to-the-lf-team) |
-| **Each week** | Look at the tracker with the LF project lead and LF membership ops. Ask about anything stuck for more than 2 weeks. | |
-| **Agreement unsigned after 5 weeks** | Contact your sponsor at the organisation directly. | |
-| **Chair has not countersigned after 5 working days** | Tell the organisation it is in hand. | |
+| **Each week** | Review the [tracker](reference/tracker.md) with the LF project lead and LF membership ops. Ask about anything stuck for more than 2 weeks. | |
+| **Agreement unsigned after 5 weeks** | Contact your sponsor at the organisation directly. See the [follow-up schedule](process/agreement.md). | |
+| **Chair has not countersigned after 5 working days** | Tell the organisation it is in hand. See [Countersignature](process/countersignature.md). | |
 | **Agreement fully executed** | Tell the Steering Committee. | [O4 Steering notification](emails/onboarding-emails.md#o4-steering-committee-notification) |
 | **30 days after joining** | Check in with the new member. | [O7 30-day check-in](emails/onboarding-emails.md#o7-30-day-check-in) |
-| **90 days after joining** | Check someone from the member is in a working group. If not, find out why. | |
+| **90 days after joining** | Check someone from the member is in a working group. If not, find out why. See [After joining](process/after-joining.md). | |
 | **A policy question comes up** | Take it to the Steering Committee. Do not answer it yourself. See [Open questions](reference/open-questions.md). | |
 
 ## The four things to tell every prospect
@@ -28,8 +28,8 @@ Your part in bringing in a new member, on one page. You open the door and keep t
 | --- | --- |
 | 1 | The LF project lead is your contact for joining and will send the steps. |
 | 2 | You apply online. The agreement then comes to your signatory by DocuSign. |
-| 3 | The agreement is the same for every member and is signed as is. It cannot be changed and there are no side letters. |
-| 4 | There are three levels: Steering ($50,000), General ($25,000) and Contributor ($1,000) a year. Steering and General also need Linux Foundation membership. |
+| 3 | The [agreement](membership-agreement.md) is the same for every member and is signed as is. It cannot be changed and there are no side letters. |
+| 4 | There are three levels: Steering ($50,000), General ($25,000) and Contributor ($1,000) a year. Steering and General also need Linux Foundation membership. See [Levels and fees](reference/membership-levels.md). |
 
 ## Checklist for each organisation
 
@@ -57,11 +57,11 @@ Your part in bringing in a new member, on one page. You open the door and keep t
 | If they ask... | Say | Do not say |
 | --- | --- | --- |
 | Can we change the agreement? | "It is the same for every member and is signed as is." | "I will see what we can do." |
-| Is there a free or non-profit level? | "There are three levels. Contributor is $1,000 a year." | "Non-profits join free." |
+| Is there a free or non-profit level? | "There are three levels. Contributor is $1,000 a year." Open question [G3](reference/open-questions.md#g3). | "Non-profits join free." |
 | Are we in? | "You are a member once the Chair has countersigned." | "You are in" before that. |
-| Can we start before we pay? | "I will confirm and come back to you." This is an open question. | Yes or no. |
-| Can we observe meetings first? | "I will check with the working group and come back to you." | "Just join the call." |
-| Can we have a Steering seat? | "I will come back to you on how Steering seats work." This is an open question. | Any promise. |
+| Can we start before we pay? | "I will confirm and come back to you." Open question [G1](reference/open-questions.md#g1). | Yes or no. |
+| Can we observe meetings first? | "I will check with the working group and come back to you." Open question [G5](reference/open-questions.md#g5). | "Just join the call." |
+| Can we have a Steering seat? | "I will come back to you on how Steering seats work." Open question [G4](reference/open-questions.md#g4). | Any promise. |
 
 <details>
 <summary>Who to ask</summary>
@@ -71,29 +71,29 @@ Your part in bringing in a new member, on one page. You open the door and keep t
 | Where an application stands | LF project lead |
 | Whether the agreement was sent or signed, invoices, payment, supplier forms | LF membership ops |
 | What the agreement or Charter means, or a request for an exception | LF / JDF governance and legal contact, through the LF project lead |
-| Membership policy | Steering Committee |
+| Membership policy | Steering Committee. Pending items are in [Open questions](reference/open-questions.md). |
 
 </details>
 
 <details>
-<summary>The tools, in plain terms</summary>
+<summary>Systems of record</summary>
 
-You do not need to use these. It helps to know what they are when someone mentions them.
+The Executive Director does not need access to these, but status reports will refer to them. Links are in [Links and tools](reference/links.md).
 
 | Tool | What it is | Who uses it |
 | --- | --- | --- |
-| **Online application (AutoJoin)** | The form an organisation fills in to apply. Sends an automatic notification to the Project Team mailbox. | Applicant |
-| **HubSpot** | The LF record of every application and where it stands. If an organisation says it has applied, this is where that is checked. | LF project lead, LF membership ops |
-| **DocuSign** | Sends the agreement for signature and reminds the Chair to countersign. | LF membership ops |
-| **Tracker** | The shared list of every prospect and its status. | All three |
-| **Registration form** | Each person at a new member fills it in to get GitHub, Drive and Slack access. | Member's people |
+| **LFX Member Enrollment (AutoJoin)** | The online application. On submission it creates the record and notifies the Project Team mailbox. See [Stage 2](process/application.md). | Applicant |
+| **HubSpot** | The Linux Foundation record of each submission and its pipeline stage. A claim that an organisation has applied is verified here. | LF project lead, LF membership ops |
+| **DocuSign** | Routes the agreement to the authorised signatory, then to the Chair, with automatic reminders. | LF membership ops |
+| **Tracker** | The shared pipeline record, with the [statuses](reference/tracker.md#statuses) used in this guide. | All three |
+| **Registration form** | Completed by each individual at a member to request GitHub, Drive and Slack access. See [Onboarding](process/onboarding.md). | Member's people |
 
 </details>
 
 <details>
-<summary>What you can assume, and what you cannot</summary>
+<summary>Working assumptions</summary>
 
-| Assume | Do not assume |
+| Safe to assume | Not safe to assume |
 | --- | --- |
 | If you were not copied, it probably did not happen. | That other correspondence is going on that you cannot see. |
 | The LF project lead owns it once they reply "I have this". | That copying several people means one of them has picked it up. |

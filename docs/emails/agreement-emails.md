@@ -30,7 +30,7 @@ Thanks,
 
 </details>
 
-**[TO CONFIRM]** Recent requests have been sent to the Joint Development Foundation support mailbox (support@jointdevelopment.org), addressed to the membership operations contact, in a short form: "Could you forward the Appia membership agreement to [Organisation] at the [level] level?" Confirm which address is the right route.
+**[TO CONFIRM]** ([T3](../reference/open-questions.md#t3)) Recent requests have been sent to the Joint Development Foundation support mailbox (support@jointdevelopment.org), addressed to the membership operations contact, in a short form: "Could you forward the Appia membership agreement to [Organisation] at the [level] level?" Confirm which address is the right route.
 
 ## A2. Agreement sent
 

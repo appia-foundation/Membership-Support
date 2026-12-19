@@ -56,7 +56,7 @@ function HomepageHeader() {
 const ABOUT = [
   { label: 'What it is', text: 'One agreed way to bring in a new member, so every organisation gets the same answers and nothing is left without an owner.' },
   { label: 'Who it is for', text: 'The Executive Director, the Linux Foundation project lead and Linux Foundation membership operations.' },
-  { label: 'How to use it', text: 'Find your situation, follow the numbered steps, copy the email. Detail stays folded away until you need it.' },
+  { label: 'How to use it', text: 'Find the stage, follow the numbered steps, copy the email. Detail, clause references and open questions are one click away.' },
   { label: 'Status', text: 'Draft for review in January 2027. Points marked TO CONFIRM are not yet agreed.' },
 ];
 

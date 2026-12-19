@@ -11,7 +11,7 @@ All three people must be able to see where every organisation stands without cha
 | **Cross-check HubSpot weekly** | HubSpot holds the actual submissions. If an organisation says it has applied, check there. |
 | **Review it weekly** | Anything with no action for 2 weeks, anything waiting on the Chair, anything signed but not onboarded |
 
-Which system is the single record has not been settled. **[TO CONFIRM]**
+Which system is the single record has not been settled. **[TO CONFIRM]** ([T2](open-questions.md#t2))
 
 ## Statuses
 

@@ -45,7 +45,7 @@ export default function Checklist({id, title, items}) {
               <input type="checkbox" checked={done.includes(i)} onChange={() => toggle(i)} />
               <span>{item.text}</span>
             </label>
-            {item.email && <Link className={styles.email} to={item.email.to}>✉ {item.email.label}</Link>}
+            {item.email && <Link className={styles.email} to={item.email.to} target="_blank" rel="noopener noreferrer">✉ {item.email.label}</Link>}
           </li>
         ))}
       </ul>
