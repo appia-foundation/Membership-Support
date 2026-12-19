@@ -9,7 +9,7 @@ import JoiningFlow from '@site/src/components/JoiningFlow';
 import styles from './index.module.css';
 
 const SITUATIONS = [
-  { icon: '👋', accent: 'navy', title: 'A new organisation has shown interest', cta: 'Hand off and send the joining pack', to: '/docs/process/enquiry' },
+  { icon: '👋', accent: 'navy', title: 'A new organisation has shown interest', cta: 'Introduce, hand off, send the joining pack', to: '/docs/process/enquiry' },
   { icon: '📥', accent: 'blue', title: 'An application has come in', cta: 'Review it and trigger DocuSign', to: '/docs/process/application' },
   { icon: '✍️', accent: 'amber', title: 'An agreement is out for signature', cta: 'Check in, handle requests for changes', to: '/docs/process/agreement' },
   { icon: '🖋️', accent: 'teal', title: 'Signed: the Chair needs to countersign', cta: 'Countersign and confirm', to: '/docs/process/countersignature' },
@@ -18,14 +18,14 @@ const SITUATIONS = [
 ];
 
 const SECTIONS = [
-  { title: 'Getting started', description: 'Who is involved, how the guide works and where to begin.', to: '/docs/getting-started' },
-  { title: 'Process overview', description: 'The whole journey from first enquiry to onboarded member, with service levels.', to: '/docs/process/overview' },
-  { title: 'Roles and responsibilities', description: 'Who owns each step: Executive Director, LF project lead, membership ops, Chair.', to: '/docs/process/roles' },
-  { title: 'Email templates', description: 'Boilerplate emails for prospects, agreements and onboarding, with To/Cc rules.', to: '/docs/emails' },
-  { title: 'Levels and fees', description: 'Steering, General and Contributor membership, and the non-negotiable agreement.', to: '/docs/reference/membership-levels' },
-  { title: 'FAQ', description: 'Standard answers to the questions applicants ask most.', to: '/docs/reference/faq' },
-  { title: 'Tracker', description: 'What to record for every prospect and application.', to: '/docs/reference/tracker' },
-  { title: 'Links', description: 'AutoJoin, DocuSign, registration form, GitHub and Drive in one place.', to: '/docs/reference/links' },
+  { title: 'Start here', description: 'What this guide is, the six stages and the ground rules.', to: '/docs/getting-started' },
+  { title: 'Executive Director', description: 'Your tasks, a tick list for each organisation, and what to say.', to: '/docs/executive-director' },
+  { title: 'Process overview', description: 'The whole journey on one page. Click a step to see what to do.', to: '/docs/process/overview' },
+  { title: 'Email templates', description: 'Ready-to-copy emails with To and Cc for every step.', to: '/docs/emails' },
+  { title: 'Levels and fees', description: 'Steering, General and Contributor, and the payment terms.', to: '/docs/reference/membership-levels' },
+  { title: 'The agreement at a glance', description: 'What the Membership Agreement Package says, in plain terms.', to: '/docs/reference/agreement-package' },
+  { title: 'FAQ', description: 'Standard answers to the questions applicants ask.', to: '/docs/reference/faq' },
+  { title: 'Open questions', description: 'Everything not yet agreed, with a proposed owner.', to: '/docs/reference/open-questions' },
 ];
 
 function HomepageHeader() {
@@ -37,8 +37,8 @@ function HomepageHeader() {
           Membership Support
         </Heading>
         <p className="hero__subtitle">
-          Everything needed to bring a new organisation into the Appia Foundation:
-          the steps, who owns each one, the emails to send and the answers to common questions.
+          How an organisation joins the Appia Foundation, from first conversation to active member:
+          the steps, who owns each one and the emails to send.
         </p>
         <div className={styles.buttons}>
           <Link className="button button--secondary button--lg" to="/docs/getting-started">
@@ -50,6 +50,30 @@ function HomepageHeader() {
         </div>
       </div>
     </header>
+  );
+}
+
+const ABOUT = [
+  { label: 'What it is', text: 'One agreed way to bring in a new member, so every organisation gets the same answers and nothing is left without an owner.' },
+  { label: 'Who it is for', text: 'The Executive Director, the Linux Foundation project lead and Linux Foundation membership operations.' },
+  { label: 'How to use it', text: 'Find your situation, follow the numbered steps, copy the email. Detail stays folded away until you need it.' },
+  { label: 'Status', text: 'Draft for review in January 2027. Points marked TO CONFIRM are not yet agreed.' },
+];
+
+function About() {
+  return (
+    <section className={styles.about}>
+      <div className="container">
+        <div className={styles.aboutGrid}>
+          {ABOUT.map((item) => (
+            <div key={item.label} className={styles.aboutItem}>
+              <span className={styles.aboutLabel}>{item.label}</span>
+              <p>{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 }
 
@@ -98,6 +122,7 @@ export default function Home() {
       description="How an organisation joins the Appia Foundation: process, roles, email templates and reference.">
       <HomepageHeader />
       <main>
+        <About />
         <Cards title="Guide sections" items={SECTIONS} />
         <Situations />
         <JoiningFlow />

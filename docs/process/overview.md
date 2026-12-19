@@ -5,59 +5,53 @@ title: Process Overview
 
 import WireDiagram from '@site/src/components/WireDiagram';
 
-This page shows the whole journey from first contact to an active member, with the handoff points where applications most often stall.
-
-## End-to-end flow
+The whole journey on one page. Click any box to see what to do and which email to send.
 
 <WireDiagram />
 
-## What is automated
+<details>
+<summary>What is automated</summary>
 
-| Step | How it is automated |
+| Step | How |
 | --- | --- |
-| Online application (AutoJoin) | The submission is recorded automatically. HubSpot holds all registration submissions. |
+| Online application (AutoJoin) | The submission is recorded automatically. HubSpot holds all submissions. |
 | Notification to the Project Team | An email goes to the Project Team mailbox as soon as an application is submitted. |
 | Chair countersignature | DocuSign sends the Chair an automatic reminder. |
 | Individual registration form | HubSpot holds all registration submissions. **[TO CONFIRM how new registrations reach the LF project lead.]** |
 
-Everything else is done by a person: validating the application, sending the agreement, check-ins, the onboarding and notification emails, and granting access. The check-ins and reminders are candidates for automation later.
+Everything else is done by a person.
 
-## Stages, triggers and outputs
+</details>
 
-| Stage | Trigger | Output | Handoff to |
-| --- | --- | --- | --- |
-| 1. Enquiry | Contact from a prospective member, or an introduction from a member or the Executive Director | Joining pack sent; tracker row created; named owner | Applicant (to apply) |
-| 2. Application | Applicant submits the online application | Notification received; submission validated; tracker updated | Membership operations |
-| 3. Agreement | Submission validated | Agreement sent by DocuSign; member signature received | Chair |
-| 4. Countersignature | Member has signed | Chair has countersigned; agreement fully executed | Linux Foundation project lead |
-| 5. Onboarding | Agreement fully executed | Contacts, logo and permissions collected; individuals registered and given access | Executive Director |
-| 6. After joining | Onboarding complete | Check-ins; member taking part | Ongoing |
-
-## Where it tends to stall
+<details>
+<summary>Where it tends to stall, and what to do</summary>
 
 | Where | Why | What to do |
 | --- | --- | --- |
-| Between enquiry and application | The prospect has the pack but nobody is following up. Internal sign-off on their side takes time. | Follow up on a set schedule. See [Enquiry](enquiry.md). |
-| Submitted but not noticed | The notification goes to a shared mailbox and nobody acts on it. | A named person checks the mailbox and replies to the thread. See [Application](application.md). |
-| Agreement sent to the wrong person | The agreement goes to someone other than the person who applied. | Always send to the authorised signatory named on the application and copy the applicant. See [Agreement](agreement.md). |
-| Member legal review | Their legal team reads the agreement and asks for changes. | Explain once, clearly, that it is signed as is. See [FAQ](../reference/faq.md). |
-| Waiting for the Chair | The countersignature request is missed. | Automatic reminder, then a personal nudge. See [Countersignature](countersignature.md). |
-| Signed but not onboarded | The member waits for a next step that nobody has sent. | Onboarding email goes out the same working day the agreement is fully executed. See [Onboarding](onboarding.md). |
-| Joined but silent | Nobody takes responsibility for engagement. | 30-day check-in and an owner. See [After joining](after-joining.md). |
+| Between enquiry and application | Nobody is following up | Follow up at 2 and 4 weeks. See [Enquiry](enquiry.md). |
+| Submitted but not noticed | The notification goes to a shared mailbox | A named person checks it daily and cross-checks HubSpot. See [Application](application.md). |
+| Signed outside the online route | The organisation used its own signing process, so nothing was recorded | Ask LF membership ops for the signed document before treating it as signed. See [Agreement](agreement.md). |
+| Agreement sent to the wrong person | It went to someone other than the applicant | Send to the signatory, copy the applicant. |
+| Member legal review | Their legal team asks for changes | Say once, clearly, that it is signed as is. See [FAQ](../reference/faq.md). |
+| Waiting for the Chair | The request is missed | Automatic reminder, then a personal one. See [Countersignature](countersignature.md). |
+| Signed but not onboarded | Nobody sent the next step, or it went to the wrong contact | Onboarding email the same day. See [Onboarding](onboarding.md). |
+| Joined but silent | Nobody owns engagement | 30 and 90 day checks. See [After joining](after-joining.md). |
 
-## Proposed service levels
+</details>
 
-:::note Proposed, not agreed
-These targets are suggestions for discussion. **[TO CONFIRM]** at the January process meeting.
-:::
+<details>
+<summary>Proposed service levels</summary>
+
+These are suggestions for the January 2027 process meeting. **[TO CONFIRM]**
 
 | Step | Target |
 | --- | --- |
-| Acknowledge a new enquiry | Within 2 working days |
-| Send the joining pack | With the acknowledgement |
-| Validate a submitted application | Within 2 working days of the notification |
-| Send the agreement for signature | Within 2 working days of validation |
-| Follow up on an unsigned agreement | After 1 week, then every 2 weeks |
-| Chair countersignature | Within 3 working days of the member's signature |
-| Send the onboarding email | Same working day the agreement is fully executed |
-| Check in after joining | 30 days after the agreement is fully executed |
+| Acknowledge an enquiry and send the joining pack | 2 working days |
+| Validate an application | 2 working days from the notification |
+| Send the agreement | 2 working days from validation |
+| Follow up an unsigned agreement | After 1 week, then every 2 weeks |
+| Chair countersignature | 3 working days from the member's signature |
+| Onboarding email | Same working day the agreement is fully executed |
+| Check-ins | 30 and 90 days after joining |
+
+</details>

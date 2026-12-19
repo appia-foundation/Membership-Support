@@ -1,31 +1,36 @@
 ---
-sidebar_position: 3
+sidebar_position: 5
 title: Tracker and Statuses
 ---
 
-All three of the Executive Director, the LF project lead and LF membership operations must be able to see where every enquiry and application stands without chasing threads.
+All three people must be able to see where every organisation stands without chasing threads.
 
-:::caution Source of truth
-Which system is the single record (the shared tracker or the Linux Foundation membership system) has not been settled. **[TO CONFIRM]** Until it is, update the shared tracker and check it against the membership system weekly.
-:::
+| Rule | Detail |
+| --- | --- |
+| **Update it the same day** | Every enquiry, application, signature and handoff |
+| **Cross-check HubSpot weekly** | HubSpot holds the actual submissions. If an organisation says it has applied, check there. |
+| **Review it weekly** | Anything with no action for 2 weeks, anything waiting on the Chair, anything signed but not onboarded |
+
+Which system is the single record has not been settled. **[TO CONFIRM]**
 
 ## Statuses
 
 | Status | Meaning | Owner |
 | --- | --- | --- |
 | Enquiry | Contact received, owner named | LF project lead |
-| Joining pack sent | P2 sent | LF project lead |
-| Applied | Online application submitted | LF project lead |
-| Validated | Submission reviewed and correct | LF project lead |
-| Agreement sent | DocuSign sent | Membership operations |
-| Member signed | Member's signature received | Membership operations |
-| Fully executed | Chair has countersigned | Membership operations |
+| Joining pack sent | Pack sent | LF project lead |
+| Applied | Online application submitted and seen in HubSpot | LF project lead |
+| Validated | Application checked and correct | LF project lead |
+| Agreement sent | DocuSign sent | LF membership ops |
+| Member signed | Signed document received | LF membership ops |
+| Fully executed | Chair has countersigned | LF membership ops |
 | Onboarding | Onboarding email sent, access in progress | LF project lead |
 | Active | Contacts confirmed, access granted, taking part | Executive Director |
-| On hold | Applicant paused, with a review date | Owner at the time |
-| Closed | Applicant declined or did not respond after follow-up | Executive Director |
+| On hold | Paused, with a review date | Owner at the time |
+| Closed | Declined, or no response after follow-up | Executive Director |
 
-## Fields
+<details>
+<summary>Fields to record</summary>
 
 | Field | Notes |
 | --- | --- |
@@ -33,16 +38,14 @@ Which system is the single record (the shared tracker or the Linux Foundation me
 | Level | Steering, General or Contributor |
 | Status | From the table above |
 | Owner | One named person |
-| Date of last action | |
+| Last action and date | |
 | Next action and date | |
-| Contacts | Applicant, authorised signatory, primary, billing, project lead, PR |
+| Contacts | Applicant, signatory, primary, billing, project lead, PR |
 | Linux Foundation membership | Yes, no or to confirm |
-| Agreement sent, member signed, fully executed | Dates |
+| Agreement dates | Sent, member signed, fully executed |
 | Fee, invoice and payment | Amount, invoice date, paid date |
 | Logo and publicity permission | Received, pending or declined |
-| Registrations and access | Names of participants and dates access granted |
-| Notes | Anything unusual, such as a request to change the agreement |
+| Registrations and access | People and the dates access was granted |
+| Notes | Anything unusual, such as a request to change the agreement or to sign another way |
 
-## Weekly review
-
-A short weekly review of the tracker by the three people. Look at anything with no action for more than 2 weeks, anything waiting on the Chair, and anything signed but not onboarded.
+</details>

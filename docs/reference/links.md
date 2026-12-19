@@ -1,9 +1,9 @@
 ---
-sidebar_position: 4
+sidebar_position: 6
 title: Links and Tools
 ---
 
-## Public
+## Public links
 
 | What | Link |
 | --- | --- |
@@ -11,34 +11,52 @@ title: Links and Tools
 | Join page | https://appiafoundation.org/join/ |
 | Online application (AutoJoin) | https://join.appiafoundation.org/ |
 | Linux Foundation enrolment link for Appia | https://enrollment.lfx.linuxfoundation.org/?project=appia-fund |
-| Launch white paper | https://appiafoundation.org/wp-content/uploads/sites/6/2026/06/appia_foundation_execsum061626a.pdf |
+| White paper (executive summary) | https://appiafoundation.org/executive-summary |
 | GitHub organisation | https://github.com/appia-foundation |
+| JDF Good Standing Policy | https://jointdevelopment.org/policies/good-standing-policy |
+| JDF Antitrust Policy | https://jointdevelopment.org/policies/antitrust-policy/ |
 | Trademark policy | https://jointdevelopment.org/policies/trademark-policy/ |
 
-**[TO CONFIRM]** Two application links are in use: the join subdomain and the enrolment link. Decide which one the website and the emails use, and use it everywhere.
+Two application links are in use. **[TO CONFIRM which one to use everywhere.]**
 
-## Mailboxes and lists
+## Mailboxes
 
 | Purpose | Address |
 | --- | --- |
-| Discuss membership (shown on the Join page) | appia-members at appiafoundation.org |
+| Membership enquiries (shown on the Join page) | appia-members at appiafoundation.org |
 | Project Team mailbox (receives application notifications) | membership at appiafoundation.org |
-
-## Internal
-
-| What | Notes |
-| --- | --- |
-| Registration form for individuals | Link in the marketing onboarding templates. **[TO CONFIRM]** A second form (a Google Form) has also been used. In November 2026 one applicant could not reach the first form (server not found) and was sent the second. Check the first link works, then retire one. |
-| Onboarding responses sheet | Shared Drive: Appia member onboarding |
-| Member onboarding email templates and tracker | Shared Drive: Marketing, Member Onboarding |
-| Project formation and hand-off checklist | Shared Drive |
 
 ## Tools
 
-| Tool | Used for |
+| Tool | Used for | Used by |
+| --- | --- | --- |
+| Online application (AutoJoin) | Applications | Applicants |
+| HubSpot | The record of submissions and where each application stands | LF project lead, LF membership ops |
+| DocuSign | Sending the agreement and collecting signatures | LF membership ops |
+| Shared tracker | Pipeline status everyone can see | All three |
+| Registration form | Individuals asking for access | Member's people |
+| GitHub, Google Drive, Slack, LFX meetings | Collaboration after onboarding | Members |
+
+<details>
+<summary>Registration form: known faults</summary>
+
+| Form | Fault | Seen |
+| --- | --- | --- |
+| Form on the submissions subdomain | Blocked by at least one corporate network. Worked from a phone connection. | May 2026 |
+| Form on the submissions subdomain | "Server not found" or an error page | November and December 2026 |
+| Google Form ("Appia member onboarding") | Used as the fallback | November and December 2026 |
+
+**[TO CONFIRM]** Check the first form works, then use one form only.
+
+</details>
+
+<details>
+<summary>Internal files (shared Drive)</summary>
+
+| What | Where |
 | --- | --- |
-| Online application (AutoJoin) | Collecting applications |
-| DocuSign | Sending and collecting signatures |
-| Linux Foundation membership system | Opportunities, quotes and invoices |
-| Shared tracker | Pipeline status |
-| GitHub, Google Drive, Slack | Collaboration access after onboarding |
+| Onboarding responses sheet | Appia member onboarding |
+| Marketing onboarding templates | Marketing, Member Onboarding |
+| Project formation and hand-off checklist | Shared Drive |
+
+</details>

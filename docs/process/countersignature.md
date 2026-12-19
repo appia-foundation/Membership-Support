@@ -15,33 +15,36 @@ import QuickGuide from '@site/src/components/QuickGuide';
 />
 
 <details>
-<summary>Full detail and edge cases</summary>
+<summary>Why this step matters</summary>
 
-## Goal
+The Membership Agreement becomes effective when the Project countersigns it. Until then the organisation is not a member and cannot be given access.
 
-Have the agreement countersigned promptly so the membership becomes effective.
+| Document | Countersigned by |
+| --- | --- |
+| Membership Agreement | Chairperson of the Steering Committee, for the Project |
+| Project Sponsorship Agreement | A Linux Foundation signatory |
 
-## Why this step matters
+**[TO CONFIRM]** the order of the two signatures.
 
-The Membership Agreement becomes effective when it is countersigned by the Project. Until then, the organisation is not a member.
+</details>
 
-## Steps
+<details>
+<summary>The Chair's part</summary>
 
-1. **The member signs.** Membership operations sees the completed signature and updates the tracker to "Member signed".
-2. **The agreement goes to the Chair.** It is routed by DocuSign to the Steering Committee Chair to countersign for the Project.
-3. **An automatic reminder** goes to the Chair so the request is not missed. If the Chair has not signed after 3 working days, the LF project lead sends a personal nudge using the [Chair reminder email](../emails/agreement-emails.md).
-4. **The Linux Foundation countersigns** the Project Sponsorship Agreement where it applies. **[TO CONFIRM the sequence and signatory]**
-5. **The agreement is fully executed.** Membership operations confirms to the Executive Director and the LF project lead, and updates the tracker to "Fully executed".
-6. **Onboarding starts the same day.** See [Onboarding](onboarding.md).
+| The Chair... | Notes |
+| --- | --- |
+| Countersigns within 3 working days | Proposed target |
+| Says so when away | The Charter lets the Chairperson delegate responsibilities (section 6.2). **[TO CONFIRM who the delegate is.]** |
+| Raises any concern about an organisation before signing | With the Executive Director |
 
-## Chair's responsibilities
+</details>
 
-- Countersign each agreement within 3 working days.
-- Say so if they will be away, so a delegate can be arranged. **[TO CONFIRM whether a delegate may sign]**
-- Raise any concern about an organisation with the Executive Director before signing, not after.
+<details>
+<summary>If it is delayed</summary>
 
-## If the Chair is slow
-
-Do not let the applicant find out first. If a countersignature is delayed beyond 5 working days, the Executive Director tells the member that it is in hand.
+| Delay | Action | Who |
+| --- | --- | --- |
+| 3 working days | [Personal reminder](../emails/agreement-emails.md#a6-chair-reminder) | LF project lead |
+| 5 working days | Tell the organisation it is in hand | Executive Director |
 
 </details>

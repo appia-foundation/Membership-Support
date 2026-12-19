@@ -1,68 +1,117 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 title: FAQ
 ---
 
-## For applicants
+Standard answers. Click a question to open it.
 
-### Can we change the Membership Agreement?
+## From applicants
 
-No. The Membership Agreement is the same for every member and is signed as is. Every member has signed it on the same terms and conditions, so that everyone works under the same rules. Redlines, amendments and side letters are not accepted. Questions about what it means can go to the Linux Foundation project lead or to the Chair.
+<details>
+<summary>Can we change the Membership Agreement?</summary>
 
-### Where can we read the agreement before applying?
+No. It is the same for every member and is signed as is. Redlines, amendments and side letters are not accepted. Questions about what it means can go to the LF project lead.
 
-On the Appia Foundation website: [link to Membership Agreement Package]. It includes the Membership Agreement, the Project Charter, the Working Group Charter(s) and the Project Sponsorship Agreement.
+</details>
 
-### How long does it take?
+<details>
+<summary>Where can we read the agreement before applying?</summary>
 
-It depends mainly on your internal reviews. Once you have applied, we aim to validate within 2 working days and send the agreement for signature within 2 working days after that. The Chair then countersigns, normally within a few days.
+In the Membership Agreement Package: the Membership Agreement, Project Charter, Working Group Charter and Project Sponsorship Agreement. **[TO CONFIRM: the package is not yet linked on the website. Until it is, the LF project lead sends the current PDF.]** See [The agreement at a glance](agreement-package.md).
 
-### Who signs the agreement?
+</details>
 
-Your authorised signatory signs first. The Chair of the Appia Steering Committee countersigns for the Project. The agreement takes effect when it is countersigned.
+<details>
+<summary>What does it cost?</summary>
 
-### What does it cost?
+Steering $50,000, General $25,000, Contributor $1,000 a year, due within 30 days of signing. See [Levels and fees](membership-levels.md).
 
-See [Membership levels and fees](membership-levels.md).
+</details>
 
-### Do we need to be a Linux Foundation member?
+<details>
+<summary>Do we need to be a Linux Foundation member?</summary>
 
-Steering and General levels require it. We can check your status for you.
+Yes for Steering and General. We can check your status. **[TO CONFIRM for Contributor.]**
 
-### Is there a free tier for non-profits or universities?
+</details>
 
-No. The agreement has three levels and the Steering Committee has not approved a free tier. Contributor membership is the lowest-cost route. **[TO CONFIRM: any decision to change this.]**
+<details>
+<summary>Is there a free tier for non-profits or universities?</summary>
 
-### Can we take part before we join?
+No. The agreement has three levels and the Steering Committee has not approved a free tier. Contributor is the lowest-cost route.
 
-**[TO CONFIRM]** Observer attendance at meetings is not yet governed by a written rule. Refer such requests to the Executive Director.
+</details>
 
-### Can we sign using our own e-signature system or letterhead?
+<details>
+<summary>Who signs, and how long does it take?</summary>
 
-Not without checking first. Tell the Linux Foundation project lead, who will ask the governance and legal contact.
+Your authorised signatory signs by DocuSign. The Chair of the Steering Committee countersigns, and membership starts then. Our side takes a few working days. The rest depends on your internal review.
+
+</details>
+
+<details>
+<summary>Can we sign with our own e-signature system, letterhead or contract?</summary>
+
+Not without checking first. Tell the LF project lead, who will ask the governance and legal contact. We cannot sign a different contract or a side letter.
+
+</details>
+
+<details>
+<summary>Your finance team needs supplier forms, a W-9 or a purchase order</summary>
+
+That is normal. Send them to LF membership ops, who work with Linux Foundation finance.
+
+</details>
+
+<details>
+<summary>Can we take part before we join?</summary>
+
+Only with the Working Group's approval and a signed Non-Member Agreement. **[TO CONFIRM the limit on the number of meetings.]** Refer requests to the Executive Director.
+
+</details>
+
+<details>
+<summary>Can colleagues from a sister company take part?</summary>
+
+A membership covers the organisation and its affiliates (more than 50% control). Each person registers with their work email.
+
+</details>
 
 ## For the team
 
-### Can a member be onboarded and take part before its payment arrives?
+<details>
+<summary>Can a member start before its payment arrives?</summary>
 
-**[TO CONFIRM]** Current practice has been to welcome members on signature. It is not recorded whether this is standing practice or a one-off Steering Committee decision. A decision is needed from the Linux Foundation and, if required, the Steering Committee. Until then, do not tell members either way.
+**[TO CONFIRM]** Practice so far has been to welcome members once the agreement is fully executed. Whether that is standing practice has not been decided. Do not tell members either way.
 
-### Does the Steering Committee approve each new member?
+</details>
 
-**[TO CONFIRM]** The Project Charter says new parties may join the Project upon Approval of the Steering Committee. The approvals process, or any delegation of it, is not documented. This must be settled so that the process is consistent with the Charter. Do not tell applicants their membership has been "approved" until it is.
+<details>
+<summary>Does the Steering Committee approve each new member?</summary>
 
-### How do Steering Members join?
+**[TO CONFIRM]** The Charter says new parties join "upon Approval of the Steering Committee" (section 3). How that approval is given, or delegated, is not documented. Do not tell applicants they have been "approved".
 
-**[TO CONFIRM]** The Steering level does not appear in the online application. The route used so far has been a Steering Committee resolution followed by the same agreement process.
+</details>
 
-### When can another organisation join the Steering Committee?
+<details>
+<summary>How does an organisation get a Steering seat?</summary>
 
-**[TO CONFIRM]** Where Steering terms are set and how seats change hands is not documented for applicants. Refer the question to the Executive Director.
+**[TO CONFIRM]** The Steering level is not in the online application, and how seats open up is not documented for applicants. Refer the question to the Executive Director.
 
-### What do we do with an enquiry that is nearly ready to apply?
+</details>
 
-Follow [Stage 1](../process/enquiry.md). Always name an owner and log it.
+<details>
+<summary>An organisation says it has applied or signed, but we have nothing</summary>
 
-### Who do we ask about a legal or governance question?
+Check the Project Team mailbox and HubSpot, then ask LF membership ops whether a signed document has arrived by another route. See [Application](../process/application.md).
 
-The Linux Foundation / JDF governance and legal contact. Escalate before replying to the applicant if the question is about changing the agreement or the Charter.
+</details>
+
+<details>
+<summary>Who answers a legal or governance question?</summary>
+
+The LF / JDF governance and legal contact, through the LF project lead. Ask before replying if the question is about changing the agreement or the Charter.
+
+</details>
+
+All undecided points are listed in [Open questions](open-questions.md).

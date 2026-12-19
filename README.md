@@ -46,3 +46,10 @@ The draft banner is added by `src/theme/DocItem/Content/index.js`. Delete that f
 - Placeholders are written in [square brackets] and must be replaced before an email is sent.
 - Anything marked **[TO CONFIRM]** is an assumption that needs a decision or a check before this guide is treated as final.
 - Do not add the names or contact details of prospective or current member representatives to these pages.
+
+## Page conventions
+
+- Every stage page opens with a `QuickGuide` panel (who, when, goal, numbered steps). Detail goes in `<details>` blocks underneath, as tables where possible.
+- `docs/executive-director.md` is the Executive Director's one-page summary, with a `Checklist` that saves ticks in the browser.
+- Each email template is a heading, a From/To line and a `<details>` block starting with the Subject line. The Copy buttons are added automatically.
+- Anything not agreed is marked **TO CONFIRM** and listed in `docs/reference/open-questions.md`. Update both together.

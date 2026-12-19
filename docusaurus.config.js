@@ -51,6 +51,7 @@ const config = {
         logo: { alt: 'Appia Foundation', src: ICON_WHITE, href: SITE, target: '_self' },
         items: [
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
+          { to: '/docs/executive-director', label: 'Executive Director', position: 'left' },
           { to: '/docs/emails', label: 'Email templates', position: 'left' },
           { to: '/docs/reference/faq', label: 'FAQ', position: 'left' },
           { href: SITE, label: 'Appia Foundation', position: 'right' },
@@ -64,7 +65,8 @@ const config = {
           {
             title: 'Guide',
             items: [
-              { label: 'Getting started', to: '/docs/getting-started' },
+              { label: 'Start here', to: '/docs/getting-started' },
+              { label: 'Executive Director', to: '/docs/executive-director' },
               { label: 'The joining process', to: '/docs/process/overview' },
               { label: 'Email templates', to: '/docs/emails' },
             ],

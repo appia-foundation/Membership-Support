@@ -15,21 +15,21 @@ import QuickGuide from '@site/src/components/QuickGuide';
 />
 
 <details>
-<summary>Full detail and edge cases</summary>
+<summary>Keeping it going</summary>
 
-## Goal
+| When | Action | Who |
+| --- | --- | --- |
+| 30 days | [Check-in](../emails/onboarding-emails.md#o7-30-day-check-in): access, working groups, how to get help | Executive Director |
+| 90 days | Is anyone from the member in a working group? If not, find out why. | Executive Director |
+| A contact changes | [Confirm in writing](../emails/onboarding-emails.md#o8-contact-change-confirmation). A new primary contact must be confirmed as able to vote. | LF project lead |
+| A colleague or guest wants to join | [Reply](../emails/onboarding-emails.md#o10-adding-a-colleague-or-a-non-member-joining-a-meeting). A member's affiliates are covered by its membership (Charter section 22.10). | LF project lead |
+| The member wants to leave | Withdrawal is by written notice to the Chairperson (Charter section 11.2). Fees are not refunded. | Chair, LF membership ops |
 
-Make sure new members take part, not just sign.
+</details>
 
-## Steps
+<details>
+<summary>Keeping this guide current</summary>
 
-1. **30-day check-in.** The Executive Director, with the LF project lead, checks that everyone has access, has found the working groups they want, and knows how to get help. Use the [check-in email](../emails/onboarding-emails.md).
-2. **Check participation at 90 days.** Is anyone from the member in a working group? If not, find out why and offer an introduction.
-3. **Keep contacts current.** When a member changes a primary, alternate or PR contact, confirm it in writing using the contact change email. A change of primary contact also needs confirmation that the new person may vote.
-4. **Collect feedback.** Ask each new member how joining went and what to improve. Feed it back into this guide.
-
-## Review of this guide
-
-Review it every six months and after any change to the membership levels, the agreement, the website or the application form.
+Review it every six months, and after any change to the levels, the agreement, the website or the online application.
 
 </details>

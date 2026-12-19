@@ -3,9 +3,6 @@ import {useLocation} from '@docusaurus/router';
 import Admonition from '@theme/Admonition';
 import Content from '@theme-original/DocItem/Content';
 
-// Paragraphs that follow an email but are not part of it. Copying stops before them.
-const NOT_EMAIL = /^(After it is returned|Short form|Extras that have been sent)/i;
-
 function toPlain(node) {
   if (node.tagName === 'UL' || node.tagName === 'OL') {
     return Array.from(node.children).map((li) => `- ${toPlain(li)}`).join('\n');
@@ -49,47 +46,53 @@ function makeButton(label, onClick, primary) {
   return b;
 }
 
-// Adds "Copy email" and "Copy subject" buttons under each email template (P1, A1, O1 ...).
+// Each email template (P0, A1, O1 ...) is a heading, a From/To line and a collapsed
+// "Show the email" block. This adds Copy buttons under each one and opens the block
+// when the page is reached through a link to that email.
 function useEmailCopyButtons() {
-  const {pathname} = useLocation();
+  const {pathname, hash} = useLocation();
   useEffect(() => {
     if (!/\/docs\/emails\/(prospect|agreement|onboarding)-emails/.test(pathname)) return undefined;
     const root = document.querySelector('.markdown');
     if (!root) return undefined;
     const added = [];
     try {
-    Array.from(root.querySelectorAll('h2'))
-      .filter((h) => /^[PAO]\d+\./.test(h.textContent.trim()))
-      .forEach((h) => {
-        const section = [];
-        for (let n = h.nextElementSibling; n && n.tagName !== 'H2'; n = n.nextElementSibling) {
-          if (n.classList.contains('email-copy-bar')) continue;
-          section.push(n);
-        }
-        const subjectIdx = section.findIndex((n) => /^Subject:/.test(n.textContent.trim()));
-        if (subjectIdx < 0) return;
-        let end = section.findIndex((n, i) => i > subjectIdx && NOT_EMAIL.test(n.textContent.trim()));
-        if (end < 0) end = section.length;
-        const subject = section[subjectIdx].textContent.replace(/^Subject:\s*/, '').trim();
-        const bodyNodes = section.slice(subjectIdx + 1, end);
-        const body = bodyNodes.map(toPlain).join('\n\n');
-        const html = bodyNodes.map((n) => n.outerHTML).join('');
+      Array.from(root.querySelectorAll('h2'))
+        .filter((h) => /^[PAO]\d+\./.test(h.textContent.trim()))
+        .forEach((h) => {
+          let details = null;
+          for (let n = h.nextElementSibling; n && n.tagName !== 'H2'; n = n.nextElementSibling) {
+            if (n.tagName === 'DETAILS') { details = n; break; }
+          }
+          if (!details) return;
+          const holder = details.querySelector('[class*="collapsibleContent"]') || details;
+          const nodes = Array.from(holder.children).filter((n) => n.tagName !== 'SUMMARY');
+          const subjectIdx = nodes.findIndex((n) => /^Subject:/.test(n.textContent.trim()));
+          if (subjectIdx < 0) return;
+          const subject = nodes[subjectIdx].textContent.replace(/^Subject:\s*/, '').trim();
+          const bodyNodes = nodes.slice(subjectIdx + 1);
+          const body = bodyNodes.map(toPlain).join('\n\n');
+          const html = bodyNodes.map((n) => n.outerHTML).join('');
 
-        const bar = document.createElement('div');
-        bar.className = 'email-copy-bar';
-        bar.append(
-          makeButton('Copy email', (b) => copy(html, `Subject: ${subject}\n\n${body}`, b), true),
-          makeButton('Copy subject', (b) => copy(null, subject, b), false),
-        );
-        const last = bodyNodes[bodyNodes.length - 1] || section[subjectIdx];
-        last.after(bar);
-        added.push(bar);
-      });
+          const bar = document.createElement('div');
+          bar.className = 'email-copy-bar';
+          bar.append(
+            makeButton('Copy email', (b) => copy(html, `Subject: ${subject}\n\n${body}`, b), true),
+            makeButton('Copy subject', (b) => copy(null, subject, b), false),
+          );
+          details.after(bar);
+          added.push(bar);
+
+          if (hash && hash.slice(1) === h.id && !details.open) {
+            const summary = details.querySelector('summary');
+            if (summary) summary.click();
+          }
+        });
     } catch (e) {
       // Copy buttons are a convenience. Never break the page.
     }
     return () => added.forEach((n) => n.remove());
-  }, [pathname]);
+  }, [pathname, hash]);
 }
 
 // This guide is a draft. The banner is injected above every page, rather than

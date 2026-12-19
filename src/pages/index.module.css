@@ -104,3 +104,20 @@
 .textButton:hover { text-decoration: underline !important; }
 .sectionCard { border-radius: 14px; border-width: 1px; }
 .sectionCard h3 { font-size: 1.35rem; }
+
+.about { padding: 2.5rem 0 0; }
+.aboutGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 14px;
+  background: var(--ifm-background-surface-color);
+  overflow: hidden;
+}
+.aboutItem { padding: 1.25rem 1.5rem; border-left: 4px solid var(--appia-teal); }
+.aboutItem:nth-child(2) { border-left-color: var(--appia-blue); }
+.aboutItem:nth-child(3) { border-left-color: var(--appia-amber); }
+.aboutItem:nth-child(4) { border-left-color: var(--appia-navy); }
+.aboutItem p { margin: 0.3rem 0 0; font-size: 0.95rem; line-height: 1.5; }
+.aboutLabel { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }

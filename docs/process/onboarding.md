@@ -4,6 +4,7 @@ title: "Stage 5: Onboarding"
 ---
 
 import QuickGuide from '@site/src/components/QuickGuide';
+import Checklist from '@site/src/components/Checklist';
 
 <QuickGuide
   who="LF project lead, with the Executive Director"
@@ -15,81 +16,77 @@ import QuickGuide from '@site/src/components/QuickGuide';
 />
 
 <details>
-<summary>Full detail and edge cases</summary>
+<summary>Before you start</summary>
 
-## Goal
+| Rule | Status |
+| --- | --- |
+| No access until the agreement is fully executed. | Standing practice. The onboarding emails have said this since May 2026. |
+| Whether a member can take part before its fee is paid. | **[TO CONFIRM]** Open question. Do not tell a member either way. |
+| The Project may use a member's name and logo to identify it as a member, subject to the member's branding guidelines (Charter section 13.1). | We still ask for permission before any announcement. |
 
-Within days of the agreement being executed, the member has named contacts, is announced as agreed, and has access to everything it needs.
+</details>
 
-## Before you start
+<details>
+<summary>What we ask the organisation for</summary>
 
-The agreement must be fully executed. Onboarding can start once the agreement is signed by both parties. Whether onboarding and participation can start before the participation fee has been paid is an open question that applies to every member. **[TO CONFIRM. See the [FAQ](../reference/faq.md).]** Until it is settled, do not tell a member that access depends on, or is independent of, payment.
+| Item | Used for |
+| --- | --- |
+| Project lead | Day-to-day contact |
+| Primary contact | Holds the vote |
+| Alternate contact | Stands in for the primary contact |
+| PR or marketing contact | Announcements |
+| Logo (SVG preferred) and link | Website member listing |
+| Publicity permission | Nothing is published without it |
 
-## Steps
+</details>
 
-### 1. Onboarding email to the member's project point of contact
+<details>
+<summary>What each person provides, and what they get</summary>
 
-The LF project lead sends the [onboarding email](../emails/onboarding-emails.md) the same working day, copying the Executive Director and LF membership operations. It asks the organisation to:
+| The person gives | They get |
+| --- | --- |
+| Work email address (not personal) | Mailing lists and meeting invitations |
+| GitHub username | The GitHub organisation and private repositories |
+| Linux Foundation ID (LFID) | Linux Foundation meeting tools |
+| Slack choice | The Appia Slack workspace |
+| Working groups or meeting series | Those meeting series |
+| Whether they want an orientation call | A call with the LF project lead |
 
-- **confirm who will be the project lead**, the person who will represent the organisation day to day
-- name the **primary contact** (who holds voting rights), an **alternate contact** and a **PR or marketing contact**
-- send the **company logo** and the web address it should link to
-- confirm **permission to publicise** their membership (logo on the website and an announcement)
-- ask each person who will take part to complete the **registration form** (see step 4)
+HubSpot holds the registration submissions. The registration form has failed for some people. If it does, see [Links](../reference/links.md).
 
-### 2. Notify the Steering Committee
+</details>
 
-The Executive Director tells the Steering Committee that the organisation has joined, using the [Steering Committee notification](../emails/onboarding-emails.md).
+<details>
+<summary>Onboarding checklist</summary>
 
-### 3. Notify marketing
+<Checklist
+  id="onboarding"
+  title="Onboarding one member"
+  items={[
+    {text: 'Agreement fully executed'},
+    {text: 'Onboarding email sent', email: {label: 'O1', to: '/docs/emails/onboarding-emails#o1-welcome-and-onboarding-request'}},
+    {text: 'Project lead confirmed'},
+    {text: 'Primary, alternate and PR contacts recorded'},
+    {text: 'Logo received'},
+    {text: 'Publicity permission recorded'},
+    {text: 'Steering Committee notified', email: {label: 'O4', to: '/docs/emails/onboarding-emails#o4-steering-committee-notification'}},
+    {text: 'Marketing notified', email: {label: 'O5', to: '/docs/emails/onboarding-emails#o5-marketing-notification'}},
+    {text: 'Registration received for each person'},
+    {text: 'GitHub, Drive, Slack and mailing list access granted', email: {label: 'O6', to: '/docs/emails/onboarding-emails#o6-registration-received-and-access-confirmed'}},
+    {text: 'Invoice raised and payment tracked by LF membership ops'},
+    {text: '30-day check-in in the diary'},
+  ]}
+/>
 
-The LF project lead sends the [marketing notification](../emails/onboarding-emails.md) so the marketing team can coordinate with the member's PR contact. **Nothing is published until the tracker shows permission is confirmed.**
+</details>
 
-### 4. Individuals register
+<details>
+<summary>If the member goes quiet</summary>
 
-Each person from the member who will take part completes the registration form. It asks for:
-
-- their work email address (not a personal one)
-- their organisation and name
-- their GitHub username, needed for the private repositories
-- whether to join the Appia Slack community
-- which working groups or meeting series to join
-- whether they would like a project orientation call
-
-Each person also needs a Linux Foundation ID (LFID).
-
-### 5. Grant access
-
-When a registration arrives, the LF project lead:
-
-- adds the person to the GitHub organisation and the relevant repositories
-- gives access to the shared Google Drive folders
-- invites them to the Slack channels
-- adds them to the meeting series and mailing lists they chose
-
-Send the [access confirmation email](../emails/onboarding-emails.md) and the getting started guide.
-
-### 6. Update the tracker
-
-Record the contacts, logo status, publicity permission and the date access was granted. Change the status to "Onboarded".
-
-## Checklist
-
-- [ ] Agreement fully executed (date: ______)
-- [ ] Onboarding email sent
-- [ ] Project lead confirmed
-- [ ] Primary, alternate and PR contacts recorded
-- [ ] Logo received
-- [ ] Publicity permission recorded
-- [ ] Steering Committee notified
-- [ ] Marketing notified
-- [ ] Registration forms received for each participant
-- [ ] GitHub, Drive, Slack and mailing list access granted
-- [ ] Invoice raised by membership operations and payment tracked
-- [ ] 30-day check-in scheduled
-
-## If the member goes quiet
-
-Send the reminder emails at day 5 and day 10 using the [templates](../emails/onboarding-emails.md). If there is still no reply, the Executive Director makes a personal contact. Record each attempt in the tracker.
+| Day | Action | Who |
+| --- | --- | --- |
+| 5 | [Reminder 1](../emails/onboarding-emails.md#o2-reminder-1-day-5) | LF project lead |
+| 10 | [Reminder 2](../emails/onboarding-emails.md#o3-reminder-2-day-10) | LF project lead |
+| After that | Personal contact. Check the emails are going to the right person. | Executive Director |
 
 </details>

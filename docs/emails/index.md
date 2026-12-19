@@ -5,17 +5,21 @@ title: Email Rules and Index
 
 ## Rules for every email
 
-1. **Copy the three.** Copy the Appia Foundation Executive Director, the Linux Foundation project lead and Linux Foundation membership operations on every email to a prospective or current member. Whoever sends it is in "From".
-2. **Reply, do not start new threads.** Keep the history together so everyone sees the same story.
-3. **Address the right person.** Send agreements to the authorised signatory and copy the person who applied. Check the addresses on the application, not from memory.
-4. **Name the owner.** The first paragraph or last line says who the applicant should write to.
-5. **Say what happens next** and roughly when.
-6. **Replace everything in [square brackets]** and delete any guidance notes before sending.
-7. **Use the website for documents.** Link to the Membership Agreement Package on the website instead of attaching different versions.
-8. **Never promise** a change to the agreement, a fee waiver, or a free tier.
-9. **Offer a call, and state the time zone.** Say where you are based and that you are flexible, or link to a booking page.
+| Rule | Detail |
+| --- | --- |
+| **Copy the three** | Executive Director, LF project lead and LF membership ops are on every email to a prospect or member. |
+| **Reply, do not start new threads** | Keep the history together. |
+| **Address the right person** | Agreements go to the authorised signatory, with the applicant copied. Take addresses from the application. |
+| **Name the owner** | Say who the applicant should write to. |
+| **Say what happens next** | And roughly when. |
+| **Fill every [square bracket]** | Delete any guidance before sending. |
+| **Link, do not attach** | Point to the documents on the website so everyone has the same version. |
+| **Never promise** | A change to the agreement, a fee waiver or a free tier. |
+| **Offer a call and state your time zone** | Or link to a booking page. |
 
-## Abbreviations used in the "Cc" lines
+Each template has a **Copy email** and a **Copy subject** button. Open "Show the email" to read it first.
+
+## Short forms
 
 | Short form | Who |
 | --- | --- |
@@ -30,7 +34,8 @@ title: Email Rules and Index
 
 | # | Email | From | To | Cc |
 | --- | --- | --- | --- | --- |
-| P1 | Handoff to the LF team | ED | PL, MO | |
+| P0 | Introduction to the LF project lead | ED | Prospect | PL, MO |
+| P1 | Handoff to the LF team (internal) | ED | PL, MO | |
 | P2 | Joining pack | PL | Prospect | ED, MO |
 | P3 | Follow-up after the joining pack | PL | Prospect | ED, MO |
 | P4 | Application received | PL | Applicant | ED, MO |

@@ -8,6 +8,9 @@ title: Agreement Emails
 **From:** PL  **To:** MO  **Cc:** ED
 **When:** The submission has been validated.
 
+<details>
+<summary>Show the email</summary>
+
 **Subject:** Please send the agreement: [Organisation] ([level])
 
 Hi [MO],
@@ -22,15 +25,20 @@ Hi [MO],
 
 Please send the Membership Agreement and the Project Sponsorship Agreement by DocuSign and reply here to confirm. I will update the tracker.
 
-**[TO CONFIRM]** Recent requests have been sent to the Joint Development Foundation support mailbox (support@jointdevelopment.org), addressed to the membership operations contact, in a short form: "Could you forward the Appia membership agreement to [Organisation] at the [level] level?" Confirm which address is the right route.
-
 Thanks,
 [PL]
+
+</details>
+
+**[TO CONFIRM]** Recent requests have been sent to the Joint Development Foundation support mailbox (support@jointdevelopment.org), addressed to the membership operations contact, in a short form: "Could you forward the Appia membership agreement to [Organisation] at the [level] level?" Confirm which address is the right route.
 
 ## A2. Agreement sent
 
 **From:** MO  **To:** Signatory  **Cc:** Applicant, ED, PL
 **When:** The agreement goes out by DocuSign.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Appia Foundation Membership Agreement for [Organisation]: signature requested
 
@@ -49,10 +57,15 @@ A few points:
 Kind regards,
 [MO]
 
+</details>
+
 ## A3. Agreement check-in
 
 **From:** PL  **To:** Signatory  **Cc:** Applicant, ED, MO
 **When:** 1 week after the agreement is sent, then every 2 weeks.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Re: Appia Foundation Membership Agreement for [Organisation]
 
@@ -65,10 +78,15 @@ We are happy to arrange a short call to go through the agreement and answer ques
 Kind regards,
 [PL]
 
+</details>
+
 ## A4. Reply to a request for changes
 
 **From:** PL  **To:** Applicant  **Cc:** ED, MO
 **When:** The member asks to amend the agreement or add a side letter.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Re: [subject of their email]
 
@@ -85,12 +103,17 @@ I am happy to set up a call between your legal team and ours to answer questions
 Kind regards,
 [PL]
 
+</details>
+
 *Internal note: if they persist, tell the governance and legal contact before replying again. Do not offer any alternative.*
 
 ## A5. Request to countersign
 
 **From:** MO  **To:** Chair  **Cc:** ED, PL
 **When:** The member has signed.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Countersignature needed: Appia Membership Agreement, [Organisation]
 
@@ -103,10 +126,15 @@ Once you have signed, the agreement is in force and we will begin onboarding.
 Thank you,
 [MO]
 
+</details>
+
 ## A6. Chair reminder
 
 **From:** PL  **To:** Chair  **Cc:** ED, MO
 **When:** 3 working days after A5 with no countersignature.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Reminder: countersignature for [Organisation]
 
@@ -117,10 +145,15 @@ A quick reminder that the [Organisation] Membership Agreement is waiting for you
 Thank you,
 [PL]
 
+</details>
+
 ## A7. Agreement fully executed
 
 **From:** PL  **To:** Applicant  **Cc:** ED, MO
 **When:** The agreement is countersigned.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Welcome to the Appia Foundation: your agreement is now in force
 
@@ -131,10 +164,15 @@ Your Membership Agreement is now fully signed. Welcome to the Appia Foundation. 
 Kind regards,
 [PL]
 
+</details>
+
 ## A8. Non-membership agreement (Advisory Committee or other non-members)
 
 **From:** PL  **To:** Individual or organisation  **Cc:** ED
 **When:** Someone has been invited to the Advisory Committee, or to take part without joining as a member. The agreement is the Non-Member Agreement in Appendix C of the Charter. Drawn from an email already sent.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** [Committee name]: Non-Membership Agreement
 
@@ -154,4 +192,7 @@ Welcome again to the committee.
 Regards,
 [PL]
 
+</details>
+
 **After it is returned:** forward it to [ED] and the Steering Committee Chair, and record it in the tracker.
+

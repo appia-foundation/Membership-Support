@@ -3,10 +3,42 @@ sidebar_position: 2
 title: Prospect and Application Emails
 ---
 
+## P0. Introduction to the LF project lead
+
+**From:** ED  **To:** Prospect  **Cc:** PL, MO
+**When:** An organisation tells the Executive Director it is interested. This email also hands the enquiry to the LF project lead.
+
+<details>
+<summary>Show the email</summary>
+
+**Subject:** Appia Foundation: joining process for [Organisation]
+
+Hi [Name],
+
+It was good to talk [on date / at event]. We would be delighted to have [Organisation] as a member.
+
+On the mechanics of joining, I am connecting you with [PL], the Linux Foundation lead for Appia, who is copied here with [MO] from Linux Foundation membership operations. [PL] is your contact for the joining process and will send you the steps.
+
+Three things to know at the start:
+
+- You apply online, and the Membership Agreement then comes to your authorised signatory by DocuSign.
+- The agreement is the same for every member and is signed as is. It cannot be changed and we do not agree side letters.
+- There are three membership levels: Steering, General and Contributor. Steering and General also require Linux Foundation membership.
+
+I remain your contact for anything about the Foundation's work and direction.
+
+Best regards,
+[ED]
+
+</details>
+
 ## P1. Handoff to the LF team
 
 **From:** ED  **To:** PL, MO
-**When:** An organisation shows interest and the ED passes it on.
+**When:** The ED passes on an enquiry without writing to the organisation, for example after a call.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** New membership enquiry: [Organisation] ([level, if known])
 
@@ -27,10 +59,15 @@ I have not made them any commitments beyond [say what, or "none"].
 Thanks,
 [ED]
 
+</details>
+
 ## P2. Joining pack
 
 **From:** PL  **To:** Prospect  **Cc:** ED, MO
 **When:** Within 2 working days of the enquiry.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Joining the Appia Foundation: next steps for [Organisation]
 
@@ -56,12 +93,17 @@ If it would help, I am happy to arrange a short call to go through the process. 
 Kind regards,
 [PL]
 
+</details>
+
 **Extras that have been sent with the joining pack.** Recent emails have also attached the Governance Summary, the Launch White Paper, the Membership Tiers document and a one-page "internal support" note for the applicant to use inside their own organisation. **[TO CONFIRM: put the current versions on the website and link to them here, rather than attaching copies.]**
 
 ## P3. Follow-up after the joining pack
 
 **From:** PL  **To:** Prospect  **Cc:** ED, MO
 **When:** 2 weeks after P2 if there is no application. Repeat at 4 weeks.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Re: Joining the Appia Foundation: next steps for [Organisation]
 
@@ -74,10 +116,15 @@ When you are ready, the online application is here: [join link].
 Kind regards,
 [PL]
 
+</details>
+
 ## P4. Application received
 
 **From:** PL  **To:** Applicant  **Cc:** ED, MO
 **When:** After the submission is validated.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Appia Foundation application received: [Organisation]
 
@@ -97,10 +144,15 @@ Thank you for applying to join the Appia Foundation as a [level] member. We have
 Kind regards,
 [PL]
 
+</details>
+
 ## P5. Offer a short call
 
 **From:** PL  **To:** Prospect  **Cc:** ED, MO
 **When:** After an introduction from the Executive Director, or when the Executive Director is away. Drawn from emails already sent.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Re: [Existing thread subject]
 
@@ -113,10 +165,15 @@ Let me know your availability and I will send an invitation. I am based in the U
 Regards,
 [PL]
 
+</details>
+
 ## P6. Meeting information for a prospect
 
 **From:** PL  **To:** Prospect (or observer)  **Cc:** ED
 **When:** A prospect asks what the Foundation does day to day or which meetings to join. Drawn from emails already sent.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Appia Foundation: upcoming meetings and how we work
 
@@ -142,10 +199,15 @@ Please let me know if you have any questions.
 Regards,
 [PL]
 
+</details>
+
 ## P7. Holding reply: fault with the online application
 
 **From:** PL  **To:** Applicant  **Cc:** ED, MO
 **When:** An applicant reports that the form does not offer an option they need or does not work. Drawn from emails already sent.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Re: [Applicant's subject]
 
@@ -159,3 +221,6 @@ Thank you for raising this. I am contacting the Linux Foundation IT team to look
 
 Regards,
 [PL]
+
+</details>
+

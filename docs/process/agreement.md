@@ -15,49 +15,50 @@ import QuickGuide from '@site/src/components/QuickGuide';
 />
 
 <details>
-<summary>Full detail and edge cases</summary>
+<summary>What is signed, and by whom</summary>
 
-## Goal
+| Document | Member side | Our side | Applies to |
+| --- | --- | --- | --- |
+| **Membership Agreement** (binds the member to the Project Charter and Working Group Charters) | Authorised signatory | Chairperson of the Steering Committee, for the Project | All levels |
+| **Project Sponsorship Agreement** (fees, with The Linux Foundation) | Authorised signatory | A Linux Foundation signatory | Steering and General. **[TO CONFIRM for Contributor]** |
 
-Get the correct agreement to the correct person, make the terms clear, and keep it moving without pressure.
+The Membership Agreement takes effect when the Project countersigns it. The fee is due within 30 days of signing.
 
-## What the member signs
+</details>
 
-| Document | Who signs | Applies to |
+<details>
+<summary>Follow-up schedule</summary>
+
+| Time since the agreement was sent | Action | Who |
 | --- | --- | --- |
-| **Membership Agreement**, with the Project Charter and Working Group Charter(s) | The member's authorised signatory, then the Steering Committee Chair for the Project | All levels |
-| **Project Sponsorship Agreement** (Directed Fund Participation Agreement) | The member, then an authorised Linux Foundation signatory | Appears to apply to all three levels. **[TO CONFIRM for Contributor]** |
-
-The agreement takes effect when the Project countersigns it. See [Membership levels and fees](../reference/membership-levels.md).
-
-## Steps
-
-1. **Membership operations sends the agreement** by DocuSign to the authorised signatory named on the application, with the applicant and the Executive Director and LF project lead copied. The person who applied must always see it.
-2. **Tell the applicant it is coming** and what to expect (see the [agreement sent email](../emails/agreement-emails.md)).
-3. **Update the tracker** to "Agreement sent" with the date.
-4. **Follow up on a schedule.** After 1 week, check in. After that, check in every 2 weeks. Use the [check-in email](../emails/agreement-emails.md).
-5. **On signature,** update the tracker to "Member signed" and go to [Countersignature](countersignature.md).
-
-## Be clear about what this involves
-
-- **The agreement is signed as is.** The Membership Agreement is the same for every member. Redlines, amendments and side letters are not accepted. If the member's legal team asks for changes, give the standard answer in the [FAQ](../reference/faq.md) and, if they persist, escalate to the governance and legal contact rather than negotiating.
-- **It can take a long time.** The member's legal and procurement reviews often take weeks.
-- **Some organisations do not complete it.** This is frustrating but it is the reality. Keep the follow-ups friendly and regular, and agree a point at which to stop.
-- **Fees start on signature.** The participation fee is due within 30 days of signing. See [Membership levels and fees](../reference/membership-levels.md).
-
-## When an applicant uses its own signing process
-
-Some organisations require their own e-signature platform or their own letterhead. Do not agree to this yourself. Refer it to the governance and legal contact, tell the applicant it is being checked, and record the outcome in the tracker.
-
-## If you do not hear back
-
-| Time since agreement sent | Action |
-| --- | --- |
-| 1 week | Friendly check-in from the LF project lead |
-| 3 weeks | Second check-in. Ask if there is anything holding things up. |
-| 5 weeks | Executive Director raises it directly with the organisation's sponsor |
-| 8 weeks | Agree whether to put the application on hold or close it |
+| 1 week | Friendly [check-in](../emails/agreement-emails.md#a3-agreement-check-in) | LF project lead |
+| 3 weeks | Second check-in. Ask what is holding it up. | LF project lead |
+| 5 weeks | Raise it with the organisation's sponsor | Executive Director |
+| 8 weeks | Agree whether to put it on hold or close it | All three |
 
 **[TO CONFIRM]** These intervals are proposals.
+
+</details>
+
+<details>
+<summary>Requests for changes, letters and their own paperwork</summary>
+
+| The organisation asks for... | Answer | Who handles it |
+| --- | --- | --- |
+| Changes, redlines or amendments | Not accepted. The package says every member executes the same agreements. Use the [standard reply](../emails/agreement-emails.md#a4-reply-to-a-request-for-changes). | LF project lead |
+| A side letter or compliance letter | Not signed. Linux Foundation legal gave this answer to an applicant in December 2026. | Governance and legal contact |
+| To sign through its own e-signature system | Do not agree it yourself. It has been allowed before, but it bypasses DocuSign and the notifications, so the signed copy must come back to LF membership ops and be recorded. | Governance and legal contact, then LF membership ops |
+| Its own letterhead or its own contract | Refer it. Do not agree it. | Governance and legal contact |
+| Supplier forms, a W-9, a tax letter or a purchase order | Normal. Pass them on. | LF membership ops, with Linux Foundation finance |
+| A fee different from the fee table | The fee is the one in the Sponsorship Agreement. Confirm the amount with their finance team. | LF membership ops |
+
+</details>
+
+<details>
+<summary>Be honest about timing</summary>
+
+- Legal and procurement reviews on the member side often take weeks.
+- Some organisations never sign. Keep follow-ups friendly and agree when to stop.
+- A quote is not an invoice, and "we signed" is not a signature until LF membership ops has the document.
 
 </details>

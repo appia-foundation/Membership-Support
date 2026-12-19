@@ -9,52 +9,56 @@ import QuickGuide from '@site/src/components/QuickGuide';
   who="LF project lead (Executive Director hands over)"
   when="Reply within 2 working days"
   goal="Give every interested organisation a fast, consistent answer and a named owner."
-  steps={[{"text": "Name an owner. The Executive Director hands over and copies the LF project lead and LF membership ops.", "email": {"label": "Handoff email", "to": "/docs/emails/prospect-emails#p1-handoff-to-the-lf-team"}}, {"text": "Reply with the joining pack: the agreement is non-negotiable and is on the website.", "email": {"label": "Joining pack", "to": "/docs/emails/prospect-emails#p2-joining-pack"}}, {"text": "Ask which level they want and who will sign. Check LF membership for Steering and General."}, {"text": "Log it in the tracker the same day."}, {"text": "No application? Follow up after 2 weeks and again after 4.", "email": {"label": "Follow-up", "to": "/docs/emails/prospect-emails#p3-follow-up-after-the-joining-pack"}}]}
+  steps={[{"text": "Name an owner. The Executive Director introduces the LF project lead and copies LF membership ops.", "email": {"label": "Introduction", "to": "/docs/emails/prospect-emails#p0-introduction-to-the-lf-project-lead"}}, {"text": "Reply with the joining pack: the agreement is non-negotiable and is on the website.", "email": {"label": "Joining pack", "to": "/docs/emails/prospect-emails#p2-joining-pack"}}, {"text": "Ask which level they want and who will sign. Check LF membership for Steering and General."}, {"text": "Log it in the tracker the same day."}, {"text": "No application? Follow up after 2 weeks and again after 4.", "email": {"label": "Follow-up", "to": "/docs/emails/prospect-emails#p3-follow-up-after-the-joining-pack"}}]}
   next={{"label": "Application", "to": "/docs/process/application"}}
   trouble={["Never promise changes to the agreement, a different fee or a free tier.", "Do not say they are \"in\" before the agreement is fully executed."]}
 />
 
 <details>
-<summary>Full detail and edge cases</summary>
+<summary>How enquiries arrive</summary>
 
-## Goal
+| Route | First action |
+| --- | --- |
+| To the Executive Director, after a meeting or event | Executive Director sends the [introduction](../emails/prospect-emails.md#p0-introduction-to-the-lf-project-lead) |
+| The membership mailbox or the members list on the website | LF project lead replies with the [joining pack](../emails/prospect-emails.md#p2-joining-pack) |
+| An introduction from an existing member | Whoever receives it copies the three and names the owner |
+| The Join page on the website | LF project lead replies with the joining pack |
 
-Give every interested organisation a fast, consistent, accurate answer, and make sure someone owns the follow-up.
+</details>
 
-## How enquiries arrive
+<details>
+<summary>What every prospect is told (the joining pack)</summary>
 
-- Directly to the Executive Director, often after a meeting or event.
-- Through the membership mailbox or the members mailing list on the website. See [Links and tools](../reference/links.md).
-- Through an introduction from an existing member.
-- From the Join page on the website.
+| # | Point |
+| --- | --- |
+| 1 | Where to read the Membership Agreement Package. **[TO CONFIRM: the package is not yet linked on the website.]** |
+| 2 | How to start: the online application, and what it asks for. |
+| 3 | The agreement is the same for every member and is signed as is. No changes, no side letters. |
+| 4 | What happens next: agreement by DocuSign, Chair countersigns, onboarding starts. |
 
-## Steps
+</details>
 
-1. **Name an owner.** The first person to see the enquiry copies in the LF project lead and LF membership operations and says who owns it. The Executive Director's introduction names the LF project lead as owner. Use the [handoff email](../emails/prospect-emails.md).
-2. **Reply to the sender.** The LF project lead acknowledges within 2 working days, using the [joining pack email](../emails/prospect-emails.md).
-3. **Establish what the organisation wants.** Which level (Steering, General or Contributor), and who the likely signatory is. If it is not clear, offer a short call.
-4. **Check Linux Foundation membership.** Steering and General membership require a separate Linux Foundation membership. Check whether the organisation is already a member and say so in the reply. Contributor membership does not need it. **[TO CONFIRM for Contributor]**
-5. **Log it.** Create a tracker row with the organisation, level, contacts, owner and date. See [Tracker](../reference/tracker.md).
-6. **Follow up.** If no application arrives, send a polite follow-up after 2 weeks and again after 4. After that, agree with the Executive Director whether to keep it open or close it.
+<details>
+<summary>Do and do not</summary>
 
-## What the joining pack says
+| Do | Do not |
+| --- | --- |
+| Name one owner | Leave an enquiry with several people copied and nobody holding it |
+| Link to the documents on the website | Attach different versions to different people |
+| Say what happens next | Say they are "in" before the agreement is fully executed |
+| Check Linux Foundation membership for Steering and General | Promise a change to the agreement, a different fee or a free tier |
 
-Every applicant is told the same four things:
+</details>
 
-1. Where to read the Membership Agreement Package, and that it is on the website.
-2. How to start: the online application (AutoJoin), and what it asks for.
-3. That the Membership Agreement is the same for every member and is signed as is. It is not open to changes. All members have signed it on the same terms.
-4. What happens next: the agreement is sent for signature, then countersigned by the Chair, then onboarding starts.
+<details>
+<summary>Observers and taking part before joining</summary>
 
-## Do not
+| Rule | Source | Status |
+| --- | --- | --- |
+| A non-member may give feedback or take part in a Working Group only if the Working Group Participants approve it and the non-member signs the Non-Member Agreement (Appendix C). | Working Group Charter, section 3 | In the agreement package |
+| The organisation's name is circulated to members first, in case of objections. | Team email, December 2026 | **[TO CONFIRM]** |
+| Non-members may attend 3 meetings before they must join. | Team email describing a Steering Committee policy, December 2026 | **[TO CONFIRM against approved minutes]** |
 
-- Do not promise changes to the agreement, a different fee or a free tier.
-- Do not tell an applicant that they are "in" before the agreement is fully executed.
-- Do not send different people different versions of the documents. Link to the website.
-- Do not leave an enquiry without a named owner.
-
-## Observers and early participation
-
-Prospective members sometimes ask to attend meetings before joining. Who may invite them, and on what terms, is not yet written down. A recent email said the Steering Committee has a policy that non-members can join only 3 meetings before they must become members. **[TO CONFIRM against the ratified policy or approved minutes.]** Until it is confirmed, refer the request to the Executive Director and the Working Group Chair and say it is being arranged.
+Until these are confirmed, refer requests to the Executive Director and the Working Group Chair. Use the [non-membership agreement email](../emails/agreement-emails.md#a8-non-membership-agreement-advisory-committee-or-other-non-members).
 
 </details>

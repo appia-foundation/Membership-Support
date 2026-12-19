@@ -8,6 +8,9 @@ title: Onboarding Emails
 **From:** PL  **To:** Member project contact  **Cc:** ED, MO
 **When:** The same working day the agreement is fully executed.
 
+<details>
+<summary>Show the email</summary>
+
 **Subject:** Welcome to the Appia Foundation: next steps for [Organisation]
 
 Dear [Name],
@@ -36,9 +39,14 @@ If you have any questions, or would like an orientation call, please get in touc
 Regards,
 [PL]
 
+</details>
+
 ## O2. Reminder 1 (day 5)
 
 **From:** PL  **To:** Member project contact  **Cc:** ED, MO
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Re: Welcome to the Appia Foundation: next steps for [Organisation]
 
@@ -59,9 +67,14 @@ Once the registration forms are in, we can set up access straight away. Happy to
 Regards,
 [PL]
 
+</details>
+
 ## O3. Reminder 2 (day 10)
 
 **From:** PL  **To:** Member project contact  **Cc:** ED, MO
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Quick follow-up: Appia Foundation onboarding for [Organisation]
 
@@ -76,9 +89,14 @@ If anything is holding this up, please let me know.
 Regards,
 [PL]
 
+</details>
+
 ## O4. Steering Committee notification
 
 **From:** ED  **To:** Steering Committee list  **Cc:** PL
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** New member: [Organisation] ([level])
 
@@ -94,11 +112,16 @@ I'm pleased to let you know that [Organisation] has joined the Appia Foundation 
 Thanks,
 [ED]
 
+</details>
+
 **Short form** (as used in recent announcements to a Steering Committee list): "I am pleased to announce that [Organisation] has joined [Appia] as a [level] member. The onboarding of their members is now underway." Sent by [PL] where the Executive Director is away. **[TO CONFIRM who sends it.]**
 
 ## O5. Marketing notification
 
 **From:** PL  **To:** Marketing team  **Cc:** ED
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** New member: [Organisation] ([level])
 
@@ -120,9 +143,14 @@ Please coordinate with their PR contact on any announcement. **Do not publish or
 Thanks,
 [PL]
 
+</details>
+
 ## O6. Registration received and access confirmed
 
 **From:** PL  **To:** Each participant  **Cc:** Member project contact, ED
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** You're registered: access for [Organisation]
 
@@ -140,9 +168,14 @@ If anything has not arrived within two working days, please let me know. A short
 Regards,
 [PL]
 
+</details>
+
 ## O7. 30-day check-in
 
 **From:** ED  **To:** Member project contact  **Cc:** PL, MO
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** How is it going at Appia?
 
@@ -159,9 +192,14 @@ We would also welcome any feedback on the joining and onboarding process.
 Regards,
 [ED]
 
+</details>
+
 ## O8. Contact change confirmation
 
 **From:** PL  **To:** Member project contact  **Cc:** ED, MO
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Updated contacts for [Organisation]
 
@@ -178,10 +216,15 @@ Thank you for letting us know about the change. We have updated our records as f
 Regards,
 [PL]
 
+</details>
+
 ## O9. Payment link expired or invoice query
 
 **From:** PL  **To:** Member project contact or billing contact  **Cc:** ED, MO
 **When:** A member says a payment link no longer works, or an invoice reminder has arrived. Drawn from emails already sent.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Re: [Invoice reference]: [Organisation] membership
 
@@ -189,15 +232,20 @@ Hi [Name],
 
 Thank you for letting us know. Secure payment links normally expire after 30 days. [I have asked the Linux Foundation finance team to send a new link / Here is a new secure link: [link]].
 
-[If they ask about access while the invoice is open: **[TO CONFIRM: whether access to meetings and repositories depends on payment. Do not answer until this is agreed. See the FAQ.]**]
-
 Regards,
 [PL]
+
+</details>
+
+**[TO CONFIRM]** If they ask whether access depends on payment, do not answer until this is agreed. See [Open questions](../reference/open-questions.md).
 
 ## O10. Adding a colleague, or a non-member joining a meeting
 
 **From:** PL  **To:** Member contact  **Cc:** ED
 **When:** A member asks to bring in an extra colleague or an outside expert. Drawn from emails already sent.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Re: [Subject]
 
@@ -210,10 +258,15 @@ Hi [Name],
 Regards,
 [PL]
 
+</details>
+
 ## O11. Upcoming in-person meeting for a new member
 
 **From:** PL  **To:** Member project contact  **Cc:** ED
 **When:** A new member should know about the next in-person meeting. Drawn from emails already sent.
+
+<details>
+<summary>Show the email</summary>
 
 **Subject:** Appia in-person meeting: [city], [dates]
 
@@ -228,3 +281,6 @@ I will send the registration form at the start of [month] and make sure you are 
 
 Regards,
 [PL]
+
+</details>
+

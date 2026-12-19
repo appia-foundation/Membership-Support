@@ -19,12 +19,13 @@ export const STEPS = [
     actor: 'ed',
     summary: 'An organisation shows interest in joining.',
     todo: [
-      'Reply to say who owns it, and copy the LF project lead and LF membership ops.',
-      'Hand it over with the handoff email. Do not make promises about the agreement or fees.',
+      'Introduce the LF project lead to the organisation and copy LF membership ops.',
+      'Give the four standard points. Do not make promises about the agreement or fees.',
       'The LF project lead logs it in the tracker.',
     ],
     links: [
-      {label: 'Handoff email (P1)', to: `${P}#p1-handoff-to-the-lf-team`},
+      {label: 'Introduction (P0)', to: `${P}#p0-introduction-to-the-lf-project-lead`},
+      {label: 'Executive Director tasks', to: '/docs/executive-director'},
       {label: 'Stage 1 in detail', to: '/docs/process/enquiry'},
     ],
   },
