@@ -3,6 +3,20 @@ sidebar_position: 3
 title: "Stage 1: Enquiry"
 ---
 
+import QuickGuide from '@site/src/components/QuickGuide';
+
+<QuickGuide
+  who="LF project lead (Executive Director hands over)"
+  when="Reply within 2 working days"
+  goal="Give every interested organisation a fast, consistent answer and a named owner."
+  steps={[{"text": "Name an owner. The Executive Director hands over and copies the LF project lead and LF membership ops.", "email": {"label": "Handoff email", "to": "/docs/emails/prospect-emails#p1-handoff-to-the-lf-team"}}, {"text": "Reply with the joining pack: the agreement is non-negotiable and is on the website.", "email": {"label": "Joining pack", "to": "/docs/emails/prospect-emails#p2-joining-pack"}}, {"text": "Ask which level they want and who will sign. Check LF membership for Steering and General."}, {"text": "Log it in the tracker the same day."}, {"text": "No application? Follow up after 2 weeks and again after 4.", "email": {"label": "Follow-up", "to": "/docs/emails/prospect-emails#p3-follow-up-after-the-joining-pack"}}]}
+  next={{"label": "Application", "to": "/docs/process/application"}}
+  trouble={["Never promise changes to the agreement, a different fee or a free tier.", "Do not say they are \"in\" before the agreement is fully executed."]}
+/>
+
+<details>
+<summary>Full detail and edge cases</summary>
+
 ## Goal
 
 Give every interested organisation a fast, consistent, accurate answer, and make sure someone owns the follow-up.
@@ -42,3 +56,5 @@ Every applicant is told the same four things:
 ## Observers and early participation
 
 Prospective members sometimes ask to attend meetings before joining. Who may invite them, and on what terms, is not yet written down. **[TO CONFIRM]** Until it is, refer the request to the Executive Director and the Working Group Chair and say it is being arranged.
+
+</details>

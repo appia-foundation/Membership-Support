@@ -3,6 +3,20 @@ sidebar_position: 8
 title: "Stage 6: After Joining"
 ---
 
+import QuickGuide from '@site/src/components/QuickGuide';
+
+<QuickGuide
+  who="Executive Director, with the LF project lead"
+  when="30 and 90 days after joining"
+  goal="Make sure new members take part, not just sign."
+  steps={[{"text": "30-day check-in: access, working groups, how to get help.", "email": {"label": "30-day check-in", "to": "/docs/emails/onboarding-emails#o7-30-day-check-in"}}, {"text": "At 90 days, check anyone is in a working group. If not, find out why and offer an introduction."}, {"text": "Keep contacts current. Confirm changes in writing."}, {"text": "Ask how joining went and feed it back into this guide."}]}
+  next={{"label": "Back to the process overview", "to": "/docs/process/overview"}}
+  trouble={[]}
+/>
+
+<details>
+<summary>Full detail and edge cases</summary>
+
 ## Goal
 
 Make sure new members take part, not just sign.
@@ -17,3 +31,5 @@ Make sure new members take part, not just sign.
 ## Review of this guide
 
 Review it every six months and after any change to the membership levels, the agreement, the website or the application form.
+
+</details>

@@ -3,6 +3,20 @@ sidebar_position: 6
 title: "Stage 4: Countersignature"
 ---
 
+import QuickGuide from '@site/src/components/QuickGuide';
+
+<QuickGuide
+  who="Appia Chair, prompted by LF membership ops"
+  when="Within 3 working days of the member signing"
+  goal="Countersign promptly so the membership becomes effective."
+  steps={[{"text": "The member signs. Membership ops updates the tracker to \"Member signed\"."}, {"text": "DocuSign routes the agreement to the Chair, with an automatic reminder.", "email": {"label": "Request to countersign", "to": "/docs/emails/agreement-emails#a5-request-to-countersign"}}, {"text": "Not signed after 3 working days? The LF project lead sends a personal nudge.", "email": {"label": "Chair reminder", "to": "/docs/emails/agreement-emails#a6-chair-reminder"}}, {"text": "Once fully executed, confirm to the Executive Director and LF project lead.", "email": {"label": "Fully executed", "to": "/docs/emails/agreement-emails#a7-agreement-fully-executed"}}, {"text": "Start onboarding the same day."}]}
+  next={{"label": "Onboarding", "to": "/docs/process/onboarding"}}
+  trouble={["Chair delayed beyond 5 working days: the Executive Director tells the member it is in hand, so they do not find out first."]}
+/>
+
+<details>
+<summary>Full detail and edge cases</summary>
+
 ## Goal
 
 Have the agreement countersigned promptly so the membership becomes effective.
@@ -29,3 +43,5 @@ The Membership Agreement becomes effective when it is countersigned by the Proje
 ## If the Chair is slow
 
 Do not let the applicant find out first. If a countersignature is delayed beyond 5 working days, the Executive Director tells the member that it is in hand.
+
+</details>

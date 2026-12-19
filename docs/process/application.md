@@ -3,6 +3,20 @@ sidebar_position: 4
 title: "Stage 2: Application and Validation"
 ---
 
+import QuickGuide from '@site/src/components/QuickGuide';
+
+<QuickGuide
+  who="LF project lead"
+  when="Check the Project Team mailbox every working day"
+  goal="Turn a submitted application into a validated request that membership ops can act on."
+  steps={[{"text": "The AutoJoin submission triggers an automatic notification to the Project Team mailbox."}, {"text": "Claim it: reply \"I have this\" and copy the Executive Director and LF membership ops."}, {"text": "Validate: legal entity, level, authorised signatory, contacts, and LF membership where needed."}, {"text": "Tell the applicant what happens next.", "email": {"label": "Application received", "to": "/docs/emails/prospect-emails#p4-application-received"}}, {"text": "Ask membership ops to send the agreement by DocuSign.", "email": {"label": "Routing request", "to": "/docs/emails/agreement-emails#a1-request-to-send-the-agreement"}}, {"text": "Update the tracker to \"Applied and validated\"."}]}
+  next={{"label": "Agreement for signature", "to": "/docs/process/agreement"}}
+  trouble={["Applicant says they submitted but nothing arrived: check the mailbox and spam, then ask for the date and a screenshot.", "Never forward an incomplete application."]}
+/>
+
+<details>
+<summary>Full detail and edge cases</summary>
+
 ## Goal
 
 Turn a submitted online application into a validated, correctly recorded request that membership operations can act on.
@@ -54,3 +68,5 @@ The notification is easy to miss. Applicants have told us they submitted when th
 | The Steering Committee level does not appear as an option in the online application. | **[TO CONFIRM]** how Steering members apply. |
 | A Non-Profit tier at no cost has appeared on the Join page, but the form does not offer it and the Steering Committee has not approved a free tier. | Page to be corrected. See [FAQ](../reference/faq.md). |
 | Two join links are in circulation. | Standardise on one. See [Links and tools](../reference/links.md). |
+
+</details>

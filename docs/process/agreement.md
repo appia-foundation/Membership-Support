@@ -3,6 +3,20 @@ sidebar_position: 5
 title: "Stage 3: Agreement for Signature"
 ---
 
+import QuickGuide from '@site/src/components/QuickGuide';
+
+<QuickGuide
+  who="LF membership ops sends; the organisation signs"
+  when="Check in after 1 week, then every 2 weeks"
+  goal="Get the right agreement to the right person and keep it moving without pressure."
+  steps={[{"text": "Membership ops sends the agreement by DocuSign to the named signatory, copying the applicant, Executive Director and LF project lead."}, {"text": "Tell the applicant it is coming.", "email": {"label": "Agreement sent", "to": "/docs/emails/agreement-emails#a2-agreement-sent"}}, {"text": "Update the tracker to \"Agreement sent\" with the date."}, {"text": "Check in on schedule while their legal team reviews.", "email": {"label": "Check-in", "to": "/docs/emails/agreement-emails#a3-agreement-check-in"}}, {"text": "Asked for changes? Give the standard answer: the agreement is signed as is.", "email": {"label": "Request for changes", "to": "/docs/emails/agreement-emails#a4-reply-to-a-request-for-changes"}}, {"text": "On signature, update the tracker to \"Member signed\"."}]}
+  next={{"label": "Countersignature", "to": "/docs/process/countersignature"}}
+  trouble={["Legal review can take weeks and some organisations never sign. Keep the follow-ups friendly and agree when to stop.", "Their own e-signature platform or letterhead: refer it to the governance and legal contact, do not agree it yourself."]}
+/>
+
+<details>
+<summary>Full detail and edge cases</summary>
+
 ## Goal
 
 Get the correct agreement to the correct person, make the terms clear, and keep it moving without pressure.
@@ -45,3 +59,5 @@ Some organisations require their own e-signature platform or their own letterhea
 | 8 weeks | Agree whether to put the application on hold or close it |
 
 **[TO CONFIRM]** These intervals are proposals.
+
+</details>
