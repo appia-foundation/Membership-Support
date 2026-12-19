@@ -37,4 +37,4 @@ Everything in this guide marked **TO CONFIRM**, in one list. None of these is de
 | --- | --- | --- |
 | W1 | Remove the Non-Profit and University tier from the Join page | Still shown |
 | W2 | Remove the drafting note on the Contributor tier | Still shown |
-| W3 | Link the Join page to the Membership Agreement Package | Not linked. The [full text and PDF](membership-agreement.md) are now in this guide. |
+| W3 | Link the Join page to the Membership Agreement Package | Not linked. The [full text and PDF](../membership-agreement.md) are now in this guide. |

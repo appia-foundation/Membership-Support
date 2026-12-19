@@ -1,13 +1,13 @@
 ---
-sidebar_position: 2.5
+sidebar_position: 3.5
 title: Membership Agreement Package (Full Text)
-sidebar_label: Agreement Package (Full Text)
+sidebar_label: Membership Agreement
 toc_max_heading_level: 3
 ---
 
 ## In short
 
-Every Appia member signs the same **Membership Agreement Package**. It is what an organisation signs to join, and it sets who may take part, how decisions are made, the intellectual property terms and the sponsorship fees. For a short summary, see [The agreement at a glance](agreement-package.md). This page reproduces the **full text** of the package, section by section in its own numbering, with the options selected for Appia marked ☑ and the options not selected marked ☐. Every clause has its own link, so the rest of this guide points to the exact clause.
+Every Appia member signs the same **Membership Agreement Package**. It is what an organisation signs to join, and it sets who may take part, how decisions are made, the intellectual property terms and the sponsorship fees. For a short summary, see [The agreement at a glance](reference/agreement-package.md). This page reproduces the **full text** of the package, section by section in its own numbering, with the options selected for Appia marked ☑ and the options not selected marked ☐. Every clause has its own link, so the rest of this guide points to the exact clause.
 
 :::caution The PDF is the authoritative text
 This page reproduces the Appia Membership Agreement Package (**JDF v6.0, APPIA 1.0, dated 2 April 2026**) for ease of reading and linking. If anything here differs from the PDF, or from an executed agreement, those control. This page is not legal advice; ask your own legal team about anything that affects your organisation.
@@ -19,7 +19,7 @@ This page reproduces the Appia Membership Agreement Package (**JDF v6.0, APPIA 1
 [**Download the Appia Membership Agreement Package (PDF, 27 pages)**](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf). JDF v6.0, APPIA 1.0, 2 April 2026. Blank, unsigned copy, as provided to organisations joining.
 :::
 
-- **How to sign it:** see the [process overview](../process/overview.md).
+- **How to sign it:** see the [process overview](process/overview.md).
 - **Working group governance and process:** see the [Appia governance and process guide](https://appia-foundation.github.io/governance_and_process/docs/governance/membership-agreement), which carries the same text.
 - JDF policies referred to below: [jointdevelopment.org/policies](https://jointdevelopment.org/policies/).
 
@@ -786,10 +786,10 @@ By signing below, you acknowledge and agree that, when signed and accepted by us
 
 | Topic in this guide | Clauses |
 | --- | --- |
-| [Membership levels and fees](membership-levels.md) | [PC §4](#pc-4), [PC §5](#pc-5), [Project Sponsorship Agreement](#project-sponsorship-agreement) |
-| [Stage 3: Agreement for signature](../process/agreement.md) | [Package instructions](#package-instructions), [MA §2](#ma-2), [Agreement and signature](#ma-signature) |
-| [Stage 4: Countersignature](../process/countersignature.md) | [MA §2](#ma-2), [PC §6.2](#pc-6-2) |
-| [Stage 1: Enquiry](../process/enquiry.md) (observers) | [Working Group Charter](#working-group-charter), [Appendix C](#appendix-c-non-member-agreement) |
-| [Stage 5: Onboarding](../process/onboarding.md) | [PC §13.1](#pc-13-1), [PC §22.10](#pc-22-10) |
-| [Stage 6: After joining](../process/after-joining.md) | [PC §11.2](#pc-11-2), [PC §22.2](#pc-22-2) |
-| [Open questions](open-questions.md) | [PC §3](#pc-3), [PC §6.3](#pc-6-3), [PC §11.1](#pc-11-1) |
+| [Membership levels and fees](reference/membership-levels.md) | [PC §4](#pc-4), [PC §5](#pc-5), [Project Sponsorship Agreement](#project-sponsorship-agreement) |
+| [Stage 3: Agreement for signature](process/agreement.md) | [Package instructions](#package-instructions), [MA §2](#ma-2), [Agreement and signature](#ma-signature) |
+| [Stage 4: Countersignature](process/countersignature.md) | [MA §2](#ma-2), [PC §6.2](#pc-6-2) |
+| [Stage 1: Enquiry](process/enquiry.md) (observers) | [Working Group Charter](#working-group-charter), [Appendix C](#appendix-c-non-member-agreement) |
+| [Stage 5: Onboarding](process/onboarding.md) | [PC §13.1](#pc-13-1), [PC §22.10](#pc-22-10) |
+| [Stage 6: After joining](process/after-joining.md) | [PC §11.2](#pc-11-2), [PC §22.2](#pc-22-2) |
+| [Open questions](reference/open-questions.md) | [PC §3](#pc-3), [PC §6.3](#pc-6-3), [PC §11.1](#pc-11-1) |

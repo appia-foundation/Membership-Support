@@ -3,7 +3,7 @@ sidebar_position: 1
 title: Membership Levels and Fees
 ---
 
-Source: [Membership Agreement Package](membership-agreement.md), JDF v6.0 APPIA 1.0, 2 April 2026. Check the current version before quoting a figure to an applicant.
+Source: [Membership Agreement Package](../membership-agreement.md), JDF v6.0 APPIA 1.0, 2 April 2026. Check the current version before quoting a figure to an applicant.
 
 ## The three levels
 
@@ -43,6 +43,6 @@ Checked against the Join page on 18 December 2026. The agreement governs.
 | Free tier | Three paid levels | Shows a Non-Profit and University tier at $0 | Remove from the page |
 | Contributor and Linux Foundation membership | Charter section 4 requires it for Steering and General only. The Sponsorship Agreement fee table still lists Contributor. | Says "unconfirmed" and carries a drafting note | **[TO CONFIRM]**, then correct the page |
 | Class of Linux Foundation membership | "A separate Linux Foundation membership" | Says Silver membership, scaled by employee count | **[TO CONFIRM]** |
-| The agreement itself | | Not linked | Link to the [full text](membership-agreement.md) |
+| The agreement itself | | Not linked | Link to the [full text](../membership-agreement.md) |
 
 </details>

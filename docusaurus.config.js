@@ -68,6 +68,7 @@ const config = {
               { label: 'Start here', to: '/docs/getting-started' },
               { label: 'Executive Director', to: '/docs/executive-director' },
               { label: 'The joining process', to: '/docs/process/overview' },
+              { label: 'Membership Agreement', to: '/docs/membership-agreement' },
               { label: 'Email templates', to: '/docs/emails' },
             ],
           },

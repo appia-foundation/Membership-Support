@@ -22,7 +22,7 @@ The single place that says how an organisation joins the Appia Foundation: the s
 | Dealing with an organisation right now | [Process overview](process/overview.md), then the stage you are at |
 | Looking for an email to send | [Email templates](emails/index.md) |
 | Answering an applicant's question | [FAQ](reference/faq.md) |
-| Checking what the agreement says | [The agreement at a glance](reference/agreement-package.md) |
+| Checking what the agreement says | [The agreement at a glance](reference/agreement-package.md), or the [full Membership Agreement](membership-agreement.md) |
 
 ## The six stages
 
