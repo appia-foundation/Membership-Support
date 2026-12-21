@@ -43,10 +43,11 @@ These use standard HubSpot features. Whether they are available depends on the L
 | Request | HubSpot feature | Covers step |
 | --- | --- | --- |
 | Notify the three people when a new Appia application is created | Pipeline stage automation: "Send internal email notification" when a record enters a stage | 3, 4 |
-| Notify the three people when an application reaches the closed stage | The same automation on the closed stage | 9 |
+| Notify the three people when an application is closed, as won or as lost | The same automation on the closed won and closed lost stages | 9 |
 | Notify the LF project lead when a record has sat in one stage too long | Workflow with a delay, then an internal notification or task | 7, 8 |
 | Create a follow-up task when the agreement is sent | Pipeline stage automation: "Create task" | 7 |
-| Weekly status report of every Appia record by stage | A saved report or dashboard, shared by recurring email (daily, weekly or monthly) | All |
+| Status report of every Appia record by stage, to the Executive Director with the LF project lead copied | A saved report or dashboard, shared by recurring email. HubSpot offers daily, weekly or monthly, so a fortnightly report would need a workaround. | All |
+| Give the Executive Director HubSpot access and the [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia) link | A user account, view-only if available. Preferred: it also makes the notifications and report possible. | All |
 | Notify the LF project lead of each new individual registration | Internal notification on form submission ([T6](open-questions.md#t6)) | 12 |
 
 HubSpot sends internal notifications and recurring report emails only to users of the HubSpot account. See [HubSpot: automate pipelines](https://knowledge.hubspot.com/object-settings/automate-deal-pipelines) and [HubSpot: share reports and dashboards](https://knowledge.hubspot.com/dashboard/email-or-export-reports-and-dashboards).
@@ -57,9 +58,9 @@ The aim is that the Executive Director learns of every change without asking.
 
 | The Executive Director is told... | How | Depends on |
 | --- | --- | --- |
-| An organisation has submitted an application | HubSpot notification on the new record | A HubSpot user account for the Executive Director |
-| An application has closed (agreement fully executed) | HubSpot notification on the closed stage | The same |
-| Where every organisation stands | Weekly HubSpot status report by recurring email | The same |
+| An organisation has submitted its intent to join | HubSpot notification on the new record, or adding the Executive Director to the Project Team mailbox that already receives the AutoJoin notification | A HubSpot user account, or mailbox membership |
+| An application has closed, won or lost | HubSpot notification on the closed won and closed lost stages | A HubSpot user account |
+| Where every organisation stands | HubSpot status report by recurring email, weekly, with the LF project lead copied. Or the Executive Director checks the Appia board directly. | A HubSpot user account |
 | An agreement has gone out, or has been signed by the organisation | HubSpot notification on those stages, if the stages exist | The same, and a stage for each event |
 | The Chair has not countersigned after 5 working days | Stalled-record notification | The same |
 | A 30 or 90 day check-in is due | Calendar reminder with the email drafted | Scheduled task |
