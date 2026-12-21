@@ -79,7 +79,7 @@ The Executive Director's responsibilities in the joining process, on one page. T
 <details>
 <summary>Systems of record</summary>
 
-The Executive Director checks progress on the [HubSpot board for Appia](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia), which needs a HubSpot login. **[TO CONFIRM that the Executive Director has access.]** The other systems are used by the LF team. Links are in [Links and tools](reference/links.md).
+The Executive Director checks progress on the [HubSpot board for Appia](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia), which needs a HubSpot login. **[TO CONFIRM that the Executive Director has access.]** Proposed automatic updates to the Executive Director are on the [Automation](reference/automation.md) page. The other systems are used by the LF team. Links are in [Links and tools](reference/links.md).
 
 | Tool | What it is | Who uses it |
 | --- | --- | --- |
