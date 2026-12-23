@@ -19,6 +19,7 @@ The single place that says how an organisation joins the Appia Foundation: the s
 | If you are... | Go to |
 | --- | --- |
 | The Executive Director | [ED roles and responsibilities](executive-director.md) |
+| The PM or the PMO | [PM and PMO roles and responsibilities](executive-director.md) |
 | Dealing with an organisation right now | [Process overview](process/overview.md), then the stage you are at |
 | Looking for an email to send | [Email templates](emails/index.md) |
 | Answering an applicant's question | [FAQ](reference/faq.md) |

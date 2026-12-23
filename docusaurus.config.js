@@ -51,7 +51,7 @@ const config = {
         logo: { alt: 'Appia Membership Support home', src: ICON_WHITE },
         items: [
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
-          { to: '/docs/executive-director', label: 'ED Roles', position: 'left' },
+          { to: '/docs/executive-director', label: 'ED, PM and PMO Roles', position: 'left' },
           { to: '/docs/emails', label: 'Email templates', position: 'left' },
           { to: '/docs/reference/faq', label: 'FAQ', position: 'left' },
           { href: SITE, label: 'Appia Foundation', position: 'right' },
@@ -66,7 +66,7 @@ const config = {
             title: 'Guide',
             items: [
               { label: 'Start here', to: '/docs/getting-started' },
-              { label: 'ED roles and responsibilities', to: '/docs/executive-director' },
+              { label: 'ED, PM and PMO roles', to: '/docs/executive-director' },
               { label: 'The joining process', to: '/docs/process/overview' },
               { label: 'Membership Agreement', to: '/docs/membership-agreement' },
               { label: 'Email templates', to: '/docs/emails' },

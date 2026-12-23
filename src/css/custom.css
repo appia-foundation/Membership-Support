@@ -185,3 +185,14 @@ article .badge, .markdown strong { letter-spacing: 0; }
   --stage-4: #668dce;
   --stage-5: #4a6fb5;
 }
+
+/* Role tabs on the roles page */
+.role-tabs { border-bottom: 2px solid var(--ifm-color-emphasis-200); margin-bottom: 1rem; flex-wrap: wrap; }
+.role-tabs .tabs__item { font-weight: 700; padding: 0.7rem 1.1rem; border-radius: 8px 8px 0 0; }
+.role-tabs .tabs__item:nth-child(1) { --ifm-tabs-color-active: #16a34a; --ifm-tabs-color-active-border: #16a34a; }
+.role-tabs .tabs__item:nth-child(2) { --ifm-tabs-color-active: #2563eb; --ifm-tabs-color-active-border: #2563eb; }
+.role-tabs .tabs__item:nth-child(3) { --ifm-tabs-color-active: #0d9488; --ifm-tabs-color-active-border: #0d9488; }
+[data-theme='dark'] .role-tabs .tabs__item:nth-child(1) { --ifm-tabs-color-active: #4ade80; --ifm-tabs-color-active-border: #4ade80; }
+[data-theme='dark'] .role-tabs .tabs__item:nth-child(2) { --ifm-tabs-color-active: #60a5fa; --ifm-tabs-color-active-border: #60a5fa; }
+[data-theme='dark'] .role-tabs .tabs__item:nth-child(3) { --ifm-tabs-color-active: #2dd4bf; --ifm-tabs-color-active-border: #2dd4bf; }
+.role-tabs .tabs__item--active { border-bottom-width: 4px; background: var(--ifm-color-emphasis-100); }

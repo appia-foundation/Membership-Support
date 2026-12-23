@@ -19,7 +19,7 @@ const SITUATIONS = [
 
 const SECTIONS = [
   { title: 'Start here', description: 'What this guide is, the six stages and the ground rules.', to: '/docs/getting-started' },
-  { title: 'ED roles and responsibilities', description: 'What the ED owns, what the PM and PMO own, and how the ED is kept informed.', to: '/docs/executive-director' },
+  { title: 'ED, PM and PMO roles', description: 'What each role owns, step by step, and how the ED is kept informed.', to: '/docs/executive-director' },
   { title: 'Process overview', description: 'The whole journey on one page. Click a step to see what to do.', to: '/docs/process/overview' },
   { title: 'Email templates', description: 'Ready-to-copy emails with To and Cc for every step.', to: '/docs/emails' },
   { title: 'Levels and fees', description: 'Steering, General and Contributor, and the payment terms.', to: '/docs/reference/membership-levels' },

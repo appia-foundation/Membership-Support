@@ -3,6 +3,8 @@ sidebar_position: 2
 title: Roles and Responsibilities
 ---
 
+For what each role does at each point, see [ED, PM and PMO roles and responsibilities](../executive-director.md). This page has the full responsibility table and the working agreements.
+
 Owners are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T1](../reference/open-questions.md#t1))
 
 ## Who does what
