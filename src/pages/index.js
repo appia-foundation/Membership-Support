@@ -62,7 +62,7 @@ const ABOUT = [
 
 function About() {
   return (
-    <section className={styles.about}>
+    <section id="about" className={styles.about}>
       <div className="container">
         <div className={styles.aboutGrid}>
           {ABOUT.map((item) => (
@@ -79,7 +79,7 @@ function About() {
 
 function Situations() {
   return (
-    <section className={styles.situations}>
+    <section id="what-to-do" className={styles.situations}>
       <div className="container">
         <Heading as="h2">What do you need to do?</Heading>
         <p className={styles.lede}>Pick the stage you are at. Colours run from the first stage (lightest) to the last (darkest).</p>
@@ -99,7 +99,7 @@ function Situations() {
 
 function Cards({title, items}) {
   return (
-    <section className={styles.sections}>
+    <section id="guide-sections" className={styles.sections}>
       <div className="container">
         <Heading as="h2">{title}</Heading>
         <div className={styles.sectionGrid}>
@@ -121,12 +121,27 @@ export default function Home() {
       title="Membership Support"
       description="How an organisation joins the Appia Foundation: process, roles, email templates and reference.">
       <HomepageHeader />
-      <main>
-        <About />
-        <Cards title="Guide sections" items={SECTIONS} />
-        <Situations />
-        <JoiningFlow />
-        
+      <main className={styles.layout}>
+        <div className={styles.layoutMain}>
+          <About />
+          <Cards title="Guide sections" items={SECTIONS} />
+          <Situations />
+          <JoiningFlow />
+        </div>
+        <aside className={styles.toc} aria-label="On this page">
+          <ul className="table-of-contents table-of-contents__left-border">
+            <li><a className="table-of-contents__link" href="#about">About this guide</a></li>
+            <li><a className="table-of-contents__link" href="#guide-sections">Guide sections</a></li>
+            <li><a className="table-of-contents__link" href="#what-to-do">What do you need to do?</a></li>
+            <li>
+              <a className="table-of-contents__link" href="#how-joining-works">How joining works</a>
+              <ul>
+                <li><a className="table-of-contents__link" href="#joining-diagram">The nine steps</a></li>
+                <li><a className="table-of-contents__link" href="#step-1">Step by step</a></li>
+              </ul>
+            </li>
+          </ul>
+        </aside>
       </main>
     </Layout>
   );

@@ -181,3 +181,20 @@
   .sectionGrid { grid-template-columns: repeat(2, 1fr); }
   .situationGrid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Home page with an "On this page" menu, as on the guide pages */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  gap: 1.5rem;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.layoutMain :global(.container) { max-width: 100%; padding: 0; }
+.toc { position: sticky; top: calc(var(--ifm-navbar-height) + 1rem); align-self: start; margin-top: 1rem; font-size: 0.8rem; }
+.layout section { scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem); }
+@media (max-width: 996px) {
+  .layout { grid-template-columns: 1fr; padding: 0 1rem; }
+  .toc { display: none; }
+}

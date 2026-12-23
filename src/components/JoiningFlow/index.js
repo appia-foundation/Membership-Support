@@ -14,7 +14,7 @@ const ARROWS = [
 
 function Diagram({filter, onPick}) {
   return (
-    <div className={styles.diagram} role="group" aria-label="Joining process diagram">
+    <div id="joining-diagram" className={styles.diagram} role="group" aria-label="Joining process diagram">
       {STEPS.map((s, i) => {
         const dim = filter !== 'all' && filter !== s.actor;
         return (
