@@ -21,6 +21,17 @@ No. It is the same for every member and is signed as is. Redlines, amendments an
 <details>
 <summary>
 
+### Who owns what we contribute?
+
+</summary>
+
+You do. A member keeps the copyright in its contribution and grants the Project a perpetual, worldwide, non-exclusive, royalty-free licence to use it. The Project owns the copyright in the assembled work, not in your contribution. See [Copyright: who owns what](copyright.md).
+
+</details>
+
+<details>
+<summary>
+
 ### Where can we read the agreement before applying?
 
 </summary>
@@ -118,6 +129,17 @@ A membership covers the organisation and its affiliates (more than 50% control).
 </details>
 
 ## For the team
+
+<details>
+<summary>
+
+### A member asks for a deed, an assignment or a letter about ownership
+
+</summary>
+
+Do not offer or agree a deed, side letter or assignment. They change the agreement. Refer the request to the governance and legal contact through the PM. If the member needs a record for audit or reporting, a letter of acknowledgement may be possible: it records the contribution and its acceptance and changes nothing about ownership. **[TO CONFIRM]** ([G7](open-questions.md#g7)) See [Copyright: who owns what](copyright.md).
+
+</details>
 
 <details>
 <summary>

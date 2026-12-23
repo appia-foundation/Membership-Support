@@ -5,7 +5,7 @@ title: Open Questions
 
 Every item in this guide marked **TO CONFIRM**, with an identifier so other pages can point to it. None is decided. Owners are proposed. The process meeting planned for the first full week of January 2027 is the forum to settle them.
 
-## For the Steering Committee
+## For the Steering Committee and Legal
 
 | # | Question | Why it matters | Proposed owner |
 | --- | --- | --- | --- |
@@ -15,6 +15,7 @@ Every item in this guide marked **TO CONFIRM**, with an identifier so other page
 | <span id="g4">G4</span> | How do Steering seats open up, and when? | Prospects are asking | Executive Director, governance and legal contact |
 | <span id="g5">G5</span> | What is the rule for observers: approval, circulation of names, number of meetings? | Prospects ask to sit in before joining | Executive Director |
 | <span id="g6">G6</span> | Do Contributor members need Linux Foundation membership, and which class do Steering and General need? | The Join page and the agreement differ | Governance and legal contact |
+| <span id="g7">G7</span> | Is there a published statement on copyright ownership that the guide can cite, and are letters of acknowledgement allowed? If so, with what wording? | The [copyright page](copyright.md) rests on the agreement text. A statement from Legal would let staff answer with confidence. | Governance and legal contact |
 
 ## For the team
 

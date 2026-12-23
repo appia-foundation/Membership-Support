@@ -31,6 +31,10 @@ The biggest factor in how long joining takes is the organisation's own legal rev
 
 Everything else is done by a person. For what could be automated next, see [Automation](../reference/automation.md).
 
+## Ownership of contributions
+
+A member keeps the copyright in what it contributes and grants the Project a licence. The Project owns the copyright in the assembled work only. Do not offer deeds, side letters or assignments. See [Copyright: who owns what](../reference/copyright.md).
+
 ## Stall points and service levels
 
 Where the process tends to stall, and the suggested service levels, are on the [ED roles and responsibilities](../executive-director.md) page.

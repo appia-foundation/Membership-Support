@@ -24,6 +24,7 @@ The single place that says how an organisation joins the Appia Foundation: the s
 | Looking for an email to send | [Email templates](emails/index.md) |
 | Answering an applicant's question | [FAQ](reference/faq.md) |
 | Checking what the agreement says | [Membership Agreement](membership-agreement.md) |
+| Answering who owns a contribution | [Copyright: who owns what](reference/copyright.md) |
 
 ## The six stages
 
