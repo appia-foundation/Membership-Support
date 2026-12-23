@@ -9,10 +9,10 @@ Owners are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T
 
 | Role | Owns |
 | --- | --- |
-| **Executive Director** | The relationship. First contact, the introduction, Steering Committee notification, 30 and 90 day check-ins. See [Executive Director](../executive-director.md). |
-| **LF project lead** | The process. Joining pack, validating applications, the tracker, onboarding and access. |
-| **LF membership ops** | The paperwork. DocuSign, signatures, quotes, invoices, supplier forms, Linux Foundation membership status. |
-| **Steering Committee Chair** | Countersigns each Membership Agreement for the Project. |
+| **Executive Director (ED)** | The relationship. First contact, the introduction, Steering Committee notification, 30 and 90 day check-ins. See [Executive Director](../executive-director.md). |
+| **PM** (Linux Foundation programme manager for Appia) | The process. Joining pack, validating applications, the tracker, onboarding and access. |
+| **PMO** (Linux Foundation membership operations) | The paperwork. DocuSign, signatures, quotes, invoices, supplier forms, Linux Foundation membership status. |
+| **Appia Chair** | Countersigns each Membership Agreement for the Project. The Vice Chair countersigns during the Chair's absence. |
 | **Applicant organisation** | Names a signatory, a primary contact and a billing contact. Signs. Confirms a project lead. |
 
 <details>
@@ -22,7 +22,7 @@ Owners are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T
 | --- | --- |
 | **Steering Committee** | Is told about each new member. Decides membership policy. **[TO CONFIRM whether it approves each new member.]** ([G2](../reference/open-questions.md#g2)) |
 | **LF / JDF governance and legal contact** | Answers legal and governance questions and any request for an exception. Escalation only. |
-| **Marketing team** | Coordinates announcements and the member listing once publicity is agreed. |
+| **Marketing team** | Coordinates announcements and the member listing once publicity is agreed. A Linux Foundation marketing team supports Appia from 1 January 2027. |
 | **Linux Foundation finance** | Invoices, payment links, supplier and tax forms. |
 
 </details>
@@ -32,7 +32,7 @@ Owners are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T
 
 R does the work. A is the single accountable owner. C is consulted. I is informed.
 
-| Step | Exec. Director | LF project lead | LF membership ops | Chair | Steering Committee | Marketing |
+| Step | ED | PM | PMO | Appia Chair | Steering Committee | Marketing |
 | --- | --- | --- | --- | --- | --- | --- |
 | Introduce the prospect and name an owner | R | A | I | | | |
 | Send joining pack | C | A, R | I | | | |
@@ -56,7 +56,7 @@ R does the work. A is the single accountable owner. C is consulted. I is informe
 
 | Agreement | In practice |
 | --- | --- |
-| **Copy the three** | Every email to an applicant or member copies the Executive Director, LF project lead and LF membership ops. |
+| **Copy the three** | Every email to an applicant or member copies the Executive Director, PM and PMO. |
 | **Say who has it** | Reply to the thread: "I have this." |
 | **Hand off in writing** | Say so in the email and update the tracker. |
 | **Do not assume** | If you did not see a message, ask. |

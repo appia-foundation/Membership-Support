@@ -5,7 +5,7 @@ title: Agreement Emails
 
 ## A1. Request to send the agreement
 
-**From:** PL  **To:** MO  **Cc:** ED
+**From:** PM  **To:** PMO  **Cc:** ED
 **When:** The submission has been validated.
 
 <details>
@@ -13,7 +13,7 @@ title: Agreement Emails
 
 **Subject:** Please send the agreement: [Organisation] ([level])
 
-Hi [MO],
+Hi [PMO],
 
 [Organisation] has applied at [level] and I have validated the application.
 
@@ -26,7 +26,7 @@ Hi [MO],
 Please send the Membership Agreement and the Project Sponsorship Agreement by DocuSign and reply here to confirm. I will update the tracker.
 
 Thanks,
-[PL]
+[PM]
 
 </details>
 
@@ -34,7 +34,7 @@ Thanks,
 
 ## A2. Agreement sent
 
-**From:** MO  **To:** Signatory  **Cc:** Applicant, ED, PL
+**From:** PMO  **To:** Signatory  **Cc:** Applicant, ED, PM
 **When:** The agreement goes out by DocuSign.
 
 <details>
@@ -52,16 +52,16 @@ A few points:
 - The annual participation fee is [amount] for [level]. It is due within 30 days of signing and is invoiced by the Linux Foundation.
 - Once you have signed, the Chair of the Steering Committee countersigns for the Project, and we will confirm when the agreement is in force.
 
-[PL] is your contact for any questions about the Appia Foundation, and I can help with the agreement and invoicing.
+[PM] is your contact for any questions about the Appia Foundation, and I can help with the agreement and invoicing.
 
 Kind regards,
-[MO]
+[PMO]
 
 </details>
 
 ## A3. Agreement check-in
 
-**From:** PL  **To:** Signatory  **Cc:** Applicant, ED, MO
+**From:** PM  **To:** Signatory  **Cc:** Applicant, ED, PMO
 **When:** 1 week after the agreement is sent, then every 2 weeks.
 
 <details>
@@ -76,13 +76,13 @@ I wanted to check on the Appia Membership Agreement we sent on [date]. Is it wit
 We are happy to arrange a short call to go through the agreement and answer questions. As a reminder, it is signed as is, so there is no need to prepare comments.
 
 Kind regards,
-[PL]
+[PM]
 
 </details>
 
 ## A4. Reply to a request for changes
 
-**From:** PL  **To:** Applicant  **Cc:** ED, MO
+**From:** PM  **To:** Applicant  **Cc:** ED, PMO
 **When:** The member asks to amend the agreement or add a side letter.
 
 <details>
@@ -101,7 +101,7 @@ The Appia Membership Agreement is the same for every member, and all members hav
 I am happy to set up a call between your legal team and ours to answer questions on how it works. Would that help?
 
 Kind regards,
-[PL]
+[PM]
 
 </details>
 
@@ -109,7 +109,7 @@ Kind regards,
 
 ## A5. Request to countersign
 
-**From:** MO  **To:** Chair  **Cc:** ED, PL
+**From:** PMO  **To:** Chair  **Cc:** ED, PM
 **When:** The member has signed.
 
 <details>
@@ -124,13 +124,13 @@ Hi [Chair],
 Once you have signed, the agreement is in force and we will begin onboarding.
 
 Thank you,
-[MO]
+[PMO]
 
 </details>
 
 ## A6. Chair reminder
 
-**From:** PL  **To:** Chair  **Cc:** ED, MO
+**From:** PM  **To:** Chair  **Cc:** ED, PMO
 **When:** 3 working days after A5 with no countersignature.
 
 <details>
@@ -143,13 +143,13 @@ Hi [Chair],
 A quick reminder that the [Organisation] Membership Agreement is waiting for your countersignature in DocuSign. They signed on [date] and are waiting to start.
 
 Thank you,
-[PL]
+[PM]
 
 </details>
 
 ## A7. Agreement fully executed
 
-**From:** PL  **To:** Applicant  **Cc:** ED, MO
+**From:** PM  **To:** Applicant  **Cc:** ED, PMO
 **When:** The agreement is countersigned.
 
 <details>
@@ -162,13 +162,13 @@ Hi [Name],
 Your Membership Agreement is now fully signed. Welcome to the Appia Foundation. I will send the onboarding details in a separate email today.
 
 Kind regards,
-[PL]
+[PM]
 
 </details>
 
 ## A8. Non-membership agreement (Advisory Committee or other non-members)
 
-**From:** PL  **To:** Individual or organisation  **Cc:** ED
+**From:** PM  **To:** Individual or organisation  **Cc:** ED
 **When:** Someone has been invited to the Advisory Committee, or to take part without joining as a member. The agreement is the Non-Member Agreement in Appendix C of the Charter. Drawn from an email already sent.
 
 <details>
@@ -190,7 +190,7 @@ Please read it in full, then sign it and return it to me so we can finish your o
 Welcome again to the committee.
 
 Regards,
-[PL]
+[PM]
 
 </details>
 

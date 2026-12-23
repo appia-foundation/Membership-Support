@@ -6,10 +6,10 @@ title: "Stage 3: Agreement for Signature"
 import QuickGuide from '@site/src/components/QuickGuide';
 
 <QuickGuide
-  who="LF membership ops sends; the organisation signs"
+  who="PMO sends; the organisation signs"
   when="Check in after 1 week, then every 2 weeks"
   goal="Get the right agreement to the right person and keep it moving without pressure."
-  steps={[{"text": "Membership ops sends the agreement by DocuSign to the named signatory, copying the applicant, Executive Director and LF project lead."}, {"text": "Tell the applicant it is coming.", "email": {"label": "Agreement sent", "to": "/docs/emails/agreement-emails#a2-agreement-sent"}}, {"text": "Update the tracker to \"Agreement sent\" with the date."}, {"text": "Check in on schedule while their legal team reviews.", "email": {"label": "Check-in", "to": "/docs/emails/agreement-emails#a3-agreement-check-in"}}, {"text": "Asked for changes? Give the standard answer: the agreement is signed as is.", "email": {"label": "Request for changes", "to": "/docs/emails/agreement-emails#a4-reply-to-a-request-for-changes"}}, {"text": "On signature, update the tracker to \"Member signed\"."}]}
+  steps={[{"text": "The PMO sends the agreement by DocuSign to the named signatory, copying the applicant, Executive Director and PM."}, {"text": "Tell the applicant it is coming.", "email": {"label": "Agreement sent", "to": "/docs/emails/agreement-emails#a2-agreement-sent"}}, {"text": "Update the tracker to \"Agreement sent\" with the date."}, {"text": "Check in on schedule while their legal team reviews.", "email": {"label": "Check-in", "to": "/docs/emails/agreement-emails#a3-agreement-check-in"}}, {"text": "Asked for changes? Give the standard answer: the agreement is signed as is.", "email": {"label": "Request for changes", "to": "/docs/emails/agreement-emails#a4-reply-to-a-request-for-changes"}}, {"text": "On signature, update the tracker to \"Member signed\"."}]}
   next={{"label": "Countersignature", "to": "/docs/process/countersignature"}}
   trouble={["Legal review can take weeks and some organisations never sign. Keep the follow-ups friendly and agree when to stop.", "Their own e-signature platform or letterhead: refer it to the governance and legal contact, do not agree it yourself."]}
 />
@@ -31,8 +31,8 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 
 | Time since the agreement was sent | Action | Who |
 | --- | --- | --- |
-| 1 week | Friendly [check-in](../emails/agreement-emails.md#a3-agreement-check-in) | LF project lead |
-| 3 weeks | Second check-in. Ask what is holding it up. | LF project lead |
+| 1 week | Friendly [check-in](../emails/agreement-emails.md#a3-agreement-check-in) | PM |
+| 3 weeks | Second check-in. Ask what is holding it up. | PM |
 | 5 weeks | Raise it with the organisation's sponsor | Executive Director |
 | 8 weeks | Agree whether to put it on hold or close it | All three |
 
@@ -45,21 +45,21 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 
 | The organisation asks for... | Answer | Who handles it |
 | --- | --- | --- |
-| Changes, redlines or amendments | Not accepted. The package says every member executes the same agreements. Use the [standard reply](../emails/agreement-emails.md#a4-reply-to-a-request-for-changes). | LF project lead |
+| Changes, redlines or amendments | Not accepted. The package says every member executes the same agreements. Use the [standard reply](../emails/agreement-emails.md#a4-reply-to-a-request-for-changes). | PM |
 | A side letter or compliance letter | Not signed. Linux Foundation legal gave this answer to an applicant in December 2026. | Governance and legal contact |
-| To sign through its own e-signature system | Do not agree it yourself. It has been allowed before, but it bypasses DocuSign and the notifications, so the signed copy must come back to LF membership ops and be recorded. | Governance and legal contact, then LF membership ops |
+| To sign through its own e-signature system | Do not agree it yourself. It has been allowed before, but it bypasses DocuSign and the notifications, so the signed copy must come back to PMO and be recorded. | Governance and legal contact, then PMO |
 | Its own letterhead or its own contract | Refer it. Do not agree it. | Governance and legal contact |
-| Supplier forms, a W-9, a tax letter or a purchase order | Normal. Pass them on. | LF membership ops, with Linux Foundation finance |
-| A fee different from the fee table | The fee is the one in the Sponsorship Agreement. Confirm the amount with their finance team. | LF membership ops |
+| Supplier forms, a W-9, a tax letter or a purchase order | Normal. Pass them on. | PMO, with Linux Foundation finance |
+| A fee different from the fee table | The fee is the one in the Sponsorship Agreement. Confirm the amount with their finance team. | PMO |
 
 </details>
 
 <details>
 <summary>Timing and evidence</summary>
 
-- Legal and procurement reviews on the member side often take weeks.
+- The organisation's legal review is the biggest factor in how long joining takes. Smaller organisations often sign within days. Larger ones take weeks once legal and procurement are involved.
 - Some organisations never sign. Keep follow-ups friendly and agree when to stop.
-- A quote is not an invoice. A signature is not recorded until LF membership ops holds the signed document. Update the [tracker](../reference/tracker.md#statuses) only on that evidence.
+- A quote is not an invoice. A signature is not recorded until PMO holds the signed document. Update the [tracker](../reference/tracker.md#statuses) only on that evidence.
 
 </details>
 

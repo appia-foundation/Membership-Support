@@ -17,14 +17,14 @@ Which system is the single record has not been settled. **[TO CONFIRM]** ([T2](o
 
 | Status | Meaning | Owner |
 | --- | --- | --- |
-| Enquiry | Contact received, owner named | LF project lead |
-| Joining pack sent | Pack sent | LF project lead |
-| Applied | Online application submitted and seen in HubSpot | LF project lead |
-| Validated | Application checked and correct | LF project lead |
-| Agreement sent | DocuSign sent | LF membership ops |
-| Member signed | Signed document received | LF membership ops |
-| Fully executed | Chair has countersigned | LF membership ops |
-| Onboarding | Onboarding email sent, access in progress | LF project lead |
+| Enquiry | Contact received, owner named | PM |
+| Joining pack sent | Pack sent | PM |
+| Applied | Online application submitted and seen in HubSpot | PM |
+| Validated | Application checked and correct | PM |
+| Agreement sent | DocuSign sent | PMO |
+| Member signed | Signed document received | PMO |
+| Fully executed | Chair has countersigned | PMO |
+| Onboarding | Onboarding email sent, access in progress | PM |
 | Active | Contacts confirmed, access granted, taking part | Executive Director |
 | On hold | Paused, with a review date | Owner at the time |
 | Closed | Declined, or no response after follow-up | Executive Director |

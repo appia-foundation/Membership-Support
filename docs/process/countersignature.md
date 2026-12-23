@@ -6,10 +6,10 @@ title: "Stage 4: Countersignature"
 import QuickGuide from '@site/src/components/QuickGuide';
 
 <QuickGuide
-  who="Appia Chair, prompted by LF membership ops"
+  who="Appia Chair, prompted by PMO"
   when="Within 3 working days of the member signing"
   goal="Countersign promptly so the membership becomes effective."
-  steps={[{"text": "The member signs. Membership ops updates the tracker to \"Member signed\"."}, {"text": "DocuSign routes the agreement to the Chair, with an automatic reminder.", "email": {"label": "Request to countersign", "to": "/docs/emails/agreement-emails#a5-request-to-countersign"}}, {"text": "Not signed after 3 working days? The LF project lead sends a personal nudge.", "email": {"label": "Chair reminder", "to": "/docs/emails/agreement-emails#a6-chair-reminder"}}, {"text": "Once fully executed, confirm to the Executive Director and LF project lead.", "email": {"label": "Fully executed", "to": "/docs/emails/agreement-emails#a7-agreement-fully-executed"}}, {"text": "Start onboarding the same day."}]}
+  steps={[{"text": "The member signs. The PMO updates the tracker to \"Member signed\"."}, {"text": "DocuSign routes the agreement to the Chair, with an automatic reminder.", "email": {"label": "Request to countersign", "to": "/docs/emails/agreement-emails#a5-request-to-countersign"}}, {"text": "Not signed after 3 working days? The PM sends a personal nudge.", "email": {"label": "Chair reminder", "to": "/docs/emails/agreement-emails#a6-chair-reminder"}}, {"text": "Once fully executed, confirm to the Executive Director and PM.", "email": {"label": "Fully executed", "to": "/docs/emails/agreement-emails#a7-agreement-fully-executed"}}, {"text": "Start onboarding the same day."}]}
   next={{"label": "Onboarding", "to": "/docs/process/onboarding"}}
   trouble={["Chair delayed beyond 5 working days: the Executive Director tells the member it is in hand, so they do not find out first."]}
 />
@@ -34,7 +34,7 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 | The Chair... | Notes |
 | --- | --- |
 | Countersigns within 3 working days | Proposed target |
-| Says so when away | The Chairperson may delegate responsibilities ([Charter §6.2](../membership-agreement.md#pc-6-2)). **[TO CONFIRM who the delegate is.]** ([T8](../reference/open-questions.md#t8)) |
+| Is covered by the Vice Chair during the Chair's absence | The Chairperson may delegate responsibilities ([Charter §6.2](../membership-agreement.md#pc-6-2)). **[TO CONFIRM that the delegation is recorded.]** ([T8](../reference/open-questions.md#t8)) |
 | Raises any concern about an organisation before signing | With the Executive Director |
 
 </details>
@@ -44,7 +44,7 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 
 | Delay | Action | Who |
 | --- | --- | --- |
-| 3 working days | [Personal reminder](../emails/agreement-emails.md#a6-chair-reminder) | LF project lead |
+| 3 working days | [Personal reminder](../emails/agreement-emails.md#a6-chair-reminder) | PM |
 | 5 working days | Tell the organisation it is in hand | Executive Director |
 
 </details>

@@ -6,10 +6,10 @@ title: "Stage 2: Application and Validation"
 import QuickGuide from '@site/src/components/QuickGuide';
 
 <QuickGuide
-  who="LF project lead"
+  who="PM"
   when="Check the Project Team mailbox every working day"
-  goal="Turn a submitted application into a validated request that membership ops can act on."
-  steps={[{"text": "The AutoJoin submission triggers an automatic notification to the Project Team mailbox."}, {"text": "Claim it: reply \"I have this\" and copy the Executive Director and LF membership ops."}, {"text": "Validate: legal entity, level, authorised signatory, contacts, and LF membership where needed."}, {"text": "Tell the applicant what happens next.", "email": {"label": "Application received", "to": "/docs/emails/prospect-emails#p4-application-received"}}, {"text": "Ask membership ops to send the agreement by DocuSign.", "email": {"label": "Routing request", "to": "/docs/emails/agreement-emails#a1-request-to-send-the-agreement"}}, {"text": "Update the tracker to \"Applied and validated\"."}]}
+  goal="Turn a submitted application into a validated request that the PMO can act on."
+  steps={[{"text": "The AutoJoin submission triggers an automatic notification to the Project Team mailbox."}, {"text": "Claim it: reply \"I have this\" and copy the Executive Director and PMO."}, {"text": "Validate: legal entity, level, authorised signatory, contacts, and LF membership where needed."}, {"text": "Tell the applicant what happens next.", "email": {"label": "Application received", "to": "/docs/emails/prospect-emails#p4-application-received"}}, {"text": "Ask membership ops to send the agreement by DocuSign.", "email": {"label": "Routing request", "to": "/docs/emails/agreement-emails#a1-request-to-send-the-agreement"}}, {"text": "Update the tracker to \"Applied and validated\"."}]}
   next={{"label": "Agreement for signature", "to": "/docs/process/agreement"}}
   trouble={["Applicant says they submitted but nothing arrived: check the mailbox and spam, then ask for the date and a screenshot.", "Never forward an incomplete application."]}
 />

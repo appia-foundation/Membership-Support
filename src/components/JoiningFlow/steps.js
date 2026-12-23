@@ -2,11 +2,11 @@
 // "actor" must be one of the keys in ACTORS.
 
 export const ACTORS = {
-  ed: {label: 'Executive Director', person: 'Craig'},
-  pl: {label: 'LF project lead', person: 'Sean'},
-  mo: {label: 'LF membership ops', person: 'Erin'},
-  chair: {label: 'Appia Chair', person: 'Olivier'},
-  org: {label: 'Applicant organisation', person: ''},
+  ed: {label: 'ED', short: 'ED', person: ''},
+  pl: {label: 'PM', short: 'PM', person: ''},
+  mo: {label: 'PMO', short: 'PMO', person: ''},
+  chair: {label: "Appia Chair (Vice Chair during the Chair's absence)", short: 'Appia Chair', person: ''},
+  org: {label: 'Applicant organisation', short: 'Organisation', person: ''},
 };
 
 const P = '/docs/emails/prospect-emails';
@@ -19,13 +19,13 @@ export const STEPS = [
     actor: 'ed',
     summary: 'An organisation shows interest in joining.',
     todo: [
-      'Introduce the LF project lead to the organisation and copy LF membership ops.',
+      'Introduce the PM to the organisation and copy PMO.',
       'Give the four standard points. Do not make promises about the agreement or fees.',
-      'The LF project lead logs it in the tracker.',
+      'The PM logs it in the tracker.',
     ],
     links: [
-      {label: 'Introduction (P0)', to: `${P}#p0-introduction-to-the-lf-project-lead`},
-      {label: 'Executive Director tasks', to: '/docs/executive-director'},
+      {label: 'Introduction (P0)', to: `${P}#p0-introduction-to-the-pm`},
+      {label: 'ED roles and responsibilities', to: '/docs/executive-director'},
       {label: 'Stage 1 in detail', to: '/docs/process/enquiry'},
     ],
   },
@@ -60,7 +60,7 @@ export const STEPS = [
     todo: [
       'Reply on the notification: "I have this."',
       'Check the organisation, level, signatory and contacts, and Linux Foundation membership.',
-      'Tell the applicant what happens next, and ask LF membership ops to send the agreement.',
+      'Tell the applicant what happens next, and ask PMO to send the agreement.',
     ],
     links: [
       {label: 'Application received (P4)', to: `${P}#p4-application-received`},
@@ -101,7 +101,7 @@ export const STEPS = [
     summary: 'Once the organisation has signed, the Chair signs for the Project.',
     todo: [
       'An automatic DocuSign reminder goes to the Chair. Aim for 3 working days.',
-      'Not signed? The LF project lead sends a nudge.',
+      'Not signed? The PM sends a nudge.',
       'When it is signed, the agreement is in force. Tell the organisation.',
     ],
     links: [
@@ -115,7 +115,7 @@ export const STEPS = [
     summary: 'The same day the agreement is in force.',
     todo: [
       'Send the onboarding email to their project point of contact: confirm the project lead, contacts, logo and publicity permission.',
-      'Executive Director tells the Steering Committee. LF project lead tells marketing.',
+      'Executive Director tells the Steering Committee. PM tells marketing.',
       'Nothing is announced until permission is confirmed.',
     ],
     links: [
@@ -130,7 +130,7 @@ export const STEPS = [
     summary: 'Each person taking part registers and gets access.',
     todo: [
       'Each person completes the registration form.',
-      'The LF project lead grants access to GitHub, Google Drive, Slack and the mailing lists, then confirms.',
+      'The PM grants access to GitHub, Google Drive, Slack and the mailing lists, then confirms.',
       'Check in after 30 days.',
     ],
     links: [

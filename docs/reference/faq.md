@@ -10,14 +10,14 @@ Standard answers. Click a question to open it.
 <details>
 <summary>Can we change the Membership Agreement?</summary>
 
-No. It is the same for every member and is signed as is. Redlines, amendments and side letters are not accepted. Questions about what it means can go to the LF project lead.
+No. It is the same for every member and is signed as is. Redlines, amendments and side letters are not accepted. Questions about what it means can go to the PM.
 
 </details>
 
 <details>
 <summary>Where can we read the agreement before applying?</summary>
 
-In this guide: the [full text](../membership-agreement.md), or the [PDF (27 pages)](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf). It contains the Membership Agreement, Project Charter, Working Group Charter and Project Sponsorship Agreement. It is not yet linked from the Appia website. **[TO CONFIRM which link the joining pack should use.]** For a summary, see [The agreement at a glance](agreement-package.md).
+In this guide: the [full text](../membership-agreement.md), or the [PDF (27 pages)](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf). It contains the Membership Agreement, Project Charter, Working Group Charter and Project Sponsorship Agreement. It is not yet linked from the Appia website. **[TO CONFIRM which link the joining pack should use.]**
 
 </details>
 
@@ -52,14 +52,14 @@ Your authorised signatory signs by DocuSign. The Chair of the Steering Committee
 <details>
 <summary>Can we sign with our own e-signature system, letterhead or contract?</summary>
 
-Not without checking first. Tell the LF project lead, who will ask the governance and legal contact. We cannot sign a different contract or a side letter.
+Not without checking first. Tell the PM, who will ask the governance and legal contact. We cannot sign a different contract or a side letter.
 
 </details>
 
 <details>
 <summary>Your finance team needs supplier forms, a W-9 or a purchase order</summary>
 
-That is normal. Send them to LF membership ops, who work with Linux Foundation finance.
+That is normal. Send them to PMO, who work with Linux Foundation finance.
 
 </details>
 
@@ -103,14 +103,21 @@ A membership covers the organisation and its affiliates (more than 50% control).
 <details>
 <summary>An organisation says it has applied or signed, but we have nothing</summary>
 
-Check the Project Team mailbox and HubSpot, then ask LF membership ops whether a signed document has arrived by another route. See [Application](../process/application.md).
+Check the Project Team mailbox and HubSpot, then ask PMO whether a signed document has arrived by another route. See [Application](../process/application.md).
 
 </details>
 
 <details>
 <summary>Who answers a legal or governance question?</summary>
 
-The LF / JDF governance and legal contact, through the LF project lead. Ask before replying if the question is about changing the agreement or the Charter.
+The LF / JDF governance and legal contact, through the PM. Ask before replying if the question is about changing the agreement or the Charter.
+
+</details>
+
+<details>
+<summary>Where does the process tend to stall?</summary>
+
+Most often in the organisation's own legal review, which is outside our control. Smaller organisations tend to sign quickly. Larger ones take longer once their legal team is involved. The other common points are between enquiry and application, signing outside LFX AutoJoin, and waiting for countersignature. The full table, with what is done at each point, is on the [ED roles and responsibilities](../executive-director.md) page.
 
 </details>
 

@@ -27,7 +27,7 @@ function Diagram({filter, onPick}) {
             onClick={() => onPick(i)}>
             <span className={styles.dnum}>{i + 1}</span>
             <span className={styles.dtitle}>{s.title}</span>
-            <span className={styles.dwho}>{ACTORS[s.actor].person || 'Organisation'}</span>
+            <span className={styles.dwho}>{ACTORS[s.actor].short}</span>
           </button>
         );
       })}
@@ -148,7 +148,7 @@ export default function JoiningFlow() {
           })}
         </ol>
         <p className={styles.footnote}>
-          Every email to an organisation copies the Executive Director, the LF project lead and LF membership ops.
+          Every email to an organisation copies the Executive Director, the PM and PMO.
         </p>
       </div>
     </section>

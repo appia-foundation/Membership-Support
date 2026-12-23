@@ -11,6 +11,13 @@
   --appia-teal: #549e98;
   --appia-amber: #edb56b;
 
+  /* Stage colours: one ramp from start (light) to finish (dark) */
+  --stage-1: #9db8e6;
+  --stage-2: #668dce;
+  --stage-3: #4a6fb5;
+  --stage-4: #36529a;
+  --stage-5: #25346c;
+
   --appia-brand: var(--appia-navy);
   --appia-brand-dark: #1b2750;
   --appia-brand-light: var(--appia-blue);
@@ -155,3 +162,26 @@ article .badge, .markdown strong { letter-spacing: 0; }
   transform: translateY(-25%) rotate(225deg) !important;
 }
 .markdown details > summary:hover { color: var(--appia-teal); }
+
+/* Role badges, matching the colours in the flow diagrams */
+.role {
+  display: inline-block;
+  padding: 0.05rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+}
+.role--ed { background: #16a34a; }
+.role--pm { background: #2563eb; }
+.role--pmo { background: #0d9488; }
+.role--chair { background: #7c3aed; }
+.role--org { background: #d97706; }
+[data-theme='dark'] {
+  --stage-1: #c7d7f2;
+  --stage-2: #9db8e6;
+  --stage-3: #7c9fdb;
+  --stage-4: #668dce;
+  --stage-5: #4a6fb5;
+}

@@ -6,10 +6,10 @@ title: "Stage 1: Enquiry"
 import QuickGuide from '@site/src/components/QuickGuide';
 
 <QuickGuide
-  who="LF project lead (Executive Director hands over)"
+  who="PM (Executive Director hands over)"
   when="Reply within 2 working days"
   goal="Give every interested organisation a fast, consistent answer and a named owner."
-  steps={[{"text": "Name an owner. The Executive Director introduces the LF project lead and copies LF membership ops.", "email": {"label": "Introduction", "to": "/docs/emails/prospect-emails#p0-introduction-to-the-lf-project-lead"}}, {"text": "Reply with the joining pack: the agreement is non-negotiable and is on the website.", "email": {"label": "Joining pack", "to": "/docs/emails/prospect-emails#p2-joining-pack"}}, {"text": "Ask which level they want and who will sign. Check LF membership for Steering and General."}, {"text": "Log it in the tracker the same day."}, {"text": "No application? Follow up after 2 weeks and again after 4.", "email": {"label": "Follow-up", "to": "/docs/emails/prospect-emails#p3-follow-up-after-the-joining-pack"}}]}
+  steps={[{"text": "Name an owner. The Executive Director introduces the PM and copies PMO.", "email": {"label": "Introduction", "to": "/docs/emails/prospect-emails#p0-introduction-to-the-pm"}}, {"text": "Reply with the joining pack: the agreement is non-negotiable and is on the website.", "email": {"label": "Joining pack", "to": "/docs/emails/prospect-emails#p2-joining-pack"}}, {"text": "Ask which level they want and who will sign. Check LF membership for Steering and General."}, {"text": "Log it in the tracker the same day."}, {"text": "No application? Follow up after 2 weeks and again after 4.", "email": {"label": "Follow-up", "to": "/docs/emails/prospect-emails#p3-follow-up-after-the-joining-pack"}}]}
   next={{"label": "Application", "to": "/docs/process/application"}}
   trouble={["Never promise changes to the agreement, a different fee or a free tier.", "Do not say they are \"in\" before the agreement is fully executed."]}
 />
@@ -19,10 +19,10 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 | Route | First action |
 | --- | --- |
-| To the Executive Director, after a meeting or event | Executive Director sends the [introduction](../emails/prospect-emails.md#p0-introduction-to-the-lf-project-lead) |
-| The membership mailbox or the members list on the website | LF project lead replies with the [joining pack](../emails/prospect-emails.md#p2-joining-pack) |
+| To the Executive Director, after a meeting or event | Executive Director sends the [introduction](../emails/prospect-emails.md#p0-introduction-to-the-pm) |
+| The membership mailbox or the members list on the website | PM replies with the [joining pack](../emails/prospect-emails.md#p2-joining-pack) |
 | An introduction from an existing member | Whoever receives it copies the three and names the owner |
-| The Join page on the website | LF project lead replies with the joining pack |
+| The Join page on the website | PM replies with the joining pack |
 
 </details>
 

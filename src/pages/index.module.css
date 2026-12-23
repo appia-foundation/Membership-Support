@@ -121,3 +121,63 @@
 .aboutItem:nth-child(4) { border-left-color: var(--appia-navy); }
 .aboutItem p { margin: 0.3rem 0 0; font-size: 0.95rem; line-height: 1.5; }
 .aboutLabel { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
+
+/* ---- Compact layout: sections and stages fit one screen ---- */
+.heroBanner { padding: 2.25rem 1.5rem; }
+.heroBanner :global(.hero__title) { font-size: 2.4rem; margin-bottom: 0.5rem; }
+.heroBanner :global(.hero__subtitle) { font-size: 1.1rem; margin-bottom: 1rem; }
+.about { padding: 1.25rem 0 0; }
+.aboutItem { padding: 0.75rem 1rem; }
+.aboutItem p { font-size: 0.85rem; line-height: 1.4; }
+.sections { padding: 1.5rem 0 0.5rem; }
+.sections h2, .situations h2 { font-size: 1.35rem; margin-bottom: 0.6rem; }
+.sectionGrid { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.75rem; margin-top: 0; }
+.sectionCard { padding: 0.8rem 1rem; border-radius: 10px; }
+.sectionCard h3 { font-size: 1.02rem; margin-bottom: 0.25rem; }
+.sectionCard p { font-size: 0.82rem; line-height: 1.35; }
+.situations { padding: 1.25rem 0 0.5rem; }
+.lede { font-size: 0.88rem; margin-bottom: 0.6rem; }
+.situationGrid { grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 0.75rem; margin-top: 0; }
+.situationCard { padding: 0.75rem 0.9rem; border-radius: 10px; border-top-width: 6px; gap: 0.3rem; }
+.situationCard h3 { font-size: 0.95rem; line-height: 1.25; }
+.cta { font-size: 0.8rem; padding-top: 0.25rem; }
+.stageChip {
+  align-self: flex-start;
+  padding: 0.05rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--accent);
+}
+.s1 { --accent: var(--stage-1); }
+.s2 { --accent: var(--stage-2); }
+.s3 { --accent: var(--stage-3); }
+.s4 { --accent: var(--stage-4); }
+.s5 { --accent: var(--stage-5); }
+.s0 { --accent: var(--appia-teal); }
+.s1 .stageChip { color: #10172e; }
+.heroBanner { padding: 1.4rem 1.5rem 1.5rem; }
+.heroBanner :global(.hero__title) { font-size: 2.1rem; margin-bottom: 0.35rem; }
+.heroBanner :global(.hero__subtitle) { font-size: 1rem; margin-bottom: 0.8rem; }
+.heroBanner :global(.button--lg) { padding: 0.45rem 1.4rem; font-size: 1rem; }
+.about { padding: 1rem 0 0; }
+.aboutItem { padding: 0.6rem 0.9rem; }
+.aboutItem p { font-size: 0.8rem; margin-top: 0.15rem; }
+.sections { padding: 1rem 0 0.25rem; }
+.sections h2, .situations h2 { font-size: 1.2rem; margin-bottom: 0.45rem; }
+.sectionGrid { grid-template-columns: repeat(4, 1fr); gap: 0.6rem; }
+.sectionCard { padding: 0.55rem 0.85rem; }
+.sectionCard h3 { font-size: 0.98rem; margin-bottom: 0.15rem; }
+.sectionCard p { font-size: 0.78rem; line-height: 1.3; }
+.situations { padding: 0.9rem 0 0.5rem; }
+.lede { font-size: 0.82rem; margin-bottom: 0.45rem; }
+.situationGrid { grid-template-columns: repeat(6, 1fr); gap: 0.6rem; }
+.situationCard { padding: 0.6rem 0.75rem; }
+.situationCard h3 { font-size: 0.9rem; }
+@media (max-width: 996px) {
+  .sectionGrid { grid-template-columns: repeat(2, 1fr); }
+  .situationGrid { grid-template-columns: repeat(2, 1fr); }
+}
