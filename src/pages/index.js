@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useEffect, useRef, useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
@@ -115,6 +115,65 @@ function Cards({title, items}) {
   );
 }
 
+// "On this page" menu: on the left, floating, numbered, and it highlights the
+// section being read. Same pattern as the other Appia guidance sites.
+const TOC = [
+  {id: 'about', label: 'About this guide'},
+  {id: 'guide-sections', label: 'Guide sections'},
+  {id: 'what-to-do', label: 'What do you need to do?'},
+  {id: 'how-joining-works', label: 'How joining works'},
+  {id: 'step-1', label: 'Step by step'},
+];
+
+function OnThisPage() {
+  const [active, setActive] = useState(TOC[0].id);
+  const navRef = useRef(null);
+  useEffect(() => {
+    const onScroll = () => {
+      let current = TOC[0].id;
+      TOC.forEach(({id}) => {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top - 140 <= 0) current = id;
+      });
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) current = TOC[TOC.length - 1].id;
+      setActive(current);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, {passive: true});
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, []);
+  // On small screens the menu scrolls sideways: keep the current item in view.
+  useEffect(() => {
+    const nav = navRef.current;
+    const link = nav && nav.querySelector('[aria-current="location"]');
+    if (nav && link && nav.scrollWidth > nav.clientWidth) nav.scrollTo({left: link.offsetLeft - 16, behavior: 'smooth'});
+  }, [active]);
+  const activeIndex = TOC.findIndex((t) => t.id === active);
+  return (
+    <nav className={styles.toc} aria-label="On this page" ref={navRef}>
+      <p className={styles.tocTitle}>On this page</p>
+      <ol className={styles.tocList}>
+        {TOC.map((t, i) => (
+          <li key={t.id}>
+            <a
+              href={`#${t.id}`}
+              className={clsx(styles.tocLink, i === activeIndex && styles.tocActive, i < activeIndex && styles.tocDone)}
+              aria-current={i === activeIndex ? 'location' : undefined}
+              style={{'--c': `var(--stage-${i + 1})`}}>
+              <span className={styles.tocNum}>{i + 1}</span>
+              <span>{t.label}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
+
 export default function Home() {
   return (
     <Layout
@@ -122,26 +181,13 @@ export default function Home() {
       description="How an organisation joins the Appia Foundation: process, roles, email templates and reference.">
       <HomepageHeader />
       <main className={styles.layout}>
+        <OnThisPage />
         <div className={styles.layoutMain}>
           <About />
           <Cards title="Guide sections" items={SECTIONS} />
           <Situations />
           <JoiningFlow />
         </div>
-        <aside className={styles.toc} aria-label="On this page">
-          <ul className="table-of-contents table-of-contents__left-border">
-            <li><a className="table-of-contents__link" href="#about">About this guide</a></li>
-            <li><a className="table-of-contents__link" href="#guide-sections">Guide sections</a></li>
-            <li><a className="table-of-contents__link" href="#what-to-do">What do you need to do?</a></li>
-            <li>
-              <a className="table-of-contents__link" href="#how-joining-works">How joining works</a>
-              <ul>
-                <li><a className="table-of-contents__link" href="#joining-diagram">The nine steps</a></li>
-                <li><a className="table-of-contents__link" href="#step-1">Step by step</a></li>
-              </ul>
-            </li>
-          </ul>
-        </aside>
       </main>
     </Layout>
   );

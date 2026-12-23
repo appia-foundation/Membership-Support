@@ -182,19 +182,49 @@
   .situationGrid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* Home page with an "On this page" menu, as on the guide pages */
+/* Home page with a floating "On this page" menu on the left, as on the other Appia guidance sites */
 .layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 210px;
+  grid-template-columns: 13.5rem minmax(0, 1fr);
   gap: 1.5rem;
   max-width: 1440px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 1.5rem 2rem;
 }
+.layoutMain { min-width: 0; }
 .layoutMain :global(.container) { max-width: 100%; padding: 0; }
-.toc { position: sticky; top: calc(var(--ifm-navbar-height) + 1rem); align-self: start; margin-top: 1rem; font-size: 0.8rem; }
-.layout section { scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem); }
+.layout section, .layout :global(#step-1) { scroll-margin-top: 5rem; }
+.toc {
+  position: sticky; top: calc(var(--ifm-navbar-height) + 1rem); align-self: start; z-index: 3;
+  margin-top: -1.75rem; padding: 1rem 0.75rem 0.85rem;
+  border-radius: 14px; border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color); box-shadow: 0 10px 28px rgba(37, 52, 108, 0.14);
+}
+.tocTitle { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--appia-navy); margin: 0 0.3rem 0.5rem; }
+:global([data-theme='dark']) .tocTitle { color: var(--ifm-color-primary); }
+.tocList { list-style: none; margin: 0; padding: 0; }
+.tocList li { margin: 0; }
+.tocLink {
+  display: flex; align-items: center; gap: 0.55rem; padding: 0.42rem 0.5rem; border-radius: 8px;
+  font-size: 0.86rem; font-weight: 500; color: var(--ifm-color-emphasis-700) !important; text-decoration: none !important;
+  transition: background 0.15s, color 0.15s;
+}
+.tocLink:hover { background: var(--ifm-color-emphasis-100); }
+.tocNum {
+  flex: 0 0 1.45rem; height: 1.45rem; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 0.74rem; font-weight: 700; color: var(--c); border: 2px solid var(--c); background: var(--ifm-background-surface-color);
+}
+.tocDone .tocNum { background: color-mix(in srgb, var(--c) 15%, transparent); }
+.tocActive { color: var(--ifm-color-primary) !important; font-weight: 700; background: color-mix(in srgb, var(--c) 10%, transparent); box-shadow: inset 3px 0 0 var(--c); }
+.tocActive .tocNum { background: var(--c); color: #fff; }
+:global([data-theme='dark']) .tocActive .tocNum { color: #0b1220; }
 @media (max-width: 996px) {
-  .layout { grid-template-columns: 1fr; padding: 0 1rem; }
-  .toc { display: none; }
+  .layout { display: block; padding: 0 1rem 2rem; }
+  .toc {
+    top: var(--ifm-navbar-height); margin: 0 -1rem; padding: 0.4rem 1rem; border-radius: 0; border-width: 0 0 1px;
+    overflow-x: auto; box-shadow: 0 4px 10px rgba(0, 25, 66, 0.08);
+  }
+  .tocTitle { display: none; }
+  .tocList { display: flex; gap: 0.25rem; }
+  .tocLink { white-space: nowrap; }
 }
