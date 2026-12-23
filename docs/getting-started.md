@@ -50,7 +50,11 @@ Leads are proposed. **[TO CONFIRM]** ([T1](reference/open-questions.md#t1))
 | **Do not assume** | If you did not see a message, ask. What you can see is probably all there is. |
 
 <details>
-<summary>Terms and abbreviations</summary>
+<summary>
+
+### Terms and abbreviations
+
+</summary>
 
 | Term | Meaning |
 | --- | --- |

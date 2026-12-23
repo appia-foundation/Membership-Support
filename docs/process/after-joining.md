@@ -5,6 +5,8 @@ title: "Stage 6: After Joining"
 
 import QuickGuide from '@site/src/components/QuickGuide';
 
+## At a glance
+
 <QuickGuide
   who="Executive Director, with the PM"
   when="30 and 90 days after joining"
@@ -14,8 +16,14 @@ import QuickGuide from '@site/src/components/QuickGuide';
   trouble={[]}
 />
 
+## In detail
+
 <details>
-<summary>Keeping it going</summary>
+<summary>
+
+### Keeping it going
+
+</summary>
 
 | When | Action | Who |
 | --- | --- | --- |
@@ -28,10 +36,16 @@ import QuickGuide from '@site/src/components/QuickGuide';
 </details>
 
 <details>
-<summary>Keeping this guide current</summary>
+<summary>
+
+### Keeping this guide current
+
+</summary>
 
 Review it every six months, and after any change to the levels, the agreement, the website or the online application.
 
 </details>
 
-**References:** [Charter §11.2, Withdrawal](../membership-agreement.md#pc-11-2) · [Charter §11.5, Good Standing](../membership-agreement.md#pc-11-5) · [Charter §22.2, Affiliate](../membership-agreement.md#pc-22-2) · [Executive Director tasks](../executive-director.md)
+## References
+
+[Charter §11.2, Withdrawal](../membership-agreement.md#pc-11-2) · [Charter §11.5, Good Standing](../membership-agreement.md#pc-11-5) · [Charter §22.2, Affiliate](../membership-agreement.md#pc-22-2) · [Executive Director tasks](../executive-director.md)

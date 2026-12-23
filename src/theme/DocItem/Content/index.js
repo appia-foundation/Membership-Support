@@ -95,10 +95,30 @@ function useEmailCopyButtons() {
   }, [pathname, hash]);
 }
 
+// Concertina titles are headings, so they appear in the "On this page" menu.
+// When one is chosen there (or reached through a link), open that concertina.
+function useOpenTargetedConcertina() {
+  const {pathname, hash} = useLocation();
+  useEffect(() => {
+    if (!hash) return;
+    try {
+      const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+      const details = target && target.closest('details');
+      if (details && !details.open) {
+        const summary = details.querySelector('summary');
+        if (summary) summary.click();
+      }
+    } catch (e) {
+      // Convenience only.
+    }
+  }, [pathname, hash]);
+}
+
 // This guide is a draft. The banner is injected above every page, rather than
 // written into each file, so it can be removed in one place once the guide is approved.
 export default function ContentWrapper(props) {
   useEmailCopyButtons();
+  useOpenTargetedConcertina();
   return (
     <>
       <Admonition type="caution" title="Draft guidance. Items marked TO CONFIRM are not yet agreed." />

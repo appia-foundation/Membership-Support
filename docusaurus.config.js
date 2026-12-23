@@ -45,6 +45,7 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: ICON_COLOUR,
+      tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
       navbar: {
         title: 'Membership Support',

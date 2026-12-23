@@ -18,7 +18,11 @@ Source: [Membership Agreement Package](../membership-agreement.md), JDF v6.0 APP
 There is no free level. The agreement has three levels and the Steering Committee has not approved a free tier for non-profits or universities.
 
 <details>
-<summary>Payment terms</summary>
+<summary>
+
+### Payment terms
+
+</summary>
 
 | Term | Detail |
 | --- | --- |
@@ -34,7 +38,11 @@ There is no free level. The agreement has three levels and the Steering Committe
 </details>
 
 <details>
-<summary>Where the website and the agreement differ</summary>
+<summary>
+
+### Where the website and the agreement differ
+
+</summary>
 
 Checked against the Join page on 18 December 2026. The agreement governs.
 

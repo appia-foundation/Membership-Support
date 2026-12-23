@@ -5,6 +5,8 @@ title: "Stage 5: Onboarding"
 
 import QuickGuide from '@site/src/components/QuickGuide';
 
+## At a glance
+
 <QuickGuide
   who="PM, with the Executive Director"
   when="Start the same day the agreement is fully executed"
@@ -14,8 +16,14 @@ import QuickGuide from '@site/src/components/QuickGuide';
   trouble={["Member goes quiet: reminders at day 5 and day 10, then a personal contact from the Executive Director.", "Do not say access depends on, or is independent of, payment. That is still an open question."]}
 />
 
+## In detail
+
 <details>
-<summary>Before you start</summary>
+<summary>
+
+### Before you start
+
+</summary>
 
 | Rule | Status |
 | --- | --- |
@@ -26,7 +34,11 @@ import QuickGuide from '@site/src/components/QuickGuide';
 </details>
 
 <details>
-<summary>What we ask the organisation for</summary>
+<summary>
+
+### What we ask the organisation for
+
+</summary>
 
 | Item | Used for |
 | --- | --- |
@@ -40,7 +52,11 @@ import QuickGuide from '@site/src/components/QuickGuide';
 </details>
 
 <details>
-<summary>What each person provides, and what they get</summary>
+<summary>
+
+### What each person provides, and what they get
+
+</summary>
 
 | The person gives | They get |
 | --- | --- |
@@ -56,7 +72,11 @@ HubSpot holds the registration submissions. The registration form has failed for
 </details>
 
 <details>
-<summary>Onboarding steps for one member</summary>
+<summary>
+
+### Onboarding steps for one member
+
+</summary>
 
 | # | Step | Owner | Email |
 | --- | --- | --- | --- |
@@ -75,7 +95,11 @@ HubSpot holds the registration submissions. The registration form has failed for
 </details>
 
 <details>
-<summary>If the member goes quiet</summary>
+<summary>
+
+### If the member goes quiet
+
+</summary>
 
 | Day | Action | Who |
 | --- | --- | --- |
@@ -85,4 +109,6 @@ HubSpot holds the registration submissions. The registration form has failed for
 
 </details>
 
-**References:** [Charter §13.1, Participant Name or Marks](../membership-agreement.md#pc-13-1) · [Charter §22.10, Member](../membership-agreement.md#pc-22-10) · [Registration form faults](../reference/links.md) · [Onboarding emails](../emails/onboarding-emails.md)
+## References
+
+[Charter §13.1, Participant Name or Marks](../membership-agreement.md#pc-13-1) · [Charter §22.10, Member](../membership-agreement.md#pc-22-10) · [Registration form faults](../reference/links.md) · [Onboarding emails](../emails/onboarding-emails.md)

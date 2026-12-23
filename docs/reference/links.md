@@ -41,7 +41,11 @@ The two application links are the same application: the AutoJoin link redirects 
 | GitHub, Google Drive, Slack, LFX meetings | Collaboration after onboarding | Members |
 
 <details>
-<summary>Registration form: known faults</summary>
+<summary>
+
+### Registration form: known faults
+
+</summary>
 
 | Form | Fault | Seen |
 | --- | --- | --- |
@@ -54,7 +58,11 @@ The two application links are the same application: the AutoJoin link redirects 
 </details>
 
 <details>
-<summary>Internal files (shared Drive)</summary>
+<summary>
+
+### Internal files (shared Drive)
+
+</summary>
 
 | What | Where |
 | --- | --- |

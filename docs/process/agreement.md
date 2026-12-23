@@ -5,6 +5,8 @@ title: "Stage 3: Agreement for Signature"
 
 import QuickGuide from '@site/src/components/QuickGuide';
 
+## At a glance
+
 <QuickGuide
   who="PMO sends; the organisation signs"
   when="Check in after 1 week, then every 2 weeks"
@@ -14,8 +16,14 @@ import QuickGuide from '@site/src/components/QuickGuide';
   trouble={["Legal review can take weeks and some organisations never sign. Keep the follow-ups friendly and agree when to stop.", "Their own e-signature platform or letterhead: refer it to the governance and legal contact, do not agree it yourself."]}
 />
 
+## In detail
+
 <details>
-<summary>What is signed, and by whom</summary>
+<summary>
+
+### What is signed, and by whom
+
+</summary>
 
 | Document | Member side | Our side | Applies to |
 | --- | --- | --- | --- |
@@ -27,7 +35,11 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 </details>
 
 <details>
-<summary>Follow-up schedule</summary>
+<summary>
+
+### Follow-up schedule
+
+</summary>
 
 | Time since the agreement was sent | Action | Who |
 | --- | --- | --- |
@@ -41,7 +53,11 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 </details>
 
 <details>
-<summary>Requests for changes, letters and their own paperwork</summary>
+<summary>
+
+### Requests for changes, letters and their own paperwork
+
+</summary>
 
 | The organisation asks for... | Answer | Who handles it |
 | --- | --- | --- |
@@ -55,7 +71,11 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 </details>
 
 <details>
-<summary>Timing and evidence</summary>
+<summary>
+
+### Timing and evidence
+
+</summary>
 
 - The organisation's legal review is the biggest factor in how long joining takes. Smaller organisations often sign within days. Larger ones take weeks once legal and procurement are involved.
 - Some organisations never sign. Keep follow-ups friendly and agree when to stop.
@@ -63,4 +83,6 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 
 </details>
 
-**References:** [Package instructions](../membership-agreement.md#package-instructions) · [Membership Agreement §2](../membership-agreement.md#ma-2) · [Project Sponsorship Agreement](../membership-agreement.md#project-sponsorship-agreement) · [Payment terms](../reference/membership-levels.md) · [FAQ](../reference/faq.md)
+## References
+
+[Package instructions](../membership-agreement.md#package-instructions) · [Membership Agreement §2](../membership-agreement.md#ma-2) · [Project Sponsorship Agreement](../membership-agreement.md#project-sponsorship-agreement) · [Payment terms](../reference/membership-levels.md) · [FAQ](../reference/faq.md)

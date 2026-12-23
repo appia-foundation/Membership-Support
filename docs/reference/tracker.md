@@ -30,7 +30,11 @@ Which system is the single record has not been settled. **[TO CONFIRM]** ([T2](o
 | Closed | Declined, or no response after follow-up | Executive Director |
 
 <details>
-<summary>Fields to record</summary>
+<summary>
+
+### Fields to record
+
+</summary>
 
 | Field | Notes |
 | --- | --- |

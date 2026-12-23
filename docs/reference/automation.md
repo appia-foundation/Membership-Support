@@ -68,7 +68,11 @@ The aim is that the Executive Director learns of every change without asking.
 | A 30 or 90 day check-in is due | Calendar reminder with the email drafted | Scheduled task |
 
 <details>
-<summary>If the Executive Director cannot have a HubSpot account</summary>
+<summary>
+
+### If the Executive Director cannot have a HubSpot account
+
+</summary>
 
 | Fallback | How it works | Limit |
 | --- | --- | --- |
@@ -100,7 +104,11 @@ The aim is that the Executive Director learns of every change without asking.
 | 4 | GitHub access from the registration form (step 13) | Self-contained and the most repetitive manual task |
 
 <details>
-<summary>Dependencies</summary>
+<summary>
+
+### Dependencies
+
+</summary>
 
 | Dependency | Affects |
 | --- | --- |

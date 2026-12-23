@@ -5,6 +5,8 @@ title: "Stage 2: Application and Validation"
 
 import QuickGuide from '@site/src/components/QuickGuide';
 
+## At a glance
+
 <QuickGuide
   who="PM"
   when="Check the Project Team mailbox every working day"
@@ -14,8 +16,14 @@ import QuickGuide from '@site/src/components/QuickGuide';
   trouble={["Applicant says they submitted but nothing arrived: check the mailbox and spam, then ask for the date and a screenshot.", "Never forward an incomplete application."]}
 />
 
+## In detail
+
 <details>
-<summary>What the applicant does in LFX Member Enrollment</summary>
+<summary>
+
+### What the applicant does in LFX Member Enrollment
+
+</summary>
 
 From the Linux Foundation's [Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment). It describes the tool in general. **[TO CONFIRM against the Appia configuration.]**
 
@@ -33,7 +41,11 @@ After submission: on approval the Authorized Signatory receives the agreement by
 </details>
 
 <details>
-<summary>Validation checklist</summary>
+<summary>
+
+### Validation checklist
+
+</summary>
 
 | Check | Why |
 | --- | --- |
@@ -49,7 +61,11 @@ If anything is missing, ask the applicant. Never forward an incomplete applicati
 </details>
 
 <details>
-<summary>The applicant says they applied but nothing arrived</summary>
+<summary>
+
+### The applicant says they applied but nothing arrived
+
+</summary>
 
 | Step | Action |
 | --- | --- |
@@ -62,7 +78,11 @@ If anything is missing, ask the applicant. Never forward an incomplete applicati
 </details>
 
 <details>
-<summary>Known issues</summary>
+<summary>
+
+### Known issues
+
+</summary>
 
 | Issue | Status |
 | --- | --- |
@@ -73,4 +93,6 @@ If anything is missing, ask the applicant. Never forward an incomplete applicati
 
 </details>
 
-**References:** [LFX Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment) · [Charter §3, Project Initiation](../membership-agreement.md#pc-3) · [Charter §4, Project Sponsorship](../membership-agreement.md#pc-4) · [Tracker statuses](../reference/tracker.md#statuses) · [Links and tools](../reference/links.md)
+## References
+
+[LFX Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment) · [Charter §3, Project Initiation](../membership-agreement.md#pc-3) · [Charter §4, Project Sponsorship](../membership-agreement.md#pc-4) · [Tracker statuses](../reference/tracker.md#statuses) · [Links and tools](../reference/links.md)

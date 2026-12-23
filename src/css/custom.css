@@ -196,3 +196,15 @@ article .badge, .markdown strong { letter-spacing: 0; }
 [data-theme='dark'] .role-tabs .tabs__item:nth-child(2) { --ifm-tabs-color-active: #60a5fa; --ifm-tabs-color-active-border: #60a5fa; }
 [data-theme='dark'] .role-tabs .tabs__item:nth-child(3) { --ifm-tabs-color-active: #2dd4bf; --ifm-tabs-color-active-border: #2dd4bf; }
 .role-tabs .tabs__item--active { border-bottom-width: 4px; background: var(--ifm-color-emphasis-100); }
+
+/* Concertina titles are h3 headings so they show in the "On this page" menu */
+.markdown details > summary h3 {
+  display: inline;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: inherit;
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+.markdown details > summary h3 .hash-link { display: none; }
+.markdown details > summary > p { display: inline; margin: 0; }

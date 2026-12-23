@@ -5,6 +5,8 @@ title: "Stage 4: Countersignature"
 
 import QuickGuide from '@site/src/components/QuickGuide';
 
+## At a glance
+
 <QuickGuide
   who="Appia Chair, prompted by PMO"
   when="Within 3 working days of the member signing"
@@ -14,8 +16,14 @@ import QuickGuide from '@site/src/components/QuickGuide';
   trouble={["Chair delayed beyond 5 working days: the Executive Director tells the member it is in hand, so they do not find out first."]}
 />
 
+## In detail
+
 <details>
-<summary>Why this step matters</summary>
+<summary>
+
+### Why this step matters
+
+</summary>
 
 The Membership Agreement becomes effective when the Project countersigns it. Until then the organisation is not a member and cannot be given access.
 
@@ -29,7 +37,11 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 </details>
 
 <details>
-<summary>The Chair's part</summary>
+<summary>
+
+### The Chair's part
+
+</summary>
 
 | The Chair... | Notes |
 | --- | --- |
@@ -40,7 +52,11 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 </details>
 
 <details>
-<summary>If it is delayed</summary>
+<summary>
+
+### If it is delayed
+
+</summary>
 
 | Delay | Action | Who |
 | --- | --- | --- |
@@ -49,4 +65,6 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 
 </details>
 
-**References:** [Membership Agreement §2](../membership-agreement.md#ma-2) · [Signature block](../membership-agreement.md#ma-signature) · [Charter §6.2, Chairperson](../membership-agreement.md#pc-6-2) · [Roles](roles.md)
+## References
+
+[Membership Agreement §2](../membership-agreement.md#ma-2) · [Signature block](../membership-agreement.md#ma-signature) · [Charter §6.2, Chairperson](../membership-agreement.md#pc-6-2) · [Roles](roles.md)

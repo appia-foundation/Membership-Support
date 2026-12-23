@@ -5,6 +5,8 @@ title: "Stage 1: Enquiry"
 
 import QuickGuide from '@site/src/components/QuickGuide';
 
+## At a glance
+
 <QuickGuide
   who="PM (Executive Director hands over)"
   when="Reply within 2 working days"
@@ -14,8 +16,14 @@ import QuickGuide from '@site/src/components/QuickGuide';
   trouble={["Never promise changes to the agreement, a different fee or a free tier.", "Do not say they are \"in\" before the agreement is fully executed."]}
 />
 
+## In detail
+
 <details>
-<summary>How enquiries arrive</summary>
+<summary>
+
+### How enquiries arrive
+
+</summary>
 
 | Route | First action |
 | --- | --- |
@@ -27,7 +35,11 @@ import QuickGuide from '@site/src/components/QuickGuide';
 </details>
 
 <details>
-<summary>What every prospect is told (the joining pack)</summary>
+<summary>
+
+### What every prospect is told (the joining pack)
+
+</summary>
 
 | # | Point |
 | --- | --- |
@@ -39,7 +51,11 @@ import QuickGuide from '@site/src/components/QuickGuide';
 </details>
 
 <details>
-<summary>Do and do not</summary>
+<summary>
+
+### Do and do not
+
+</summary>
 
 | Do | Do not |
 | --- | --- |
@@ -51,7 +67,11 @@ import QuickGuide from '@site/src/components/QuickGuide';
 </details>
 
 <details>
-<summary>Observers and taking part before joining</summary>
+<summary>
+
+### Observers and taking part before joining
+
+</summary>
 
 | Rule | Source | Status |
 | --- | --- | --- |
@@ -63,4 +83,6 @@ Until these are confirmed, refer requests to the Executive Director and the Work
 
 </details>
 
-**References:** [Email rules](../emails/index.md) · [Levels and fees](../reference/membership-levels.md) · [Tracker statuses](../reference/tracker.md#statuses) · [Charter §7, Openness](../membership-agreement.md#pc-7) · [Working Group Charter, non-member participation](../membership-agreement.md#wgc-non-member) · [Appendix C](../membership-agreement.md#appendix-c-non-member-agreement)
+## References
+
+[Email rules](../emails/index.md) · [Levels and fees](../reference/membership-levels.md) · [Tracker statuses](../reference/tracker.md#statuses) · [Charter §7, Openness](../membership-agreement.md#pc-7) · [Working Group Charter, non-member participation](../membership-agreement.md#wgc-non-member) · [Appendix C](../membership-agreement.md#appendix-c-non-member-agreement)

@@ -17,8 +17,14 @@ Owners are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T
 | **Appia Chair** | Countersigns each Membership Agreement for the Project. The Vice Chair countersigns during the Chair's absence. |
 | **Applicant organisation** | Names a signatory, a primary contact and a billing contact. Signs. Confirms a project lead. |
 
+## More detail
+
 <details>
-<summary>Others involved</summary>
+<summary>
+
+### Others involved
+
+</summary>
 
 | Role | Part |
 | --- | --- |
@@ -30,7 +36,11 @@ Owners are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T
 </details>
 
 <details>
-<summary>Step-by-step responsibility table</summary>
+<summary>
+
+### Step-by-step responsibility table
+
+</summary>
 
 R does the work. A is the single accountable owner. C is consulted. I is informed.
 

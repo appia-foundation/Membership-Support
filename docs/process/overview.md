@@ -7,9 +7,13 @@ import WireDiagram from '@site/src/components/WireDiagram';
 
 The whole journey on one page, in four phases. Colours show who owns each step. Select a step to see what to do.
 
+## The journey
+
 <WireDiagram />
 
-:::note Timing
+## Timing
+
+:::note The organisation's legal review
 The biggest factor in how long joining takes is the organisation's own legal review. Smaller organisations often sign within days. Larger ones take longer once their legal team is involved.
 :::
 
@@ -26,5 +30,7 @@ The biggest factor in how long joining takes is the organisation's own legal rev
 | HubSpot status report | HubSpot access for the ED, or a weekly or fortnightly report, showing where each application stands | Requested from the PMO on 21 December 2026 |
 
 Everything else is done by a person. For what could be automated next, see [Automation](../reference/automation.md).
+
+## Stall points and service levels
 
 Where the process tends to stall, and the suggested service levels, are on the [ED roles and responsibilities](../executive-director.md) page.

@@ -10,6 +10,8 @@ import TabItem from '@theme/TabItem';
 
 Who does what when an organisation joins. Pick a role to see what it owns.
 
+## Roles by owner
+
 <Tabs queryString="role" className="role-tabs">
 <TabItem value="ed" label="ED roles and responsibilities" default>
 
@@ -102,14 +104,20 @@ Who does what when an organisation joins. Pick a role to see what it owns.
 
 The <span className="role role--chair">Appia Chair</span> is the Chairperson of the Steering Committee. The Vice Chair countersigns during the Chair's absence.
 
-:::note Timing
+## Timing
+
+:::note The organisation's legal review
 The biggest factor in how long a member takes to join is its own legal review. Smaller organisations often sign within days. Larger ones take longer once their legal team is involved, and that time is outside our control. The service levels below are suggested targets for our side only.
 :::
 
 ## More detail
 
 <details>
-<summary>What is automated</summary>
+<summary>
+
+### What is automated
+
+</summary>
 
 | Event | What happens | Who is told | Status |
 | --- | --- | --- | --- |
@@ -126,7 +134,11 @@ Full list of proposals: [Automation](reference/automation.md).
 </details>
 
 <details>
-<summary>Where it tends to stall</summary>
+<summary>
+
+### Where it tends to stall
+
+</summary>
 
 | Where | Why | What happens |
 | --- | --- | --- |
@@ -140,7 +152,11 @@ Full list of proposals: [Automation](reference/automation.md).
 </details>
 
 <details>
-<summary>Suggested service levels</summary>
+<summary>
+
+### Suggested service levels
+
+</summary>
 
 Suggested targets for our side, for agreement at the January 2027 process meeting. **[TO CONFIRM]** ([T9](reference/open-questions.md#t9)) They do not include the organisation's own legal review.
 
@@ -157,7 +173,11 @@ Suggested targets for our side, for agreement at the January 2027 process meetin
 </details>
 
 <details>
-<summary>Systems of record</summary>
+<summary>
+
+### Systems of record
+
+</summary>
 
 | System | What it holds | Used by |
 | --- | --- | --- |
