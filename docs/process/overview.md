@@ -3,13 +3,13 @@ sidebar_position: 1
 title: Process Overview
 ---
 
-import WireDiagram from '@site/src/components/WireDiagram';
+import JourneyBoard from '@site/src/components/JourneyBoard';
 
-The whole journey on one page, in four phases. Colours show who owns each step, and a dashed outline marks a step that is automated. Select a step for a one-line summary, its emails and a link to the stage page that holds the full steps.
+Every stage and step on one page. Colours show who owns each step. Pick a role to see only its steps, or open a stage for the detail and the emails.
 
 ## The journey
 
-<WireDiagram />
+<JourneyBoard />
 
 ## Timing
 

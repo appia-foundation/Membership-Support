@@ -1,0 +1,36 @@
+.explorer { padding: 1rem 0 0.5rem; }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: 0.6rem; }
+.head h2 { margin: 0; font-size: 1.3rem; }
+.track { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.5rem; }
+.stage {
+  all: unset; box-sizing: border-box; cursor: pointer; position: relative;
+  display: flex; flex-direction: column; gap: 0.2rem;
+  padding: 0.6rem 0.8rem; border-radius: 10px;
+  border: 1px solid var(--ifm-color-emphasis-200); border-top: 6px solid var(--stage);
+  background: var(--ifm-background-surface-color);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.stage:not(:last-child)::after { content: '→'; position: absolute; right: -0.48rem; top: 50%; transform: translateY(-50%); font-size: 0.8rem; color: var(--ifm-color-emphasis-500); z-index: 1; }
+.stage:hover { transform: translateY(-2px); }
+.stage:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+.stageOn { box-shadow: 0 0 0 2px var(--stage), 0 6px 16px rgba(0, 0, 0, 0.18); background: color-mix(in srgb, var(--stage) 12%, var(--ifm-background-surface-color)); }
+.stageDim { opacity: 0.4; }
+.stageNum { font-size: 0.66rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
+.stageTitle { font-weight: 700; font-size: 1rem; }
+.stageLead { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+.count { font-size: 0.7rem; color: var(--ifm-color-emphasis-700); }
+.panel {
+  margin-top: 0.75rem; padding: 0.9rem 1.1rem 0.6rem;
+  border-radius: 12px; border: 1px solid var(--ifm-color-emphasis-200); border-left: 6px solid var(--stage);
+  background: var(--ifm-background-surface-color);
+  font-size: 0.9rem;
+}
+.panelHead { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.panelHead h3 { margin: 0 0 0.15rem; font-size: 1.1rem; }
+.panelHead p { margin: 0; color: var(--ifm-color-emphasis-700); }
+.facts { display: flex; flex-wrap: wrap; gap: 0.2rem 2rem; margin: 0.5rem 0 0.3rem; font-size: 0.84rem; }
+@media (max-width: 996px) {
+  .track { grid-template-columns: repeat(2, 1fr); }
+  .stage::after { display: none; }
+  .panelHead { flex-direction: column; }
+}

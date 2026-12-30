@@ -49,8 +49,8 @@ The draft banner is added by `src/theme/DocItem/Content/index.js`. Delete that f
 
 ## Page conventions
 
-- Every stage page opens with a `QuickGuide` panel (who, when, goal, numbered steps). Detail goes in `<details>` blocks underneath, as tables where possible.
+- The process is defined once, in `src/data/stages.js` (stages, steps, owners, emails). The home page explorer, the process overview board, the panel at the top of each stage page (`<QuickGuide stage="enquiry" />`) and the role tables (`<RoleSteps role="ed" />`) all read from it. Change a step there and every page updates. Detail that is not a step goes in `<details>` blocks on the stage page.
 - `docs/executive-director.md` is the ED roles and responsibilities page. Owners are shown with role badges (`<span className="role role--ed">ED</span>`, also `role--pm`, `role--pmo`, `role--chair`, `role--org`).
-- Role names are ED, PM (Linux Foundation programme manager for Appia) and PMO (Linux Foundation membership operations). The labels in the two diagrams are set at the top of `src/components/JoiningFlow/steps.js` and `src/components/WireDiagram/index.js`.
+- Role names are ED, PM (Linux Foundation programme manager for Appia) and PMO (Linux Foundation membership operations).
 - Each email template is a heading, a From/To line and a `<details>` block starting with the Subject line. The Copy buttons are added automatically.
 - Anything not agreed is marked **TO CONFIRM** and listed in `docs/reference/open-questions.md`. Update both together.

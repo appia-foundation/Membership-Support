@@ -7,14 +7,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 ## At a glance
 
-<QuickGuide
-  who="PM, with the Executive Director"
-  when="Start the same day the agreement is fully executed"
-  goal="The member has named contacts, is announced as agreed, and has access to everything."
-  steps={[{"text": "Send the onboarding email to the project point of contact: confirm the project lead, contacts, logo and publicity permission.", "email": {"label": "Onboarding email", "to": "/docs/emails/onboarding-emails#o1-welcome-and-onboarding-request"}}, {"text": "Executive Director notifies the Steering Committee.", "email": {"label": "Steering notification", "to": "/docs/emails/onboarding-emails#o4-steering-committee-notification"}}, {"text": "Notify marketing. Nothing is published until permission is confirmed.", "email": {"label": "Marketing notification", "to": "/docs/emails/onboarding-emails#o5-marketing-notification"}}, {"text": "Each person completes the registration form (work email, GitHub username, LFID)."}, {"text": "Grant GitHub, Google Drive, Slack and mailing list access, then confirm.", "email": {"label": "Access confirmed", "to": "/docs/emails/onboarding-emails#o6-registration-received-and-access-confirmed"}}, {"text": "Update the tracker to \"Onboarded\"."}]}
-  next={{"label": "After joining", "to": "/docs/process/after-joining"}}
-  trouble={["Member goes quiet: reminders at day 5 and day 10, then a personal contact from the Executive Director.", "Do not say access depends on, or is independent of, payment. That is still an open question."]}
-/>
+<QuickGuide stage="onboarding" />
 
 ## In detail
 

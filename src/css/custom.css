@@ -229,3 +229,23 @@ article .badge, .markdown strong { letter-spacing: 0; }
 .theme-doc-markdown > .theme-admonition:first-child,
 article .theme-admonition-caution:first-of-type { padding: 0.35rem 0.8rem; margin-bottom: 0.6rem; font-size: 0.78rem; }
 article .theme-admonition-caution:first-of-type > div:first-child { margin-bottom: 0; }
+
+/* ---- Shared step list, role filter and tags (used on every view of the process) ---- */
+.steplist { list-style: none; margin: 0; padding: 0; }
+.steplist li { display: flex; align-items: flex-start; gap: 0.6rem; padding: 0.4rem 0; border-bottom: 1px dashed var(--ifm-color-emphasis-200); transition: opacity 0.15s; }
+.steplist li:last-child { border-bottom: 0; }
+.steplist__n { flex: 0 0 1.4rem; height: 1.4rem; border-radius: 50%; display: grid; place-items: center; font-size: 0.72rem; font-weight: 700; background: var(--ifm-color-emphasis-200); color: var(--ifm-font-color-base); }
+.steplist .role { flex: 0 0 auto; min-width: 3.1rem; text-align: center; margin-top: 0.05rem; }
+.steplist__text { flex: 1; line-height: 1.4; }
+.steplist__dim { opacity: 0.25; }
+.steplist--compact li { padding: 0.22rem 0; gap: 0.45rem; border-bottom: 0; font-size: 0.8rem; }
+.steplist--compact .steplist__n { flex-basis: 1.15rem; height: 1.15rem; font-size: 0.62rem; }
+.steplist--compact .role { font-size: 0.66rem; min-width: 2.6rem; padding: 0 0.4rem; }
+.autotag { display: inline-block; margin-left: 0.45rem; padding: 0 0.45rem; border-radius: 999px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; background: color-mix(in srgb, #64748b 25%, transparent); }
+.autotag--req { background: transparent; border: 1px dashed var(--ifm-color-emphasis-500); }
+.emailpill { display: inline-block; margin-left: 0.45rem; padding: 0 0.55rem; border-radius: 999px; font-size: 0.76rem; font-weight: 600; white-space: nowrap; border: 1px solid var(--appia-teal); color: var(--appia-teal) !important; text-decoration: none !important; }
+.emailpill:hover { background: var(--appia-teal); color: #fff !important; }
+.rolefilter { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.rolefilter__chip { cursor: pointer; font: inherit; font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.75rem; border-radius: 999px; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); }
+.rolefilter__chip--on { border-color: var(--ifm-color-primary); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ifm-color-primary) 35%, transparent); }
+.rolefilter__dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; }

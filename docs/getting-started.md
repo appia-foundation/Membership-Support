@@ -1,9 +1,11 @@
 ---
 sidebar_position: 1
-title: Start Here
+title: About This Guide
 ---
 
 ## What this guide is
+
+To begin, use the [home page](/): pick a stage and see who does what.
 
 The single place that says how an organisation joins the Appia Foundation: the steps, who owns each one, and the exact emails to send. Every organisation joins on the same terms, through the same steps.
 
@@ -13,31 +15,6 @@ The single place that says how an organisation joins the Appia Foundation: the s
 | **What it covers** | First contact, application, agreement, countersignature, onboarding and the first 90 days. |
 | **Status** | Draft. Anything marked **TO CONFIRM** is not yet agreed. All of them are listed in [Open questions](reference/open-questions.md). |
 | **Based on** | The Membership Agreement Package (JDF v6.0 APPIA 1.0, 2 April 2026), the Appia website and how the team has handled joiners so far. |
-
-## Where to go
-
-| If you are... | Go to |
-| --- | --- |
-| The Executive Director | [ED roles and responsibilities](executive-director.md) |
-| The PM or the PMO | [PM and PMO roles and responsibilities](executive-director.md) |
-| Dealing with an organisation right now | [Process overview](process/overview.md), then the stage you are at |
-| Looking for an email to send | [Email templates](emails/index.md) |
-| Answering an applicant's question | [FAQ](reference/faq.md) |
-| Checking what the agreement says | [Membership Agreement](membership-agreement.md) |
-| Answering who owns a contribution | [Copyright: who owns what](reference/copyright.md) |
-
-## The six stages
-
-| Stage | Entry condition | Exit condition | Lead |
-| --- | --- | --- | --- |
-| [1. Enquiry](process/enquiry.md) | An organisation expresses interest | Joining pack sent, tracker row created | PM |
-| [2. Application](process/application.md) | Online application submitted | Application validated against HubSpot | PM |
-| [3. Agreement](process/agreement.md) | Application validated | Member signature received | PMO |
-| [4. Countersignature](process/countersignature.md) | Member has signed | Agreement fully executed | Appia Chair |
-| [5. Onboarding](process/onboarding.md) | Agreement fully executed | Contacts recorded, access granted | PM |
-| [6. After joining](process/after-joining.md) | Onboarding complete | Member active in a working group | ED |
-
-Leads are proposed. **[TO CONFIRM]** ([T1](reference/open-questions.md#t1))
 
 ## Six ground rules
 

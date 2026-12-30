@@ -1,40 +1,33 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
+import StepList from '@site/src/components/StepList';
+import {ROLES, STAGES, stageIndex, stagePath} from '@site/src/data/stages';
 import styles from './styles.module.css';
 
-/**
- * The "at a glance" panel at the top of every process page.
- * Props: who, when, goal, steps[{text, email?: {label, to}}], next?: {label, to}, trouble?: string[]
- */
-export default function QuickGuide({who, when, goal, steps, next, trouble}) {
+// The panel at the top of a stage page. Usage: <QuickGuide stage="enquiry" />
+export default function QuickGuide({stage}) {
+  const i = stageIndex(stage);
+  const s = STAGES[i];
+  const next = STAGES[i + 1];
   return (
-    <div className={styles.guide}>
+    <div className={styles.guide} style={{'--stage': `var(--stage-${Math.min(i + 1, 5)})`}}>
       <div className={styles.meta}>
-        <div><span className={styles.k}>Who</span><span className={styles.v}>{who}</span></div>
-        <div><span className={styles.k}>When</span><span className={styles.v}>{when}</span></div>
-        <div className={styles.goal}><span className={styles.k}>Goal</span><span className={styles.v}>{goal}</span></div>
+        <div><span className={styles.k}>Lead</span><span className={styles.v}><span className={`role role--${s.lead}`}>{ROLES[s.lead].label}</span></span></div>
+        <div><span className={styles.k}>When</span><span className={styles.v}>{s.when}</span></div>
+        <div><span className={styles.k}>Goal</span><span className={styles.v}>{s.goal}</span></div>
+        <div><span className={styles.k}>Done when</span><span className={styles.v}>{s.doneWhen}</span></div>
       </div>
-      <ol className={styles.steps}>
-        {steps.map((s, i) => (
-          <li key={s.text}>
-            <span className={styles.n}>{i + 1}</span>
-            <span className={styles.t}>
-              {s.text}
-              {s.email && (
-                <Link className={styles.email} to={s.email.to} target="_blank" rel="noopener noreferrer">✉ {s.email.label}</Link>
-              )}
-            </span>
-          </li>
-        ))}
-      </ol>
-      {trouble && trouble.length > 0 && (
+      <div className={styles.body}><StepList steps={s.steps} /></div>
+      {s.trouble.length > 0 && (
         <div className={styles.trouble}>
-          <strong>If it goes wrong</strong>
-          <ul>{trouble.map((t) => <li key={t}>{t}</li>)}</ul>
+          <strong>Watch for</strong>
+          <ul>{s.trouble.map((t) => <li key={t}>{t}</li>)}</ul>
         </div>
       )}
-      {next && (
-        <Link className={styles.next} to={next.to}>Next: {next.label} →</Link>
+      {next ? (
+        <Link className={styles.next} to={stagePath(next.id)}>Next: Stage {i + 2}, {next.title} →</Link>
+      ) : (
+        <Link className={styles.next} to="/docs/process/overview">Back to the process overview →</Link>
       )}
     </div>
   );

@@ -7,8 +7,9 @@ description: "Who does what when an organisation joins the Appia Foundation, for
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+import RoleSteps from '@site/src/components/RoleSteps';
 
-Who does what when an organisation joins. Pick a role to see what it owns.
+Who does what when an organisation joins. Pick a role to see every step it owns.
 
 ## Roles by owner
 
@@ -17,16 +18,9 @@ Who does what when an organisation joins. Pick a role to see what it owns.
 
 **The Executive Director owns the relationship** with prospects and members, and takes policy questions to the Steering Committee. The PM and PMO run the process and keep the ED informed.
 
-| When | The ED | Supported by | Email |
-| --- | --- | --- | --- |
-| An organisation shows interest | Has the first conversation and covers the four standard points | | |
-| Straight after | Introduces the organisation to the PM | <span className="role role--pm">PM</span> | [P0](emails/prospect-emails.md#p0-introduction-to-the-pm) |
-| Agreement unsigned after 5 weeks | Contacts the sponsor at the organisation | <span className="role role--pm">PM</span> | |
-| Countersignature takes more than 5 working days | Tells the organisation it is in hand | <span className="role role--pm">PM</span> | |
-| Agreement fully executed | Tells the Steering Committee | <span className="role role--pm">PM</span> | [O4](emails/onboarding-emails.md#o4-steering-committee-notification) |
-| 30 days after joining | Checks in with the member | <span className="role role--pm">PM</span> | [O7](emails/onboarding-emails.md#o7-30-day-check-in) |
-| 90 days after joining | Checks the member is active in a working group | <span className="role role--pm">PM</span> | |
-| A policy question comes up | Takes it to the Steering Committee | <span className="role role--pm">PM</span> | [Open questions](reference/open-questions.md) |
+<RoleSteps role="ed" />
+
+The ED also takes any membership policy question to the Steering Committee. See [Open questions](reference/open-questions.md).
 
 **The four points for every prospect**
 
@@ -54,55 +48,27 @@ Who does what when an organisation joins. Pick a role to see what it owns.
 
 **The PM owns the joining process**: the single point of contact for the organisation, the tracker, validation, onboarding and access. The PM is the Linux Foundation programme manager for Appia.
 
-| When | The PM | Supported by | Email |
-| --- | --- | --- | --- |
-| The ED introduces an organisation | Confirms ownership, sends the joining pack and records it in the [tracker](reference/tracker.md) | <span className="role role--pmo">PMO</span> | [P2](emails/prospect-emails.md#p2-joining-pack) |
-| No application after 2 and 4 weeks | Follows up | | [P3](emails/prospect-emails.md#p3-follow-up-after-the-joining-pack) |
-| An application arrives | Checks and [validates](process/application.md) it, then asks the PMO to send the agreement | <span className="role role--pmo">PMO</span> | [A1](emails/agreement-emails.md#a1-request-to-send-the-agreement) |
-| The agreement is with the organisation | Checks in after 1 week, then every 2 weeks | <span className="role role--pmo">PMO</span> | [A3](emails/agreement-emails.md#a3-agreement-check-in) |
-| The organisation asks for changes | Gives the standard answer: signed as is | Governance and legal contact | [A4](emails/agreement-emails.md#a4-reply-to-a-request-for-changes) |
-| Countersignature is late by 3 working days | Reminds the Appia Chair | <span className="role role--pmo">PMO</span> | [A6](emails/agreement-emails.md#a6-chair-reminder) |
-| Agreement fully executed | Sends the onboarding email the same day and notifies the marketing team | <span className="role role--pmo">PMO</span> | [O1](emails/onboarding-emails.md#o1-welcome-and-onboarding-request), [O5](emails/onboarding-emails.md#o5-marketing-notification) |
-| Individuals register | Grants GitHub, Drive, Slack and mailing list access | | [O6](emails/onboarding-emails.md#o6-registration-received-and-access-confirmed) |
-| Every week | Reviews the tracker against HubSpot with the PMO | <span className="role role--pmo">PMO</span> | |
-| At every submission, closure or exception | Keeps the ED informed | <span className="role role--pmo">PMO</span> | |
+<RoleSteps role="pm" />
+
+The PM also reviews the [tracker](reference/tracker.md) against HubSpot each week with the PMO, and keeps the ED informed of every submission, closure and exception.
 
 </TabItem>
 <TabItem value="pmo" label="PMO roles and responsibilities">
 
 **The PMO owns the paperwork and the records**: agreements, DocuSign, HubSpot and invoicing. The PMO is Linux Foundation membership operations.
 
-| When | The PMO | Supported by | Email |
-| --- | --- | --- | --- |
-| The PM asks for an agreement to be sent | Confirms Linux Foundation membership status and sends the agreement by DocuSign to the authorised signatory | <span className="role role--pm">PM</span> | [A2](emails/agreement-emails.md#a2-agreement-sent) |
-| The organisation signs | Records the signature and routes the agreement to the Appia Chair | <span className="role role--chair">Appia Chair</span> | [A5](emails/agreement-emails.md#a5-request-to-countersign) |
-| The organisation signs outside LFX AutoJoin | Obtains the signed document, records it and tells the ED and PM | <span className="role role--pm">PM</span> | |
-| Agreement fully executed | Confirms to the ED and PM, and updates HubSpot | | [A7](emails/agreement-emails.md#a7-agreement-fully-executed) |
-| After execution | Raises the invoice and tracks payment, purchase orders and supplier forms | Linux Foundation finance | [O9](emails/onboarding-emails.md#o9-payment-link-expired-or-invoice-query) |
-| Ongoing | Maintains HubSpot records, notifications and the status report for the ED | <span className="role role--pm">PM</span> | |
-| Every week | Reviews the tracker against HubSpot with the PM | <span className="role role--pm">PM</span> | |
+<RoleSteps role="pmo" />
+
+The PMO also confirms Linux Foundation membership status, maintains the HubSpot records, notifications and status report, and tells the ED and PM when an organisation signs outside LFX AutoJoin.
 
 </TabItem>
 </Tabs>
 
-## Steps for each organisation, start to finish
+## Every step, in order
 
-| # | Step | Owner | How the ED knows |
-| --- | --- | --- | --- |
-| 1 | First conversation and the four standard points | <span className="role role--ed">ED</span> | |
-| 2 | Introduction to the PM | <span className="role role--ed">ED</span> | |
-| 3 | PM confirms ownership and sends the joining pack | <span className="role role--pm">PM</span> | Copied on the email |
-| 4 | Application submitted through LFX AutoJoin | <span className="role role--org">Organisation</span> | Automated message (requested) |
-| 5 | Application validated | <span className="role role--pm">PM</span> | HubSpot board or status report |
-| 6 | Agreement sent by DocuSign | <span className="role role--pmo">PMO</span> | HubSpot board or status report |
-| 7 | Organisation signs | <span className="role role--org">Organisation</span> | HubSpot board or status report |
-| 8 | Countersignature. Membership takes effect. | <span className="role role--chair">Appia Chair</span> | Automated message on closing (requested) |
-| 9 | Steering Committee told | <span className="role role--ed">ED</span> | |
-| 10 | Onboarding: contacts confirmed and access granted | <span className="role role--pm">PM</span> | Copied on the onboarding email |
-| 11 | 30-day check-in | <span className="role role--ed">ED</span> | |
-| 12 | 90-day participation check | <span className="role role--ed">ED</span> | |
+The steps above are listed by role. To see them in order, with every owner, open the [process overview](process/overview.md).
 
-The <span className="role role--chair">Appia Chair</span> is the Chairperson of the Steering Committee. The Vice Chair countersigns during the Chair's absence.
+The Appia Chair is the Chairperson of the Steering Committee. The Vice Chair countersigns during the Chair's absence.
 
 ## Timing
 

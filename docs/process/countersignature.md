@@ -7,14 +7,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 ## At a glance
 
-<QuickGuide
-  who="Appia Chair, prompted by PMO"
-  when="Within 3 working days of the member signing"
-  goal="Countersign promptly so the membership becomes effective."
-  steps={[{"text": "The member signs. The PMO updates the tracker to \"Member signed\"."}, {"text": "DocuSign routes the agreement to the Chair, with an automatic reminder.", "email": {"label": "Request to countersign", "to": "/docs/emails/agreement-emails#a5-request-to-countersign"}}, {"text": "Not signed after 3 working days? The PM sends a personal nudge.", "email": {"label": "Chair reminder", "to": "/docs/emails/agreement-emails#a6-chair-reminder"}}, {"text": "Once fully executed, confirm to the Executive Director and PM.", "email": {"label": "Fully executed", "to": "/docs/emails/agreement-emails#a7-agreement-fully-executed"}}, {"text": "Start onboarding the same day."}]}
-  next={{"label": "Onboarding", "to": "/docs/process/onboarding"}}
-  trouble={["Chair delayed beyond 5 working days: the Executive Director tells the member it is in hand, so they do not find out first."]}
-/>
+<QuickGuide stage="countersignature" />
 
 ## In detail
 
@@ -43,20 +36,6 @@ Who signs which document is set out in [Stage 3: What is signed, and by whom](ag
 | Countersigns within 3 working days | Proposed target |
 | Is covered by the Vice Chair during the Chair's absence | The Chairperson may delegate responsibilities ([Charter §6.2](../membership-agreement.md#pc-6-2)). **[TO CONFIRM that the delegation is recorded.]** ([T8](../reference/open-questions.md#t8)) |
 | Raises any concern about an organisation before signing | With the Executive Director |
-
-</details>
-
-<details>
-<summary>
-
-### If it is delayed
-
-</summary>
-
-| Delay | Action | Who |
-| --- | --- | --- |
-| 3 working days | [Personal reminder](../emails/agreement-emails.md#a6-chair-reminder) | PM |
-| 5 working days | Tell the organisation it is in hand | Executive Director |
 
 </details>
 

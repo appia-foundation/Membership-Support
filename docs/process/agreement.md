@@ -7,14 +7,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 ## At a glance
 
-<QuickGuide
-  who="PMO sends; the organisation signs"
-  when="Check in after 1 week, then every 2 weeks"
-  goal="Get the right agreement to the right person and keep it moving without pressure."
-  steps={[{"text": "The PMO sends the agreement by DocuSign to the named signatory, copying the applicant, Executive Director and PM."}, {"text": "Tell the applicant it is coming.", "email": {"label": "Agreement sent", "to": "/docs/emails/agreement-emails#a2-agreement-sent"}}, {"text": "Update the tracker to \"Agreement sent\" with the date."}, {"text": "Check in on schedule while their legal team reviews.", "email": {"label": "Check-in", "to": "/docs/emails/agreement-emails#a3-agreement-check-in"}}, {"text": "Asked for changes? Give the standard answer: the agreement is signed as is.", "email": {"label": "Request for changes", "to": "/docs/emails/agreement-emails#a4-reply-to-a-request-for-changes"}}, {"text": "Asked who owns contributions? The member keeps its copyright and grants the Project a licence. The Project owns only the assembled work."}, {"text": "On signature, update the tracker to \"Member signed\"."}]}
-  next={{"label": "Countersignature", "to": "/docs/process/countersignature"}}
-  trouble={["Legal review can take weeks and some organisations never sign. Keep the follow-ups friendly and agree when to stop.", "Their own e-signature platform or letterhead: refer it to the governance and legal contact, do not agree it yourself.", "Do not say the Project owns a member's contribution, and do not offer a deed, side letter or assignment. The member keeps its copyright and grants a licence. See Copyright: who owns what."]}
-/>
+<QuickGuide stage="agreement" />
 
 ## In detail
 
@@ -69,19 +62,6 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 | Its own letterhead or its own contract | Refer it. Do not agree it. | Governance and legal contact |
 | Supplier forms, a W-9, a tax letter or a purchase order | Normal. Pass them on. | PMO, with Linux Foundation finance |
 | A fee different from the fee table | The fee is the one in the Sponsorship Agreement. Confirm the amount with their finance team. | PMO |
-
-</details>
-
-<details>
-<summary>
-
-### Timing and evidence
-
-</summary>
-
-- The organisation's legal review is the biggest factor in how long joining takes. Smaller organisations often sign within days. Larger ones take weeks once legal and procurement are involved.
-- Some organisations never sign. Keep follow-ups friendly and agree when to stop.
-- A quote is not an invoice. A signature is not recorded until PMO holds the signed document. Update the [tracker](../reference/tracker.md#statuses) only on that evidence.
 
 </details>
 

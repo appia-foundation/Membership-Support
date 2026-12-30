@@ -67,7 +67,7 @@ const config = {
           {
             title: 'Guide',
             items: [
-              { label: 'Start here', to: '/docs/getting-started' },
+              { label: 'About this guide', to: '/docs/getting-started' },
               { label: 'ED, PM and PMO roles', to: '/docs/executive-director' },
               { label: 'The joining process', to: '/docs/process/overview' },
               { label: 'Membership Agreement', to: '/docs/membership-agreement' },

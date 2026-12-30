@@ -237,3 +237,13 @@
   .aboutGrid { grid-template-columns: repeat(4, 1fr); }
 }
 @media (max-width: 996px) { .layout { max-width: 100%; } }
+
+/* Home: slim banner, 'Go to' menu and the stage explorer */
+.heroBanner { padding: 0.9rem 1.5rem 1.6rem; }
+.heroBanner :global(.hero__title) { font-size: 1.9rem; margin-bottom: 0.2rem; }
+.heroBanner :global(.hero__subtitle) { font-size: 0.95rem; margin-bottom: 0; }
+.eyebrow { margin-bottom: 0.2rem; }
+.tocLink { font-size: 0.84rem; }
+.layout { width: 100%; }
+.tocNum { display: none; }
+.tocLink::before { content: '→'; color: var(--ifm-color-primary); font-weight: 700; }
