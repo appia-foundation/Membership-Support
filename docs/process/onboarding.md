@@ -74,29 +74,6 @@ HubSpot holds the registration submissions. The registration form has failed for
 <details>
 <summary>
 
-### Onboarding steps for one member
-
-</summary>
-
-| # | Step | Owner | Email |
-| --- | --- | --- | --- |
-| 1 | Agreement fully executed | PMO | |
-| 2 | Onboarding email sent | PM | [O1](../emails/onboarding-emails.md#o1-welcome-and-onboarding-request) |
-| 3 | Member project lead confirmed | PM | |
-| 4 | Primary, alternate and PR contacts recorded | PM | |
-| 5 | Logo received and publicity permission recorded | PM | |
-| 6 | Steering Committee notified | ED | [O4](../emails/onboarding-emails.md#o4-steering-committee-notification) |
-| 7 | Marketing team notified | PM | [O5](../emails/onboarding-emails.md#o5-marketing-notification) |
-| 8 | Registration received for each person | PM | |
-| 9 | GitHub, Drive, Slack and mailing list access granted | PM | [O6](../emails/onboarding-emails.md#o6-registration-received-and-access-confirmed) |
-| 10 | Invoice raised and payment tracked | PMO | |
-| 11 | 30-day check-in scheduled | ED | [O7](../emails/onboarding-emails.md#o7-30-day-check-in) |
-
-</details>
-
-<details>
-<summary>
-
 ### If the member goes quiet
 
 </summary>

@@ -84,3 +84,10 @@
 .linkBtn:hover { background: var(--w); color: #fff !important; }
 @media (max-width: 996px) { .cols { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .cols { grid-template-columns: 1fr; } }
+
+.summary { margin: 0.2rem 0 0.6rem; font-size: 0.92rem; line-height: 1.45; }
+.stageBtn {
+  padding: 0.15rem 0.8rem; border-radius: 999px; font-size: 0.82rem; font-weight: 700;
+  background: var(--w); color: #fff !important; text-decoration: none !important;
+}
+.links + .links { margin-top: 0.5rem; }

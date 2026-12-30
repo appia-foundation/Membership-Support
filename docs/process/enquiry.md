@@ -18,6 +18,8 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 ## In detail
 
+The four points every prospect is told are on the [roles page](../executive-director.md). The joining pack email carries the same points.
+
 <details>
 <summary>
 
@@ -31,22 +33,6 @@ import QuickGuide from '@site/src/components/QuickGuide';
 | The membership mailbox or the members list on the website | PM replies with the [joining pack](../emails/prospect-emails.md#p2-joining-pack) |
 | An introduction from an existing member | Whoever receives it copies the three and names the owner |
 | The Join page on the website | PM replies with the joining pack |
-
-</details>
-
-<details>
-<summary>
-
-### What every prospect is told (the joining pack)
-
-</summary>
-
-| # | Point |
-| --- | --- |
-| 1 | Where to read the [Membership Agreement Package](../membership-agreement.md). **[TO CONFIRM: it is not yet linked from the Appia website.]** |
-| 2 | How to start: the online application, and what it asks for. |
-| 3 | The agreement is the same for every member and is signed as is. No changes, no side letters. |
-| 4 | What happens next: agreement by DocuSign, Chair countersigns, onboarding starts. |
 
 </details>
 

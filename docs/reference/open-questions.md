@@ -1,5 +1,5 @@
 ---
-sidebar_position: 4
+sidebar_position: 7
 title: Open Questions
 ---
 
@@ -35,10 +35,12 @@ Every item in this guide marked **TO CONFIRM**, with an identifier so other page
 
 ## Website fixes
 
-| # | Fix | Status when checked on 18 December 2026 |
-| --- | --- | --- |
-| <span id="w1">W1</span> | Remove the Non-Profit and University tier from the Join page | Still shown |
-| <span id="w2">W2</span> | Remove the drafting note on the Contributor tier | Still shown |
-| <span id="w3">W3</span> | Link the Join page to the Membership Agreement Package | Not linked. The [full text and PDF](../membership-agreement.md) are now in this guide. |
+The differences between the Join page and the agreement are set out in [Where the website and the agreement differ](membership-levels.md#where-the-website-and-the-agreement-differ).
+
+| # | Fix |
+| --- | --- |
+| <span id="w1">W1</span> | Remove the Non-Profit and University tier from the Join page |
+| <span id="w2">W2</span> | Remove the drafting note on the Contributor tier |
+| <span id="w3">W3</span> | Link the Join page to the [Membership Agreement Package](../membership-agreement.md) |
 
 Proposals to automate steps of the process are on the [Automation](automation.md) page.

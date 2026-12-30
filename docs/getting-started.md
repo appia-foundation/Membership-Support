@@ -28,14 +28,14 @@ The single place that says how an organisation joins the Appia Foundation: the s
 
 ## The six stages
 
-| Stage | Entry condition | Exit condition | Lead | [Diagram](process/overview.md) steps |
-| --- | --- | --- | --- | --- |
-| [1. Enquiry](process/enquiry.md) | An organisation expresses interest | Joining pack sent, tracker row created | PM | 1 to 2 |
-| [2. Application](process/application.md) | Online application submitted | Application validated against HubSpot | PM | 3 to 5 |
-| [3. Agreement](process/agreement.md) | Application validated | Member signature received | PMO | 6 to 7 |
-| [4. Countersignature](process/countersignature.md) | Member has signed | Agreement fully executed | Chair | 8 to 9 |
-| [5. Onboarding](process/onboarding.md) | Agreement fully executed | Contacts recorded, access granted | PM | 10 to 13 |
-| [6. After joining](process/after-joining.md) | Onboarding complete | Member active in a working group | Executive Director | 14 |
+| Stage | Entry condition | Exit condition | Lead |
+| --- | --- | --- | --- |
+| [1. Enquiry](process/enquiry.md) | An organisation expresses interest | Joining pack sent, tracker row created | PM |
+| [2. Application](process/application.md) | Online application submitted | Application validated against HubSpot | PM |
+| [3. Agreement](process/agreement.md) | Application validated | Member signature received | PMO |
+| [4. Countersignature](process/countersignature.md) | Member has signed | Agreement fully executed | Appia Chair |
+| [5. Onboarding](process/onboarding.md) | Agreement fully executed | Contacts recorded, access granted | PM |
+| [6. After joining](process/after-joining.md) | Onboarding complete | Member active in a working group | ED |
 
 Leads are proposed. **[TO CONFIRM]** ([T1](reference/open-questions.md#t1))
 
@@ -43,7 +43,7 @@ Leads are proposed. **[TO CONFIRM]** ([T1](reference/open-questions.md#t1))
 
 | Rule | What it means |
 | --- | --- |
-| **One owner** | Every enquiry has one named owner at every stage. When you pick it up, reply "I have this". See [Roles](process/roles.md). |
+| **One owner** | Every enquiry has one named owner at every stage. When you pick it up, reply "I have this". See [Roles](executive-director.md). |
 | **Copy the three** | The Executive Director, PM and PMO are copied on every email to a prospect or member. See [Email rules](emails/index.md). |
 | **One agreement** | The Membership Agreement is the same for everyone and is signed as is. No changes, no side letters. See the [package instructions](membership-agreement.md#package-instructions). |
 | **Log it** | Record every enquiry, application and agreement in the [tracker](reference/tracker.md) the same day, and cross-check HubSpot weekly. |

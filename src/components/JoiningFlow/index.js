@@ -1,6 +1,8 @@
 import React, {useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
+import {useHistory} from '@docusaurus/router';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import {ACTORS, STEPS} from './steps';
 import styles from './styles.module.css';
 
@@ -38,31 +40,22 @@ function Diagram({filter, onPick}) {
   );
 }
 
-export default function JoiningFlow() {
-  const [open, setOpen] = useState(new Set([0]));
-  const [filter, setFilter] = useState('all');
+// Each of the nine boxes opens the stage page that covers it.
+const STAGE_PAGE = ["enquiry", "enquiry", "application", "application", "agreement", "agreement", "countersignature", "onboarding", "onboarding"];
 
-  const toggle = (i) => {
-    const next = new Set(open);
-    next.has(i) ? next.delete(i) : next.add(i);
-    setOpen(next);
-  };
-  const allOpen = open.size === STEPS.length;
-  const pick = (i) => {
-    setOpen(new Set([...open, i]));
-    setTimeout(() => {
-      const el = document.getElementById(`step-${i + 1}`);
-      if (el) el.scrollIntoView({behavior: 'smooth', block: 'center'});
-    }, 50);
-  };
+export default function JoiningFlow() {
+  const [filter, setFilter] = useState('all');
+  const history = useHistory();
+  const base = useBaseUrl('/docs/process/');
+  const pick = (i) => history.push(base + STAGE_PAGE[i]);
 
   return (
     <section id="how-joining-works" className={styles.flow}>
       <div className="container">
         <h2 className={styles.heading}>How joining works</h2>
         <p className={styles.lede}>
-          Nine steps from first contact to an onboarded member. Click a step to see what to do.
-          Pick a role to see only the steps that need you.
+          Nine steps from first contact to an onboarded member. Colours show who owns each step.
+          Select a step to open its stage page, or pick a role to see only the steps that need it.
         </p>
 
         <div className={styles.controls}>
@@ -83,72 +76,16 @@ export default function JoiningFlow() {
                 onClick={() => setFilter(filter === key ? 'all' : key)}>
                 <span className={styles.dot} />
                 {a.label}
-                {a.person ? ` (${a.person})` : ''}
               </button>
             ))}
           </div>
-          <button
-            type="button"
-            className={styles.expandAll}
-            onClick={() => setOpen(allOpen ? new Set() : new Set(STEPS.map((_, i) => i)))}>
-            {allOpen ? 'Collapse all' : 'Expand all'}
-          </button>
         </div>
 
         <Diagram filter={filter} onPick={pick} />
 
-        <ol className={styles.steps}>
-          {STEPS.map((s, i) => {
-            const actor = ACTORS[s.actor];
-            const isOpen = open.has(i);
-            const dim = filter !== 'all' && filter !== s.actor;
-            return (
-              <li
-                key={s.title}
-                id={`step-${i + 1}`}
-                data-actor={s.actor}
-                className={clsx(styles.step, dim && styles.dim, isOpen && styles.open)}>
-                <div className={styles.node} aria-hidden="true">{i + 1}</div>
-                <div className={styles.card}>
-                  <button
-                    type="button"
-                    className={styles.cardHead}
-                    aria-expanded={isOpen}
-                    onClick={() => toggle(i)}>
-                    <span className={styles.titleBlock}>
-                      <span className={styles.stepTitle}>{s.title}</span>
-                      <span className={styles.summary}>{s.summary}</span>
-                    </span>
-                    <span className={styles.badge}>
-                      {actor.label}
-                      {actor.person ? ` (${actor.person})` : ''}
-                    </span>
-                    <span className={clsx(styles.chev, isOpen && styles.chevOpen)} aria-hidden="true">▾</span>
-                  </button>
-                  {isOpen && (
-                    <div className={styles.body}>
-                      <p className={styles.todoLabel}>What to do</p>
-                      <ul className={styles.todo}>
-                        {s.todo.map((t) => (
-                          <li key={t}>{t}</li>
-                        ))}
-                      </ul>
-                      <div className={styles.links}>
-                        {s.links.map((l) => (
-                          <Link key={l.to} className={styles.linkBtn} to={l.to} target="_blank" rel="noopener noreferrer">
-                            {l.label} →
-                          </Link>
-                        ))}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              </li>
-            );
-          })}
-        </ol>
         <p className={styles.footnote}>
-          Every email to an organisation copies the Executive Director, the PM and PMO.
+          What to do at each step, and which email to send, is on the{' '}
+          <Link to="/docs/process/overview">process overview</Link> and the stage pages.
         </p>
       </div>
     </section>

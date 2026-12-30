@@ -122,7 +122,6 @@ const TOC = [
   {id: 'guide-sections', label: 'Guide sections'},
   {id: 'what-to-do', label: 'What do you need to do?'},
   {id: 'how-joining-works', label: 'How joining works'},
-  {id: 'step-1', label: 'Step by step'},
 ];
 
 function OnThisPage() {

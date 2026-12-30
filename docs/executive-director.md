@@ -112,26 +112,7 @@ The biggest factor in how long a member takes to join is its own legal review. S
 
 ## More detail
 
-<details>
-<summary>
-
-### What is automated
-
-</summary>
-
-| Event | What happens | Who is told | Status |
-| --- | --- | --- | --- |
-| An organisation submits its application through LFX AutoJoin | The submission is recorded in HubSpot | | In place |
-| Application notification | An email goes to the Project Team mailbox | PM, PMO | In place |
-| Application submitted: message to the ED | Automated HubSpot notification | ED | Requested from the PMO on 21 December 2026 |
-| Chair countersignature | DocuSign sends an automatic reminder | Appia Chair | In place |
-| Application closed, won or lost: message to the ED | Automated HubSpot notification. "Won" means the agreement is fully executed. | ED | Requested from the PMO on 21 December 2026 |
-| Individual registration form | The submission is captured | PM | In place |
-| Status of every application | HubSpot access for the ED, or a weekly or fortnightly HubSpot report with the PM copied | ED, PM | Requested from the PMO on 21 December 2026. Access depends on confirming who administers HubSpot and on a data processing agreement. |
-
-Full list of proposals: [Automation](reference/automation.md).
-
-</details>
+What is automated today, and what has been requested so the ED is told of each submission and closure, is on the [Automation](reference/automation.md) page. The systems are listed in [Links and tools](reference/links.md).
 
 <details>
 <summary>
@@ -175,16 +156,17 @@ Suggested targets for our side, for agreement at the January 2027 process meetin
 <details>
 <summary>
 
-### Systems of record
+### Others involved
 
 </summary>
 
-| System | What it holds | Used by |
-| --- | --- | --- |
-| **LFX Member Enrollment (AutoJoin)** | The online application. See [Stage 2](process/application.md). | Applicant |
-| **HubSpot** | Every AutoJoin submission and its pipeline stage. [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia). | PM, PMO. ED access requested. |
-| **DocuSign** | Routes the agreement to the authorised signatory, then to the Appia Chair, with automatic reminders. | PMO |
-| **Tracker** | The shared pipeline record, with the [statuses](reference/tracker.md#statuses) used in this guide. | PM, PMO |
-| **Registration form** | Individual requests for GitHub, Drive and Slack access. See [Onboarding](process/onboarding.md). | Individuals at a member |
+| Role | Part |
+| --- | --- |
+| **Steering Committee** | Is told about each new member. Decides membership policy. **[TO CONFIRM whether it approves each new member.]** ([G2](reference/open-questions.md#g2)) |
+| **LF / JDF governance and legal contact** | Answers legal and governance questions and any request for an exception. Escalation only. |
+| **Marketing team** | Coordinates announcements and the member listing once publicity is agreed. A Linux Foundation marketing team supports Appia from 1 January 2027. |
+| **Linux Foundation finance** | Invoices, payment links, supplier and tax forms. |
+
+Owners throughout this page are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T1](reference/open-questions.md#t1))
 
 </details>

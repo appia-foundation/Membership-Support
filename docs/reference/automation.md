@@ -1,120 +1,96 @@
 ---
-sidebar_position: 4.5
+sidebar_position: 6
 title: Automation
 ---
 
-What is automatic today, and what could be. Step numbers match the [process overview](../process/overview.md).
+What is automatic today, what has been requested, and what could come next. This is the only page that holds this list.
 
-Everything under "Could be automated" is a proposal. None of it is built, and the HubSpot and DocuSign items need PMO or Linux Foundation IT to confirm they are possible in the current configuration. **[TO CONFIRM]**
+## Status today
 
-## Automatic today
+| Event | What happens | Who is told | Status |
+| --- | --- | --- | --- |
+| An organisation applies through LFX AutoJoin | The submission is recorded in HubSpot. See the [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia). | | In place |
+| Application notification | An email goes to the Project Team mailbox | PM, PMO | In place |
+| Application submitted: message to the ED | HubSpot notification on the new record | ED | Requested |
+| Appia Chair countersignature | DocuSign sends an automatic reminder | Appia Chair | In place |
+| Application closed, won or lost: message to the ED | HubSpot notification on the closed stages. "Won" means the agreement is fully executed. | ED | Requested |
+| Status of every application | HubSpot access for the ED, or a weekly or fortnightly status report with the PM copied | ED, PM | Requested |
+| An individual registers | The submission is captured. **[TO CONFIRM how it reaches the PM.]** ([T6](open-questions.md#t6)) | PM | In place |
 
-| Step | What happens |
-| --- | --- |
-| 3. Organisation applies | The AutoJoin submission is recorded in HubSpot |
-| 4. Notification | An email goes to the Project Team mailbox |
-| 8. Chair countersigns | DocuSign sends the Chair a reminder |
-| 12. Individuals register | The registration submission is captured |
+"Requested" means asked of the PMO on 21 December 2026 ([T11](open-questions.md#t11)). HubSpot access for the ED is pending confirmation of who administers HubSpot, and a data processing agreement. Until the messages are in place, the PM confirms each submission and closure to the ED by email.
 
-## Could be automated
+Everything else is done by a person.
 
-| Step | Today | Proposal | Built by | Type |
-| --- | --- | --- | --- | --- |
-| 1. Enquiry handed over | Manual | Create the tracker row when the [introduction](../emails/prospect-emails.md#p0-introduction-to-the-pm) is sent | Scheduled mailbox check | Logging |
-| 2. Joining pack | Manual | Draft the [joining pack](../emails/prospect-emails.md#p2-joining-pack) on a new enquiry. Draft follow-ups at 2 and 4 weeks if no application appears. | Scheduled mailbox check, or a HubSpot sequence | Draft |
-| 4. Notification | One email to a shared mailbox | Add a second alert to the three people | PMO | Alert |
-| 5. Validation | Manual | Daily list of new or unclaimed submissions, with the [validation checklist](../process/application.md) pre-filled | Scheduled mailbox check | Assist |
-| 6. Agreement sent | Emailed request | A HubSpot stage change triggers the DocuSign envelope from a template | PMO | Full |
-| 7. Organisation signs | Manual check-ins | DocuSign reminders to the signatory. Check-in emails drafted at 1 and 3 weeks. | PMO, scheduled mailbox check | Reminder, draft |
-| 8. Chair countersigns | DocuSign reminder | Alert the PM if unsigned after 3 working days | PMO | Alert |
-| 9. Fully executed | Manual confirmation | DocuSign completion updates the HubSpot stage and notifies the three people | PMO | Full |
-| 10. Onboarding email | Manual | Draft or send the [welcome email](../emails/onboarding-emails.md#o1-welcome-and-onboarding-request) on step 9 | PMO, or as a draft | Draft or full |
-| 11. Notifications | Manual | Draft the [Steering Committee](../emails/onboarding-emails.md#o4-steering-committee-notification) and [marketing](../emails/onboarding-emails.md#o5-marketing-notification) notifications on step 9 | Scheduled mailbox check | Draft |
-| 12. Registrations | Captured, not pushed | Notify the PM of each new registration ([T6](open-questions.md#t6)) | PMO | Alert |
-| 13. Access | Manual | A GitHub workflow that invites the registered username. Drive and Slack invitations from the same trigger. | PM, Linux Foundation IT | Full |
-| 14. Check-ins | Manual | Calendar reminders at 30 and 90 days, with the [check-in email](../emails/onboarding-emails.md#o7-30-day-check-in) drafted | Scheduled task | Reminder, draft |
+## Requests to the PMO in HubSpot
 
-"Draft" means the email is prepared for a person to review and send. Nothing is sent automatically to a prospect or member without that review.
+These use standard HubSpot features. Whether they are available depends on the Linux Foundation's subscription and permissions. **[TO CONFIRM]**
 
-## What HubSpot can do
-
-The notifications, status report and HubSpot access for the Executive Director were requested from the PMO on 21 December 2026 ([T11](open-questions.md#t11)). Access is pending confirmation of who administers HubSpot, and a data processing agreement.
-
-These use standard HubSpot features. Whether they are available depends on the Linux Foundation's HubSpot subscription and permissions, so each is a request to PMO. **[TO CONFIRM]**
-
-| Request | HubSpot feature | Covers step |
+| Request | HubSpot feature | Benefits |
 | --- | --- | --- |
-| Notify the three people when a new Appia application is created | Pipeline stage automation: "Send internal email notification" when a record enters a stage | 3, 4 |
-| Notify the three people when an application is closed, as won or as lost | The same automation on the closed won and closed lost stages | 9 |
-| Notify the PM when a record has sat in one stage too long | Workflow with a delay, then an internal notification or task | 7, 8 |
-| Create a follow-up task when the agreement is sent | Pipeline stage automation: "Create task" | 7 |
-| Status report of every Appia record by stage, to the Executive Director with the PM copied | A saved report or dashboard, shared by recurring email. HubSpot offers daily, weekly or monthly, so a fortnightly report would need a workaround. | All |
-| Give the Executive Director HubSpot access and the [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia) link | A user account, view-only if available. Preferred: it also makes the notifications and report possible. | All |
-| Notify the PM of each new individual registration | Internal notification on form submission ([T6](open-questions.md#t6)) | 12 |
+| HubSpot access for the ED, with the Appia board link | A user account, view-only if available. Preferred: the notifications and report depend on it. | ED |
+| Notify the ED, PM and PMO when an application is submitted | Pipeline stage automation: "Send internal email notification" when a record enters a stage | ED, PM, PMO |
+| Notify them when an application is closed, won or lost | The same automation on the closed stages | ED, PM, PMO |
+| Status report of every Appia record by stage | A saved report or dashboard, shared by recurring email. HubSpot offers daily, weekly or monthly, so fortnightly would need a workaround. | ED, PM |
+| Notify the PM when a record has sat in one stage too long | Workflow with a delay, then a notification or task | PM |
+| Create a follow-up task when the agreement is sent | Pipeline stage automation: "Create task" | PM |
+| Notify the PM of each new individual registration | Notification on form submission | PM |
 
 HubSpot sends internal notifications and recurring report emails only to users of the HubSpot account. See [HubSpot: automate pipelines](https://knowledge.hubspot.com/object-settings/automate-deal-pipelines) and [HubSpot: share reports and dashboards](https://knowledge.hubspot.com/dashboard/email-or-export-reports-and-dashboards).
-
-## Keeping the Executive Director informed
-
-The aim is that the Executive Director learns of every change without asking.
-
-| The Executive Director is told... | How | Depends on |
-| --- | --- | --- |
-| An organisation has submitted its intent to join | HubSpot notification on the new record, or adding the Executive Director to the Project Team mailbox that already receives the AutoJoin notification | A HubSpot user account, or mailbox membership |
-| An application has closed, won or lost | HubSpot notification on the closed won and closed lost stages | A HubSpot user account |
-| Where every organisation stands | HubSpot status report by recurring email, weekly, with the PM copied. Or the Executive Director checks the Appia board directly. | A HubSpot user account |
-| An agreement has gone out, or has been signed by the organisation | HubSpot notification on those stages, if the stages exist | The same, and a stage for each event |
-| The Chair has not countersigned after 5 working days | Stalled-record notification | The same |
-| A 30 or 90 day check-in is due | Calendar reminder with the email drafted | Scheduled task |
 
 <details>
 <summary>
 
-### If the Executive Director cannot have a HubSpot account
+### If the ED cannot have a HubSpot account
 
 </summary>
 
 | Fallback | How it works | Limit |
 | --- | --- | --- |
+| Add the ED to the Project Team mailbox | The ED receives the AutoJoin notification directly | Covers submissions only, not closures |
 | Share the report to a Slack channel | HubSpot can share reports to Slack on a schedule | Needs the HubSpot Slack integration |
 | Forward the recurring email | The PM receives the report and a mail rule forwards it | Depends on one person's mailbox |
 | Weekly summary from the tracker | Prepared from the tracker and the notification emails as a draft for the PM to send | Not read from HubSpot directly |
-| Check the [HubSpot board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia) on demand | No automation | Still needs a login |
 
 </details>
+
+## What could be automated next
+
+Proposals only. None is built. "Draft" means an email prepared for a person to review and send. Nothing is sent to a prospect or member without that review.
+
+| Stage | Today | Proposal | Built by |
+| --- | --- | --- | --- |
+| [1. Enquiry](../process/enquiry.md) | Manual | Create the tracker row when the [introduction](../emails/prospect-emails.md#p0-introduction-to-the-pm) is sent. Draft the [joining pack](../emails/prospect-emails.md#p2-joining-pack), and follow-ups at 2 and 4 weeks. | Scheduled mailbox check |
+| [2. Application](../process/application.md) | Manual validation | Daily list of new or unclaimed submissions, with the validation checklist pre-filled | Scheduled mailbox check |
+| [3. Agreement](../process/agreement.md) | Emailed request, manual check-ins | A HubSpot stage change triggers the DocuSign envelope. DocuSign reminders to the signatory. Check-in emails drafted at 1 and 3 weeks. | PMO, scheduled mailbox check |
+| [4. Countersignature](../process/countersignature.md) | DocuSign reminder, manual confirmation | Alert the PM if unsigned after 3 working days. DocuSign completion updates the HubSpot stage. | PMO |
+| [5. Onboarding](../process/onboarding.md) | Manual | Draft the [welcome email](../emails/onboarding-emails.md#o1-welcome-and-onboarding-request) and the Steering Committee and marketing notifications on full execution. A GitHub workflow invites each registered username. | PMO, PM, Linux Foundation IT |
+| [6. After joining](../process/after-joining.md) | Manual | Calendar reminders at 30 and 90 days, with the [check-in email](../emails/onboarding-emails.md#o7-30-day-check-in) drafted | Scheduled task |
 
 ## Keep manual
 
 | Step | Why |
 | --- | --- |
-| The first conversation with a prospect | Relationship, owned by the Executive Director |
+| The first conversation with a prospect | Relationship, owned by the ED |
 | Validating an application | Judgement on entity, level and signatory |
 | Requests for changes or another signing route | Escalation to the governance and legal contact. See [Agreement](../process/agreement.md). |
 | The countersignature | The Chairperson signs for the Project ([Membership Agreement §2](../membership-agreement.md#ma-2)) |
 | Anything needing a Steering Committee decision | See [Open questions](open-questions.md) |
 | Publishing an announcement | Only after publicity permission is recorded |
 
-## Suggested order
-
-| Order | Item | Why first |
-| --- | --- | --- |
-| 1 | Daily pipeline check (steps 1, 2, 5, 7, 11) | Needs nobody else. Works from the notification emails and existing threads. Drafts only. |
-| 2 | HubSpot notifications and weekly status report to the three people, including the Executive Director | Uses standard HubSpot features and keeps the Executive Director informed without anyone compiling an update |
-| 3 | DocuSign completion to HubSpot stage to notification (steps 8 to 10) | Closes the gap where an agreement is signed and nobody is told |
-| 4 | GitHub access from the registration form (step 13) | Self-contained and the most repetitive manual task |
-
 <details>
 <summary>
 
-### Dependencies
+### Suggested order and dependencies
 
 </summary>
 
-| Dependency | Affects |
-| --- | --- |
-| HubSpot as the single record ([T2](open-questions.md#t2)) | Steps 6, 9 and 10, which are driven by HubSpot stages |
-| One working registration form ([T5](open-questions.md#t5)) | Steps 12 and 13 |
-| A standard request to send the agreement ([T3](open-questions.md#t3)) | Step 6 |
-| Agreed service levels ([T9](open-questions.md#t9)) | All reminder timings |
+| Order | Item | Depends on |
+| --- | --- | --- |
+| 1 | HubSpot access, notifications and status report for the ED | [T11](open-questions.md#t11) |
+| 2 | Daily pipeline check that prepares drafts | Nothing else |
+| 3 | DocuSign completion to HubSpot stage to notification | HubSpot as the single record ([T2](open-questions.md#t2)), a standard request to send the agreement ([T3](open-questions.md#t3)) |
+| 4 | GitHub access from the registration form | One working registration form ([T5](open-questions.md#t5)) |
+
+Reminder timings depend on the agreed service levels ([T9](open-questions.md#t9)).
 
 </details>

@@ -5,13 +5,13 @@ title: Email Rules and Index
 
 ## Rules for every email
 
+The [six ground rules](../getting-started.md#six-ground-rules) apply, including copying the ED, PM and PMO and saying what happens next. These are the rules specific to email.
+
 | Rule | Detail |
 | --- | --- |
-| **Copy the three** | Executive Director, PM and PMO are on every email to a prospect or member. |
 | **Reply, do not start new threads** | Keep the history together. |
 | **Address the right person** | Agreements go to the authorised signatory, with the applicant copied. Take addresses from the application. |
 | **Name the owner** | Say who the applicant should write to. |
-| **Say what happens next** | And roughly when. |
 | **Fill every [square bracket]** | Delete any guidance before sending. |
 | **Link, do not attach** | Point to the [Membership Agreement Package](../membership-agreement.md) so everyone has the same version. |
 | **Never promise** | A change to the agreement, a fee waiver or a free tier. See [Open questions](../reference/open-questions.md). |

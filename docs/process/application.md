@@ -86,8 +86,7 @@ If anything is missing, ask the applicant. Never forward an incomplete applicati
 
 | Issue | Status |
 | --- | --- |
-| The Join page shows a Non-Profit and University tier at $0. The agreement has three levels and the online application offers no free option. | Still on the website when checked on 18 December 2026. Page to be corrected. |
-| The Join page carries a drafting note about whether Contributor members need Linux Foundation membership. | Still on the website when checked on 18 December 2026. |
+| The Join page and the agreement differ on the free tier and on Linux Foundation membership. | See [Where the website and the agreement differ](../reference/membership-levels.md#where-the-website-and-the-agreement-differ). |
 | The Steering level does not appear in the online application. | **[TO CONFIRM]** ([T10](../reference/open-questions.md#t10)) how Steering members apply. |
 | Two application links have been sent to applicants. | They are the same application: the AutoJoin link redirects to the LFX enrolment address. Use the AutoJoin link. See [Links](../reference/links.md). |
 

@@ -27,12 +27,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 The Membership Agreement becomes effective when the Project countersigns it. Until then the organisation is not a member and cannot be given access.
 
-| Document | Countersigned by |
-| --- | --- |
-| Membership Agreement | Chairperson of the Steering Committee, for the Project |
-| Project Sponsorship Agreement | A Linux Foundation signatory |
-
-**[TO CONFIRM]** ([T8](../reference/open-questions.md#t8)) the order of the two signatures.
+Who signs which document is set out in [Stage 3: What is signed, and by whom](agreement.md#what-is-signed-and-by-whom). The order of the two countersignatures is still to be confirmed ([T8](../reference/open-questions.md#t8)).
 
 </details>
 
@@ -67,4 +62,4 @@ The Membership Agreement becomes effective when the Project countersigns it. Unt
 
 ## References
 
-[Membership Agreement §2](../membership-agreement.md#ma-2) · [Signature block](../membership-agreement.md#ma-signature) · [Charter §6.2, Chairperson](../membership-agreement.md#pc-6-2) · [Roles](roles.md)
+[Membership Agreement §2](../membership-agreement.md#ma-2) · [Signature block](../membership-agreement.md#ma-signature) · [Charter §6.2, Chairperson](../membership-agreement.md#pc-6-2) · [Roles](../executive-director.md)

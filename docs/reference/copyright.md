@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1.5
+sidebar_position: 2
 title: "Copyright: Who Owns What"
 sidebar_label: "Copyright: Who Owns What"
 ---

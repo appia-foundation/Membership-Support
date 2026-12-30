@@ -85,6 +85,13 @@ const PHASES = [
   },
 ];
 
+// The stage page that holds the full steps for a node. Detail is kept there, not here.
+function stagePage(node) {
+  if (/countersign|fully executed|application closed/i.test(node.text)) return 'countersignature';
+  if (/30-day/i.test(node.text)) return 'after-joining';
+  return {'1. Enquiry': 'enquiry', '2. Application': 'application', '3. Agreement': 'agreement', '4. Onboarding': 'onboarding'}[node.phase];
+}
+
 export default function WireDiagram() {
   const [sel, setSel] = useState(null);
   let n = 0;
@@ -129,7 +136,10 @@ export default function WireDiagram() {
             {current.note2 && <p className={styles.autoNote}>{current.note2}</p>}
             {current.auto && <p className={styles.autoNote}>⚙ {current.auto}</p>}
             {current.note && <p className={styles.autoNote}>{current.note}</p>}
-            <ul>{current.details.map((d) => <li key={d}>{d}</li>)}</ul>
+            <p className={styles.summary}>{current.details[0]}</p>
+            <div className={styles.links}>
+              <Link className={styles.stageBtn} to={`/docs/process/${stagePage(current)}`}>Open the stage page →</Link>
+            </div>
             {current.links && (
               <div className={styles.links}>
                 {current.links.map((l) => <Link key={l.to} className={styles.linkBtn} to={l.to} target="_blank" rel="noopener noreferrer">✉ {l.label}</Link>)}
