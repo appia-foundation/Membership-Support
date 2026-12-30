@@ -228,3 +228,12 @@
   .tocList { display: flex; gap: 0.25rem; }
   .tocLink { white-space: nowrap; }
 }
+
+/* Wider home page: use the screen instead of a centred column */
+.layout { max-width: min(97vw, 2000px); padding: 0 1.25rem 1.5rem; gap: 1.25rem; grid-template-columns: 12.5rem minmax(0, 1fr); }
+.heroBanner { padding: 1.1rem 1.5rem 1.25rem; }
+@media (min-width: 1500px) {
+  .sectionGrid { grid-template-columns: repeat(8, 1fr); }
+  .aboutGrid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 996px) { .layout { max-width: 100%; } }

@@ -266,3 +266,17 @@
     color: var(--ifm-color-emphasis-600);
   }
 }
+
+/* Compact: the whole map on one screen */
+.flow { padding: 1rem 0 0.5rem; }
+.heading { font-size: 1.2rem; }
+.lede { max-width: none; font-size: 0.85rem; margin-bottom: 0.4rem; }
+.controls { margin: 0.5rem 0 0.7rem; }
+.diagram { margin: 0 0 0.75rem; padding: 0.9rem 1rem; }
+.dnode { padding-top: 0.55rem; padding-bottom: 0.55rem; }
+.footnote { margin-top: 0.25rem; font-size: 0.82rem; }
+@media (min-width: 769px) { .diagram { grid-template-rows: auto 1.4rem auto 1.4rem auto; } }
+@media (min-width: 769px) {
+  .diagram { grid-template-rows: auto 1.7rem auto 1.7rem auto; }
+  .darrow { font-size: 1.15rem; line-height: 1; }
+}
