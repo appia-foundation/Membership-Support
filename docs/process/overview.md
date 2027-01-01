@@ -3,30 +3,17 @@ sidebar_position: 1
 title: Process Overview
 ---
 
-import JourneyBoard from '@site/src/components/JourneyBoard';
+import StageMatrix from '@site/src/components/StageMatrix';
 
-Every stage and step on one page. Colours show who owns each step. Pick a role to see only its steps, or open a stage for the detail and the emails.
+For the ED, PM and PMO: where each of you sits in the joining process. Read **across** for a stage and **down** for your role. Select a role to highlight its column, or "steps" to see a stage in full.
 
 ## The journey
 
-<JourneyBoard />
+<StageMatrix />
 
-## How this maps to the member guide
+Organisations see the same journey as [nine steps](https://appia-foundation.github.io/membership_and_governance/#how-joining-works) in the member guide. Each stage above links to its matching steps.
 
-Organisations see joining as [nine steps](https://appia-foundation.github.io/membership_and_governance/#how-joining-works) on the membership and governance site. Those are the same journey as the six stages here, seen from the organisation's side.
-
-| Stage in this guide | Steps in the member guide |
-| --- | --- |
-| 1. Enquiry | 1. Review the agreement and levels |
-| 2. Application | 2. Apply online · 3. Application reviewed |
-| 3. Agreement | 4. Agreement sent by DocuSign · 5. Signatory signs |
-| 4. Countersignature | 6. Countersigned · 7. Fully executed |
-| 5. Onboarding | 8. Welcome and onboarding · 9. Participants get access |
-| 6. After joining | After step 9: [After you join](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/after-joining) |
-
-## Timing
-
-:::note The organisation's legal review
+:::note Timing
 The biggest factor in how long joining takes is the organisation's own legal review. Smaller organisations often sign within days. Larger ones take longer once their legal team is involved.
 :::
 
@@ -34,8 +21,8 @@ The biggest factor in how long joining takes is the organisation's own legal rev
 
 | For | See |
 | --- | --- |
-| Who owns each step | [ED, PM and PMO roles and responsibilities](../executive-director.md) |
+| Every step a role owns | [ED, PM and PMO roles and responsibilities](../executive-director.md) |
 | Where the process tends to stall, and the suggested service levels | [Roles: more detail](../executive-director.md#more-detail) |
-| What is automated, what has been requested and what could be next | [Automation](../reference/automation.md) |
-| Who owns a member's contributions | [Copyright: who owns what](../reference/copyright.md) |
+| The email for each step | [Email templates](../emails/index.md) |
+| What is automated, and what has been requested | [Automation for review](../reference/automation.md) |
 | What is not yet agreed | [Open questions](../reference/open-questions.md) |

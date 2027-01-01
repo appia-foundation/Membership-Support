@@ -1,0 +1,20 @@
+.wrap { overflow-x: auto; margin: 0.5rem 0 1.2rem; }
+.matrix { display: table; width: 100%; border-collapse: separate; border-spacing: 0 0.45rem; font-size: 0.88rem; }
+.matrix thead th { background: none; border: 0; text-align: left; padding: 0 0.7rem 0.1rem; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ifm-color-emphasis-700); }
+.matrix tbody tr { background: var(--ifm-background-surface-color); }
+.matrix td, .matrix tbody th { border: 0; border-top: 1px solid var(--ifm-color-emphasis-200); border-bottom: 1px solid var(--ifm-color-emphasis-200); padding: 0.6rem 0.7rem; vertical-align: top; text-align: left; font-weight: 400; background: none; }
+.matrix td:last-child { border-right: 1px solid var(--ifm-color-emphasis-200); border-radius: 0 10px 10px 0; }
+.stage { border-left: 6px solid var(--stage) !important; border-radius: 10px 0 0 10px; min-width: 11.5rem; }
+.num { display: block; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
+.title { display: block; font-weight: 700; font-size: 1.05rem; }
+.links { display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; margin-top: 0.3rem; font-size: 0.76rem; }
+.toggle { cursor: pointer; font: inherit; font-weight: 700; padding: 0.1rem 0.55rem; border-radius: 999px; border: 1px solid var(--ifm-link-color); background: transparent; color: var(--ifm-link-color) !important; }
+.toggle:hover { background: color-mix(in srgb, var(--ifm-link-color) 12%, transparent); }
+.toggle:focus-visible, .roleBtn:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+.roleBtn { cursor: pointer; border: 0; }
+.dim { opacity: 0.3; }
+.lead { background: color-mix(in srgb, var(--stage) 10%, transparent) !important; }
+.leadTag { display: inline-block; margin-left: 0.4rem; font-size: 0.64rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ifm-color-emphasis-700); }
+.none { color: var(--ifm-color-emphasis-400); }
+.done { color: var(--ifm-color-emphasis-800); min-width: 10rem; }
+.stepsRow td { border-radius: 10px; border: 1px solid var(--ifm-color-emphasis-200); padding: 0.4rem 1rem 0.6rem; }
