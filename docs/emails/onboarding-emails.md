@@ -136,9 +136,8 @@ Hi all,
 | PR or marketing contact | [name, email] |
 | Logo | [received / pending] |
 | Publicity permission | [yes / no / pending] |
-| Tracker row | [link] |
 
-Please coordinate with their PR contact on any announcement. **Do not publish or post anything until the tracker shows permission is confirmed.**
+Please coordinate with their PR contact on any announcement. **Do not publish or post anything until I confirm permission.**
 
 Thanks,
 [PM]

@@ -49,7 +49,7 @@ HubSpot sends internal notifications and recurring report emails only to users o
 | Add the ED to the Project Team mailbox | The ED receives the AutoJoin notification directly | Covers submissions only, not closures |
 | Share the report to a Slack channel | HubSpot can share reports to Slack on a schedule | Needs the HubSpot Slack integration |
 | Forward the recurring email | The PM receives the report and a mail rule forwards it | Depends on one person's mailbox |
-| Weekly summary from the tracker | Prepared from the tracker and the notification emails as a draft for the PM to send | Not read from HubSpot directly |
+| Weekly summary | Prepared from the notification emails as a draft for the PM to send | Not read from HubSpot directly |
 
 </details>
 
@@ -59,7 +59,7 @@ Proposals only. None is built. "Draft" means an email prepared for a person to r
 
 | Stage | Today | Proposal | Built by |
 | --- | --- | --- | --- |
-| [1. Enquiry](../process/enquiry.md) | Manual | Create the tracker row when the [introduction](../emails/prospect-emails.md#p0-introduction-to-the-pm) is sent. Draft the [joining pack](../emails/prospect-emails.md#p2-joining-pack), and follow-ups at 2 and 4 weeks. | Scheduled mailbox check |
+| [1. Enquiry](../process/enquiry.md) | Manual | Prompt the ED to add the tracker row when the [introduction](../emails/prospect-emails.md#p0-introduction-to-the-pm) is sent. Draft the [joining pack](../emails/prospect-emails.md#p2-joining-pack), and follow-ups at 2 and 4 weeks. | Scheduled mailbox check |
 | [2. Application](../process/application.md) | Manual validation | Daily list of new or unclaimed submissions, with the validation checklist pre-filled | Scheduled mailbox check |
 | [3. Agreement](../process/agreement.md) | Emailed request, manual check-ins | A HubSpot stage change triggers the DocuSign envelope. DocuSign reminders to the signatory. Check-in emails drafted at 1 and 3 weeks. | PMO, scheduled mailbox check |
 | [4. Countersignature](../process/countersignature.md) | DocuSign reminder, manual confirmation | Alert the PM if not fully executed after 2 weeks. DocuSign completion updates the HubSpot stage. | PMO |

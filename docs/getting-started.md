@@ -23,7 +23,7 @@ The single place that says how an organisation joins the Appia Foundation: the s
 | **One owner** | Every enquiry has one named owner at every stage. When you pick it up, reply "I have this". See [Roles](executive-director.md). |
 | **Copy the three** | The Executive Director, PM and PMO are copied on every email to a prospect or member. See [Email rules](emails/index.md). |
 | **One agreement** | The Membership Agreement is the same for everyone and is signed as is. No changes, no side letters. See the [package instructions](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/membership-agreement-form#instructions). |
-| **Log it** | Record every enquiry, application and agreement in the [tracker](reference/tracker.md) the same day, and cross-check HubSpot weekly. |
+| **Log it** | Record every enquiry in the [Org enquiries tracker](reference/tracker.md) until the organisation applies through LFX AutoJoin. After that, HubSpot holds the record. |
 | **Say what happens next** | Every message tells the applicant what to expect and roughly when. |
 | **Do not assume** | If you did not see a message, ask. What you can see is probably all there is. |
 
@@ -37,7 +37,7 @@ The single place that says how an organisation joins the Appia Foundation: the s
 | Term | Meaning |
 | --- | --- |
 | **ED** | Executive Director. Owns the relationship with prospects and members. |
-| **PM** | The Appia PM. Owns the joining process, the tracker and onboarding. |
+| **PM** | The Appia PM. Owns the joining process and onboarding. Shares the tracker with the ED. |
 | **PMO** | The Appia PMO. Owns agreements, DocuSign, HubSpot records and invoicing. |
 | **The three** | ED, PM and PMO together. |
 | **Appia Chair** | The Chairperson of the Steering Committee ([Charter §6.2](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-6)), who countersigns for the Project. The Vice Chair countersigns during the Chair's absence. |

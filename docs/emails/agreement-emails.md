@@ -23,7 +23,7 @@ Hi [PMO],
 - Linux Foundation membership: [confirmed / to be confirmed]
 - Anything unusual: [for example, requested own e-signature process, or "none"]
 
-Please send the Membership Agreement and the Project Sponsorship Agreement by DocuSign and reply here to confirm. I will update the tracker.
+Please send the Membership Agreement and the Project Sponsorship Agreement by DocuSign and reply here to confirm.
 
 Thanks,
 [PM]
@@ -194,5 +194,5 @@ Regards,
 
 </details>
 
-**After it is returned:** forward it to [ED] and the Steering Committee Chair, and record it in the tracker.
+**After it is returned:** forward it to [ED] and the Steering Committee Chair.
 

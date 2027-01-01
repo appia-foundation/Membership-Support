@@ -3,53 +3,28 @@ sidebar_position: 4
 title: Tracker and Statuses
 ---
 
-All three people must be able to see where every organisation stands without chasing threads.
+The **[Org enquiries tracker](https://docs.google.com/spreadsheets/d/1su4_gZujJtQwuBy0TptwwWxnwgUQaKKuAweau1p1H84/edit?gid=0#gid=0)** (Google Sheet, access required) is the single record of organisations that may join. It is an informal working list and is not connected to any other system.
 
-| Rule | Detail |
+| | |
 | --- | --- |
-| **Update it the same day** | Every enquiry, application, signature and handoff |
-| **Cross-check HubSpot weekly** | Every AutoJoin submission goes to HubSpot. If an organisation says it has applied, check the [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia). |
-| **Review it weekly** | Anything with no action for 2 weeks, anything waiting on the Chair, anything signed but not onboarded |
-
-Which system is the single record has not been settled. **[TO CONFIRM]** ([T2](open-questions.md#t2))
+| **What it covers** | Each potential member, from the ED's first contact up to the point the organisation submits its details through LFX AutoJoin. |
+| **Who owns it** | The <span className="role role--ed">ED</span>, who has the first contact and adds the organisation. Once the <span className="role role--pm">PM</span> is involved it is shared: whoever receives the email updates the row. |
+| **Where it stops** | After the AutoJoin submission, progress is recorded in HubSpot on the [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia) (login required), not here. |
 
 ## Statuses
 
-| Status | Meaning | Owner |
+Use the status wording in the sheet itself. The three outcomes are:
+
+| Status | When | Updated by |
 | --- | --- | --- |
-| Enquiry | Contact received, owner named | PM |
-| Joining pack sent | Pack sent | PM |
-| Applied | Online application submitted and seen in HubSpot | PM |
-| Validated | Application checked and correct | PM |
-| Agreement sent | DocuSign sent | PMO |
-| Member signed | Signed document received | PMO |
-| Fully executed | Chair has countersigned | PMO |
-| Onboarding | Onboarding email sent, access in progress | PM |
-| Active | Contacts confirmed, access granted, taking part | Executive Director |
-| On hold | Paused, with a review date | Owner at the time |
-| Closed | Declined, or no response after follow-up | Executive Director |
+| Open | The organisation is in contact and has not yet applied | <span className="role role--ed">ED</span>, with the <span className="role role--pm">PM</span> once involved |
+| Completed (done) | The organisation has submitted its details through LFX AutoJoin | <span className="role role--ed">ED</span> or <span className="role role--pm">PM</span> |
+| Expired (not interested) | The organisation decides not to join, or stops responding | <span className="role role--ed">ED</span> or <span className="role role--pm">PM</span> |
 
-<details>
-<summary>
+## Keeping it current
 
-### Fields to record
-
-</summary>
-
-| Field | Notes |
+| Rule | Detail |
 | --- | --- |
-| Organisation | Legal name |
-| Level | Steering, General or Contributor |
-| Status | From the table above |
-| Owner | One named person |
-| Last action and date | |
-| Next action and date | |
-| Contacts | Applicant, signatory, primary, billing, project lead, PR |
-| Linux Foundation membership | Yes, no or to confirm |
-| Agreement dates | Sent, member signed, fully executed |
-| Fee, invoice and payment | Amount, invoice date, paid date |
-| Logo and publicity permission | Received, pending or declined |
-| Registrations and access | People and the dates access was granted |
-| Notes | Anything unusual, such as a request to change the agreement or to sign another way |
-
-</details>
+| **Add it at first contact** | The ED adds the organisation after the first conversation. |
+| **Update it when something changes** | Whoever receives the email updates the row. |
+| **Close it out** | Mark it completed on the AutoJoin submission, or expired if the organisation does not go ahead. |

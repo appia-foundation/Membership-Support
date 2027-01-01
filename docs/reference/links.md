@@ -36,7 +36,7 @@ The two application links are the same application: the AutoJoin link redirects 
 | LFX Member Enrollment (AutoJoin) | Applications. See [Stage 2](../process/application.md). | Applicants |
 | HubSpot | Every AutoJoin submission and its pipeline stage. [Appia board](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia) (login required). | Executive Director, PM, PMO |
 | DocuSign | Sending the agreement and collecting signatures | PMO |
-| Shared tracker | Pipeline status. See [Tracker and statuses](tracker.md). | All three |
+| [Org enquiries tracker](https://docs.google.com/spreadsheets/d/1su4_gZujJtQwuBy0TptwwWxnwgUQaKKuAweau1p1H84/edit?gid=0#gid=0) | Potential members up to the LFX AutoJoin submission. Access required. See [Tracker and statuses](tracker.md). | ED, PM |
 | Registration form | Individual access requests. See [Onboarding](../process/onboarding.md). | Individuals at a member |
 | GitHub, Google Drive, Slack, LFX meetings | Collaboration after onboarding | Members |
 

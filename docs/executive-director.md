@@ -20,7 +20,7 @@ Who does what when an organisation joins. Pick a role to see every step it owns.
 
 <RoleSteps role="ed" />
 
-The ED also takes any membership policy question to the Steering Committee. See [Open questions](reference/open-questions.md).
+The ED also owns the [Org enquiries tracker](reference/tracker.md), and takes any membership policy question to the Steering Committee. See [Open questions](reference/open-questions.md).
 
 **The four points for every prospect**
 
@@ -46,11 +46,11 @@ The ED also takes any membership policy question to the Steering Committee. See 
 </TabItem>
 <TabItem value="pm" label="PM roles and responsibilities">
 
-**The PM owns the joining process**: the single point of contact for the organisation, the tracker, validation, onboarding and access.
+**The PM owns the joining process**: the single point of contact for the organisation, validation, onboarding and access.
 
 <RoleSteps role="pm" />
 
-The PM also reviews the [tracker](reference/tracker.md) against HubSpot each week with the PMO, and keeps the ED informed of every submission, closure and exception.
+The PM also shares the [Org enquiries tracker](reference/tracker.md) with the ED, who owns it, and keeps the ED informed of every submission, closure and exception.
 
 </TabItem>
 <TabItem value="pmo" label="PMO roles and responsibilities">

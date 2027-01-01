@@ -22,7 +22,7 @@ Every item in this guide marked **TO CONFIRM**, with an identifier so other page
 | # | Question | Proposed answer | Proposed owner |
 | --- | --- | --- | --- |
 | <span id="t1">T1</span> | Who validates an application? | PM | PM |
-| <span id="t2">T2</span> | Which is the single record: the tracker or HubSpot? | Tracker for the pipeline, checked weekly against HubSpot | PM, PMO |
+| <span id="t2">T2</span> | Which is the single record: the tracker or HubSpot? | Resolved 1 January 2027: the Org enquiries tracker up to the LFX AutoJoin submission, then HubSpot. | ED, PM |
 | <span id="t3">T3</span> | How is PMO asked to send an agreement, and to which address? | One standard request ([A1](../emails/agreement-emails.md#a1-request-to-send-the-agreement)) | PMO |
 | <span id="t4">T4</span> | Which application link do we use everywhere? | Resolved 19 December 2026: the AutoJoin link, https://join.appiafoundation.org/. It redirects to the LFX enrolment address, so both reach the same application. | PM |
 | <span id="t5">T5</span> | Which registration form do we use? One has failed for several people. | One working form | PM |

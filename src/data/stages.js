@@ -2,6 +2,8 @@
 // overview board, the panel at the top of each stage page and the role tables
 // are all drawn from this file. Edit a step here and every view updates.
 
+// The ED and PM's working list of potential members, up to the LFX AutoJoin submission. Access required.
+const TRACKER = 'https://docs.google.com/spreadsheets/d/1su4_gZujJtQwuBy0TptwwWxnwgUQaKKuAweau1p1H84/edit?gid=0#gid=0';
 const P = '/docs/emails';
 const A = '/docs/emails';
 const O = '/docs/emails';
@@ -32,13 +34,13 @@ export const STAGES = [
     lead: 'pm',
     when: 'Reply within 2 working days',
     goal: 'Give every interested organisation a fast, consistent answer and a named owner.',
-    doneWhen: 'The joining pack is sent and the enquiry is in the tracker.',
+    doneWhen: 'The joining pack is sent and the organisation is in the Org enquiries tracker.',
     steps: [
       {owner: 'ed', text: 'Has the first conversation and covers the four standard points.'},
       {owner: 'ed', text: 'Introduces the organisation to the PM, copying the PMO.', email: {label: 'P0 Introduction', to: `${P}#p0-introduction-to-the-pm`}},
       {owner: 'pm', also: ['pmo'], cc: 'ed', text: 'Replies with the joining pack: how to apply, and that the agreement is signed as is.', email: {label: 'P2 Joining pack', to: `${P}#p2-joining-pack`}},
       {owner: 'pmo', text: 'Asks which level the organisation wants and who will sign. Checks the Appia membership level: Steering or General.'},
-      {owner: 'pm', also: ['ed'], text: 'Records the enquiry in the tracker the same day.'},
+      {owner: 'ed', also: ['pm'], text: 'Adds the organisation to the Org enquiries tracker after first contact. Once the PM is involved, whoever receives an email updates it.', link: {label: 'Org enquiries tracker', to: TRACKER}},
       {owner: 'pm', cc: 'ed', text: 'Follows up after 2 weeks, and again after 4 weeks, if no application arrives through the LFX tool.', email: {label: 'P3 Follow-up', to: `${P}#p3-follow-up-after-the-joining-pack`}},
     ],
     trouble: [
@@ -59,11 +61,13 @@ export const STAGES = [
       {owner: 'pm', auto: 'yes', text: 'HubSpot records the submission and an email goes to the Project Team mailbox.'},
       {owner: 'ed', also: ['pm'], auto: 'requested', text: 'Receive an automated message that the application has been submitted.'},
       {owner: 'pm', cc: 'ed', text: 'Claims it and reviews the submission.'},
+      {owner: 'ed', also: ['pm'], text: 'Marks the organisation as completed in the Org enquiries tracker. From here, progress is in HubSpot.', link: {label: 'Org enquiries tracker', to: TRACKER}},
       {owner: 'pm', text: 'Validates the legal entity, the authorised contacts and Linux Foundation membership.'},
       {owner: 'pm', cc: 'ed', text: 'Informs the applicant what happens next.', email: {label: 'P4 Application received', to: `${P}#p4-application-received`}},
       {owner: 'pm', cc: 'ed', text: 'Asks the PMO to issue the agreement by DocuSign.', email: {label: 'A1 Request to send', to: `${A}#a1-request-to-send-the-agreement`}},
     ],
     trouble: [
+      'If the organisation decides not to join, mark it expired in the Org enquiries tracker.',
       'An applicant says it applied but nothing arrived: check HubSpot and the mailbox, then ask for the date and a screenshot.',
       'Never forward an incomplete application.',
     ],
@@ -83,7 +87,7 @@ export const STAGES = [
       {owner: 'pm', cc: 'ed', text: 'If asked for changes, gives the standard answer: the agreement is signed as is.', email: {label: 'A4 Request for changes', to: `${A}#a4-reply-to-a-request-for-changes`}},
       {owner: 'pm', cc: 'ed', text: "Contacts the organisation's sponsor if the agreement is unsigned after 3 weeks."},
       {owner: 'org', text: 'Signs the agreement.'},
-      {owner: 'pm', text: 'Records the signature and sets the tracker to "Member signed".'},
+      {owner: 'pm', text: 'Records that the organisation has signed.'},
     ],
     trouble: [
       "The organisation's legal review is the biggest factor in timing. Smaller organisations often sign within days. Larger ones take weeks, and some never sign.",

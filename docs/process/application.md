@@ -87,4 +87,4 @@ If anything is missing, ask the applicant. Never forward an incomplete applicati
 
 ## References
 
-[LFX Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment) · [Charter §3, Project Initiation](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-3) · [Charter §4, Project Sponsorship](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-4) · [Tracker statuses](../reference/tracker.md#statuses) · [Links and tools](../reference/links.md)
+[LFX Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment) · [Charter §3, Project Initiation](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-3) · [Charter §4, Project Sponsorship](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-4) · [Tracker and statuses](../reference/tracker.md) · [Links and tools](../reference/links.md)
