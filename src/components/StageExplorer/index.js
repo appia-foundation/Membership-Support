@@ -50,7 +50,7 @@ export default function StageExplorer() {
           <StepList steps={s.steps} />
           <ShareLinks items={s.share} />
           <div className={styles.panelFoot}>
-            <span className={styles.key}><span className="cctag">cc ED</span> the ED is copied for awareness; the step belongs to the role shown.</span>
+            <span className={styles.key}><span className="cctag">cc</span> copied for awareness; the step belongs to the role shown.</span>
             <Link className="button button--primary button--sm" to={stagePath(s.id)}>More detail on Stage {sel + 1} →</Link>
           </div>
         </div>

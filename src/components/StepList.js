@@ -20,7 +20,7 @@ export default function StepList({steps, filter = 'all', compact = false, showEm
             {s.text}
             {s.auto === 'yes' && <span className="autotag" title="Happens automatically today">⚙ Automated</span>}
             {s.auto === 'requested' && <span className="autotag autotag--req" title="Requested from the PMO. Not yet in place.">⚙ Requested</span>}
-            {s.cc && <span className="cctag" title={`${ROLES[s.cc].long} is copied for awareness`}>cc {ROLES[s.cc].label}</span>}
+            {[].concat(s.cc || []).map((c) => <span key={c} className={`cctag cctag--${c}`} title={`${ROLES[c].long} is copied for awareness`}>cc {ROLES[c].label}</span>)}
             {showEmails && s.link && (
               <Link className="emailpill" to={s.link.to} target="_blank" rel="noopener noreferrer">{s.link.label} ↗</Link>
             )}

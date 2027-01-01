@@ -17,6 +17,7 @@ export const ROLES = {
   pmo: {label: 'PMO', long: 'Appia PMO'},
   chair: {label: 'Appia Chair', long: "Appia Chair (Vice Chair during the Chair's absence)"},
   org: {label: 'Organisation', long: 'Applicant organisation'},
+  marketing: {label: 'Marketing', long: 'Marketing team'},
 };
 
 // Stage field `share`: pages on the membership and governance site to send the organisation at this stage.
@@ -25,7 +26,7 @@ export const ROLES = {
 // Step fields:
 //   owner  who does the step (a key of ROLES)
 //   also   other roles that share it, e.g. ['pmo']
-//   cc     a role copied for awareness, e.g. 'ed'
+//   cc     a role copied for awareness, e.g. 'ed', or several: ['ed', 'marketing']
 //   auto   'yes' = happens automatically today, 'requested' = automation requested, not yet confirmed in place
 //   email  {label, to} an email template     link  {label, to} another page
 export const STAGES = [
@@ -125,7 +126,7 @@ export const STAGES = [
   },
   {
     id: 'onboarding',
-    summary: {ed: 'Is copied.', pm: 'Sends the onboarding email, informs the Steering Committee and marketing, grants access.', org: 'Confirms contacts. Each person registers.'},
+    summary: {ed: 'Is copied, including on all marketing activity for the new member.', pm: 'Sends the onboarding email, informs the Steering Committee and marketing, grants access.', org: 'Confirms contacts. Each person registers.', marketing: 'Comes in here. Takes over once the marketing lead is named.'},
     memberGuide: {label: 'Steps 8 and 9', to: `${GOV}/onboarding/after-joining`},
     share: [{label: 'After you join', to: `${GOV}/onboarding/after-joining`}, {label: 'Technical orientation', to: `${GOV}/onboarding/technical-orientation`}, {label: 'Working Groups and committees', to: `${GOV}/governance/working-groups`}],
     title: 'Onboarding',
@@ -134,21 +135,22 @@ export const STAGES = [
     goal: "The member has named contacts, is announced as agreed, and its people have access.",
     doneWhen: 'Contacts are confirmed and access is granted.',
     steps: [
-      {owner: 'pm', cc: 'ed', text: "Sends the onboarding email to the signatory. It asks them to confirm the representative and the marketing lead, and sets out how the organisation's team registers.", email: {label: 'O1 Onboarding email', to: `${O}#o1-welcome-and-onboarding-request`}},
+      {owner: 'pm', cc: ['ed', 'marketing'], text: "Sends the onboarding email to the signatory. It asks them to confirm the representative and the marketing lead, and sets out how the organisation's team registers.", email: {label: 'O1 Onboarding email', to: `${O}#o1-welcome-and-onboarding-request`}},
       {owner: 'pm', cc: 'ed', text: 'Informs the Steering Committee of the new member.', email: {label: 'O4 Steering notification', to: `${O}#o4-steering-committee-notification`}},
-      {owner: 'pm', cc: 'ed', text: "Notifies the marketing team, who take ownership of onboarding the member's marketing contacts.", email: {label: 'O5 Marketing notification', to: `${O}#o5-marketing-notification`}},
+      {owner: 'pm', also: ['marketing'], cc: 'ed', text: "Notifies the marketing team. This is where marketing comes in: once the member names its marketing lead, the marketing team takes ownership and copies the ED on all marketing activity for the new member.", email: {label: 'O5 Marketing notification', to: `${O}#o5-marketing-notification`}},
       {owner: 'org', text: 'Each person completes the onboarding registration form, as set out in the onboarding email.'},
       {owner: 'pm', auto: 'yes', text: 'Each completed registration automatically informs the PM to start onboarding that person.'},
       {owner: 'pm', text: 'Grants access to the GitHub repositories, Google Drive, Slack, the email distribution lists and the meeting schedules.', email: {label: 'O6 Access confirmed', to: `${O}#o6-registration-received-and-access-confirmed`}},
     ],
     trouble: [
+      'The marketing team joins the process at this stage, and copies the ED on everything it does for the new member.',
       'The member goes quiet: the PM sends reminders at day 5 and day 10.',
       'Invoicing runs automatically behind the scenes. Do not tell a member whether access depends on payment: that is an open question.',
     ],
   },
   {
     id: 'after-joining',
-    summary: {ed: 'Owns marketing engagement, with the marketing team.', pm: 'Owns working group participation.'},
+    summary: {ed: 'Owns marketing engagement, with the marketing team.', pm: 'Owns working group participation and points people to the governance guide.', marketing: 'Owns marketing engagement, with the ED.'},
     memberGuide: {label: 'After you join', to: `${GOV}/onboarding/after-joining`},
     share: [{label: 'Governance overview', to: `${GOV}/governance/overview`}, {label: 'Decision making', to: `${GOV}/governance/decision-making`}, {label: 'Technical orientation', to: `${GOV}/onboarding/technical-orientation`}],
     title: 'After joining',
@@ -157,9 +159,8 @@ export const STAGES = [
     goal: 'The member takes part, and knows what is expected of it.',
     doneWhen: 'Someone from the member is active in a working group.',
     steps: [
-      {owner: 'pm', text: "Owns the member's people joining the technical working groups."},
-      {owner: 'ed', text: "With the marketing team, owns the member's marketing engagement."},
-      {owner: 'pm', text: 'Points the member to the governance guide on what to do after joining.', link: {label: 'After you join', to: `${GOV}/onboarding/after-joining`}},
+      {owner: 'pm', text: "Owns the member's people joining the technical working groups, and points them to the governance guide on what to do after joining.", link: {label: 'After you join', to: `${GOV}/onboarding/after-joining`}},
+      {owner: 'ed', also: ['marketing'], text: "Own the member's marketing engagement."},
     ],
     trouble: [],
   },

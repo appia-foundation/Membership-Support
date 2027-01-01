@@ -30,7 +30,7 @@ export default function StageMatrix() {
         </thead>
         <tbody>
           {STAGES.map((s, i) => {
-            const others = ['chair', 'org'].filter((r) => s.summary[r]);
+            const others = ['chair', 'org', 'marketing'].filter((r) => s.summary[r]);
             return (
               <React.Fragment key={s.id}>
                 <tr style={{'--stage': `var(--stage-${Math.min(i + 1, 5)})`}}>

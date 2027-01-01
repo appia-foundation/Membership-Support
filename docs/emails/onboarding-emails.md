@@ -5,7 +5,7 @@ title: Onboarding Emails
 
 ## O1. Welcome and onboarding request
 
-**From:** PM  **To:** Authorised signatory  **Cc:** ED, PMO
+**From:** PM  **To:** Authorised signatory  **Cc:** ED, Marketing team, PMO
 **When:** The same working day the agreement is fully executed.
 
 <details>
@@ -137,7 +137,7 @@ Hi all,
 | Logo | [received / pending] |
 | Publicity permission | [yes / no / pending] |
 
-Please coordinate with their PR contact on any announcement. **Do not publish or post anything until I confirm permission.**
+From here the marketing team owns the marketing side of onboarding [Organisation]. Please coordinate with their PR contact on any announcement, and copy [ED] on all marketing activity for this member. **Do not publish or post anything until I confirm permission.**
 
 Thanks,
 [PM]

@@ -129,7 +129,7 @@ Suggested targets for our side, for agreement at the January 2027 process meetin
 | --- | --- |
 | **Steering Committee** | Is told about each new member. Decides membership policy. **[TO CONFIRM whether it approves each new member.]** ([G2](reference/open-questions.md#g2)) |
 | **LF / JDF governance and legal contact** | Answers legal and governance questions and any request for an exception. Escalation only. |
-| **Marketing team** | Coordinates announcements and the member listing once publicity is agreed. A Linux Foundation marketing team supports Appia from 1 January 2027. |
+| **Marketing team** | Comes in at [Stage 5: Onboarding](process/onboarding.md). Owns the marketing side of onboarding once the member names its marketing lead, and copies the ED on all of it. With the ED, owns marketing engagement after joining. Supports Appia from 1 January 2027. |
 | **Linux Foundation finance** | Invoices, payment links, supplier and tax forms. |
 
 Owners throughout this page are proposed and reflect how the work is done today. **[TO CONFIRM]** ([T1](reference/open-questions.md#t1))

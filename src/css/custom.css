@@ -178,6 +178,7 @@ article .badge, .markdown strong { letter-spacing: 0; }
 .role--pmo { background: #0d9488; }
 .role--chair { background: #7c3aed; }
 .role--org { background: #d97706; }
+.role--marketing { background: #db2777; }
 [data-theme='dark'] {
   --stage-1: #c7d7f2;
   --stage-2: #9db8e6;
@@ -257,3 +258,5 @@ article .theme-admonition-caution:first-of-type > div:first-child { margin-botto
 .sharelinks { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.7rem 0 0.2rem; padding: 0.55rem 0.8rem; border-radius: 8px; font-size: 0.85rem; background: color-mix(in srgb, var(--role-org, #d97706) 10%, transparent); border: 1px dashed #d97706; }
 .sharelinks strong { margin-right: 0.3rem; }
 .sharelinks__pill { padding: 0.1rem 0.6rem; border-radius: 999px; border: 1px solid var(--ifm-color-emphasis-400); background: var(--ifm-background-surface-color); font-weight: 600; white-space: nowrap; }
+.cctag--marketing { color: #db2777; border-color: #db2777; }
+[data-theme='dark'] .cctag--marketing { color: #f472b6; border-color: #f472b6; }
