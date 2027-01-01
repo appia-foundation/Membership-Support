@@ -12,7 +12,7 @@ title: Links and Tools
 | Online application (AutoJoin). **Use this link.** | https://join.appiafoundation.org/ |
 | Where the AutoJoin link redirects to (LFX Member Enrollment) | https://enrollment.lfx.linuxfoundation.org/?project=appia-fund |
 | LFX Member Enrollment documentation | https://docs.linuxfoundation.org/lfx/member-enrollment |
-| Membership Agreement Package | [Full text](../membership-agreement.md) and [PDF](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf) |
+| Membership Agreement Package | [Full text](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement) and [PDF](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf) |
 | Appia governance and process guide | https://appia-foundation.github.io/governance_and_process/ |
 | White paper (executive summary) | https://appiafoundation.org/executive-summary |
 | GitHub organisation | https://github.com/appia-foundation |

@@ -10,7 +10,7 @@ Every item in this guide marked **TO CONFIRM**, with an identifier so other page
 | # | Question | Why it matters | Proposed owner |
 | --- | --- | --- | --- |
 | <span id="g1">G1</span> | Can a member be onboarded and take part before its fee is paid? | Applies to every new member | Executive Director, PM |
-| <span id="g2">G2</span> | Does the Steering Committee approve each new member, and can it delegate that? | [Charter §3](../membership-agreement.md#pc-3) requires its Approval | Executive Director, governance and legal contact |
+| <span id="g2">G2</span> | Does the Steering Committee approve each new member, and can it delegate that? | [Charter §3](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-3) requires its Approval | Executive Director, governance and legal contact |
 | <span id="g3">G3</span> | Is there a free tier for non-profits and universities? | The Join page shows one. The agreement does not. | Executive Director |
 | <span id="g4">G4</span> | How do Steering seats open up, and when? | Prospects are asking | Executive Director, governance and legal contact |
 | <span id="g5">G5</span> | What is the rule for observers: approval, circulation of names, number of meetings? | Prospects ask to sit in before joining | Executive Director |
@@ -41,6 +41,6 @@ The differences between the Join page and the agreement are set out in [Where th
 | --- | --- |
 | <span id="w1">W1</span> | Remove the Non-Profit and University tier from the Join page |
 | <span id="w2">W2</span> | Remove the drafting note on the Contributor tier |
-| <span id="w3">W3</span> | Link the Join page to the [Membership Agreement Package](../membership-agreement.md) |
+| <span id="w3">W3</span> | Link the Join page to the [Membership Agreement Package](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement) |
 
 Proposals to automate steps of the process are on the [Automation](automation.md) page.

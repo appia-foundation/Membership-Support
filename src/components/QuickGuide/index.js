@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
+import ShareLinks from '@site/src/components/ShareLinks';
 import StepList from '@site/src/components/StepList';
 import {ROLES, STAGES, stageIndex, stagePath} from '@site/src/data/stages';
 import styles from './styles.module.css';
@@ -18,6 +19,7 @@ export default function QuickGuide({stage}) {
         <div><span className={styles.k}>Done when</span><span className={styles.v}>{s.doneWhen}</span></div>
       </div>
       <div className={styles.body}><StepList steps={s.steps} /></div>
+      <ShareLinks items={s.share} />
       {s.trouble.length > 0 && (
         <div className={styles.trouble}>
           <strong>Watch for</strong>

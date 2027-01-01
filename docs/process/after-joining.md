@@ -22,8 +22,8 @@ The member-facing guide to what happens next is [After you join](https://appia-f
 
 | When | Action | Who |
 | --- | --- | --- |
-| A colleague or guest wants to join | [Reply](../emails/onboarding-emails.md#o10-adding-a-colleague-or-a-non-member-joining-a-meeting). A member's affiliates are covered by its membership ([Charter §22.10](../membership-agreement.md#pc-22-10)). | PM |
-| The member wants to leave | Withdrawal is by written notice to the Chairperson ([Charter §11.2](../membership-agreement.md#pc-11-2)). Fees are not refunded. | Chair, PMO |
+| A colleague or guest wants to join | [Reply](../emails/onboarding-emails.md#o10-adding-a-colleague-or-a-non-member-joining-a-meeting). A member's affiliates are covered by its membership ([Charter §22.10](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-22)). | PM |
+| The member wants to leave | Withdrawal is by written notice to the Chairperson ([Charter §11.2](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-11)). Fees are not refunded. | Chair, PMO |
 
 </details>
 
@@ -40,4 +40,4 @@ Review it every six months, and after any change to the levels, the agreement, t
 
 ## References
 
-[Charter §11.2, Withdrawal](../membership-agreement.md#pc-11-2) · [Charter §11.5, Good Standing](../membership-agreement.md#pc-11-5) · [Charter §22.2, Affiliate](../membership-agreement.md#pc-22-2) · [Executive Director tasks](../executive-director.md)
+[Charter §11.2, Withdrawal](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-11) · [Charter §11.5, Good Standing](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-11) · [Charter §22.2, Affiliate](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-22) · [Executive Director tasks](../executive-director.md)

@@ -73,7 +73,7 @@ Proposals only. None is built. "Draft" means an email prepared for a person to r
 | The first conversation with a prospect | Relationship, owned by the ED |
 | Validating an application | Judgement on entity, level and signatory |
 | Requests for changes or another signing route | Escalation to the governance and legal contact. See [Agreement](../process/agreement.md). |
-| The countersignature | The Chairperson signs for the Project ([Membership Agreement §2](../membership-agreement.md#ma-2)) |
+| The countersignature | The Chairperson signs for the Project ([Membership Agreement §2](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/membership-agreement-form#ma-2)) |
 | Anything needing a Steering Committee decision | See [Open questions](open-questions.md) |
 | Publishing an announcement | Only after publicity permission is recorded |
 

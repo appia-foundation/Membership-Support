@@ -28,7 +28,7 @@ To complete your onboarding, there are three steps.
 - **Company logo:** an SVG (preferred), or .ai, .eps or a high-resolution PNG, with the web address it should link to
 - **Publicity permission:** please confirm we may show your logo on the Appia website and announce your membership on our website and social media
 
-**Step 2: Ask your colleagues to register.** Each person taking part should complete the registration form: [registration form link]. They will need a Linux Foundation ID (LFID). Once they have registered, they will get access to GitHub, the shared drives, Slack and the meeting series they choose.
+**Step 2: Ask your colleagues to register.** Each person taking part should complete the registration form: [registration form link]. They will need a Linux Foundation ID (LFID). Once they have registered, they will get access to GitHub, the shared drives, Slack and the meeting series they choose. The steps for each person are in [After you join](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/after-joining).
 
 **Step 3 (optional): Tell your story.** We would love to feature [Organisation] on the website. If someone is open to a short written interview with our editor, I will send details separately.
 
@@ -163,7 +163,7 @@ Thank you for registering. I have set up your access as follows:
 - Slack: [invitation sent]
 - Meeting series and mailing lists: [list]
 
-If anything has not arrived within two working days, please let me know. A short getting started guide is [here / attached].
+If anything has not arrived within two working days, please let me know. To get started, read the [Technical orientation](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/technical-orientation) and the [ground rules](https://appia-foundation.github.io/membership_and_governance/docs/getting-started#ground-rules).
 
 Regards,
 [PM]

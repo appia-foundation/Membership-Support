@@ -22,7 +22,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 | --- | --- |
 | No access until the agreement is fully executed. | Standing practice. The onboarding emails have said this since May 2026. |
 | Whether a member can take part before its fee is paid. | **[TO CONFIRM]** ([G1](../reference/open-questions.md#g1)) Open question. Do not tell a member either way. |
-| The Project may use a member's name and logo to identify it as a member, subject to the member's branding guidelines ([Charter §13.1](../membership-agreement.md#pc-13-1)). | We still ask for permission before any announcement. |
+| The Project may use a member's name and logo to identify it as a member, subject to the member's branding guidelines ([Charter §13.1](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-13)). | We still ask for permission before any announcement. |
 
 </details>
 
@@ -81,4 +81,4 @@ HubSpot holds the registration submissions. The registration form has failed for
 
 ## References
 
-[Charter §13.1, Participant Name or Marks](../membership-agreement.md#pc-13-1) · [Charter §22.10, Member](../membership-agreement.md#pc-22-10) · [Registration form faults](../reference/links.md) · [Onboarding emails](../emails/onboarding-emails.md)
+[Charter §13.1, Participant Name or Marks](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-13) · [Charter §22.10, Member](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-22) · [Registration form faults](../reference/links.md) · [Onboarding emails](../emails/onboarding-emails.md)

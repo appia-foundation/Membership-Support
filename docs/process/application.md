@@ -46,7 +46,7 @@ After submission: on approval the Authorized Signatory receives the agreement by
 | Level matches what was discussed | The fee follows the level |
 | Authorized Signatory can bind the organisation | The agreement is routed to this person by DocuSign |
 | Primary Contact and Billing Contact are filled in | The Primary Contact receives official notices and votes. The Billing Contact receives the invoice. |
-| Linux Foundation membership is in place (Steering and General) | [Charter §4](../membership-agreement.md#pc-4) requires it |
+| Linux Foundation membership is in place (Steering and General) | [Charter §4](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-4) requires it |
 | Whether Steering Committee approval is needed | **[TO CONFIRM]** ([G2](../reference/open-questions.md#g2)) See [Open questions](../reference/open-questions.md) |
 
 If anything is missing, ask the applicant. Never forward an incomplete application.
@@ -87,4 +87,4 @@ If anything is missing, ask the applicant. Never forward an incomplete applicati
 
 ## References
 
-[LFX Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment) · [Charter §3, Project Initiation](../membership-agreement.md#pc-3) · [Charter §4, Project Sponsorship](../membership-agreement.md#pc-4) · [Tracker statuses](../reference/tracker.md#statuses) · [Links and tools](../reference/links.md)
+[LFX Member Enrollment documentation](https://docs.linuxfoundation.org/lfx/member-enrollment) · [Charter §3, Project Initiation](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-3) · [Charter §4, Project Sponsorship](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-4) · [Tracker statuses](../reference/tracker.md#statuses) · [Links and tools](../reference/links.md)

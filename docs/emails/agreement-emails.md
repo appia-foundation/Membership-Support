@@ -48,7 +48,7 @@ You should have received the Appia Foundation Membership Agreement and Project S
 
 A few points:
 
-- The agreement is the same for every member and is signed as is, with no changes.
+- The agreement is the same for every member and is signed as is, with no changes. There are three areas to sign: [Walk through the agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/what-you-sign).
 - The annual participation fee is [amount] for [level]. It is due within 30 days of signing and is invoiced by the Linux Foundation.
 - Once you have signed, the Chair of the Steering Committee countersigns for the Project, and we will confirm when the agreement is in force.
 
@@ -96,7 +96,7 @@ Thank you for sharing your team's feedback. I understand the need for your legal
 
 The Appia Membership Agreement is the same for every member, and all members have signed it as is, so that everyone participates on the same terms. We are not able to agree amendments or side letters.
 
-[Optional, for their legal team: The agreement and the Linux Foundation's governing documents are available at [link]. Other organisations that are members of many Linux Foundation projects have signed these standard agreements.]
+[Optional, for their legal team: Our member guide explains [why the agreement is signed as is](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement#signed-as-is) and the [intellectual property terms](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/intellectual-property). Other organisations that are members of many Linux Foundation projects have signed these standard agreements.]
 
 I am happy to set up a call between your legal team and ours to answer questions on how it works. Would that help?
 

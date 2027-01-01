@@ -1,6 +1,7 @@
 import React, {useEffect, useRef, useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
+import ShareLinks from '@site/src/components/ShareLinks';
 import StepList from '@site/src/components/StepList';
 import {ROLES, STAGES, stagePath} from '@site/src/data/stages';
 import styles from './styles.module.css';
@@ -47,6 +48,7 @@ export default function StageExplorer() {
             <span><strong>Done when:</strong> {s.doneWhen}</span>
           </div>
           <StepList steps={s.steps} />
+          <ShareLinks items={s.share} />
           <div className={styles.panelFoot}>
             <span className={styles.key}><span className="cctag">cc ED</span> the ED is copied for awareness; the step belongs to the role shown.</span>
             <Link className="button button--primary button--sm" to={stagePath(s.id)}>More detail on Stage {sel + 1} →</Link>

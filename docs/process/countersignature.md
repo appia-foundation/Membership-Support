@@ -36,11 +36,11 @@ Who signs which document is set out in [Stage 3: What is signed, and by whom](ag
 | The Chair... | Notes |
 | --- | --- |
 | Countersigns when DocuSign sends the agreement | DocuSign sends its own reminders |
-| Is covered by the Vice Chair during the Chair's absence | The Chairperson may delegate responsibilities ([Charter §6.2](../membership-agreement.md#pc-6-2)). **[TO CONFIRM that the delegation is recorded.]** ([T8](../reference/open-questions.md#t8)) |
+| Is covered by the Vice Chair during the Chair's absence | The Chairperson may delegate responsibilities ([Charter §6.2](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-6)). **[TO CONFIRM that the delegation is recorded.]** ([T8](../reference/open-questions.md#t8)) |
 | Raises any concern about an organisation before signing | With the Executive Director |
 
 </details>
 
 ## References
 
-[Membership Agreement §2](../membership-agreement.md#ma-2) · [Signature block](../membership-agreement.md#ma-signature) · [Charter §6.2, Chairperson](../membership-agreement.md#pc-6-2) · [Roles](../executive-director.md)
+[Membership Agreement §2](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/membership-agreement-form#ma-2) · [Signature block](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/membership-agreement-form#ma-signature) · [Charter §6.2, Chairperson](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-6) · [Roles](../executive-director.md)

@@ -28,7 +28,7 @@ The ED also takes any membership policy question to the Steering Committee. See 
 | --- | --- |
 | 1 | The PM is the contact for joining and will send the steps. |
 | 2 | The organisation applies online. The agreement then goes to its signatory by DocuSign. |
-| 3 | The [agreement](membership-agreement.md) is the same for every member and is signed as is. It cannot be changed and there are no side letters. |
+| 3 | The [agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement) is the same for every member and is signed as is. It cannot be changed and there are no side letters. |
 | 4 | There are three levels: Steering ($50,000), General ($25,000) and Contributor ($1,000) a year. Steering and General also need Linux Foundation membership. See [Levels and fees](reference/membership-levels.md). |
 
 **How the ED is kept informed**
@@ -38,8 +38,8 @@ The ED also takes any membership policy question to the Steering Committee. See 
 | Whether an organisation has applied | Automated message on submission (requested) | <span className="role role--pm">PM</span> |
 | Whether an agreement is fully executed | Automated message on full execution (requested) | <span className="role role--pm">PM</span> |
 | Where an application stands | The [HubSpot board for Appia](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia), or the weekly or fortnightly status report (both requested) | <span className="role role--pm">PM</span> |
-| What the agreement or Charter means, or a request for an exception | The [Membership Agreement](membership-agreement.md) | The governance and legal contact, through the <span className="role role--pm">PM</span> |
-| Membership policy | [Charter §6.7, Policies](membership-agreement.md#pc-6-7) and [Open questions](reference/open-questions.md) | Steering Committee |
+| What the agreement or Charter means, or a request for an exception | The [Membership Agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement) | The governance and legal contact, through the <span className="role role--pm">PM</span> |
+| Membership policy | [Charter §6.7, Policies](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-6) and [Open questions](reference/open-questions.md) | Steering Committee |
 
 **Working assumption.** If the ED has received no notification, nothing has been submitted. The one exception is an organisation that signs outside LFX AutoJoin, through its own process. In that case the PM or PMO tells the ED and passes on any later updates. Until the automated messages are in place, the PM confirms each submission and each closure to the ED by email.
 

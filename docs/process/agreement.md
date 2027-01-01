@@ -66,4 +66,4 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 
 ## References
 
-[Package instructions](../membership-agreement.md#package-instructions) · [Membership Agreement §2](../membership-agreement.md#ma-2) · [Project Sponsorship Agreement](../membership-agreement.md#project-sponsorship-agreement) · [Payment terms](../reference/membership-levels.md) · [FAQ](../reference/faq.md)
+[Package instructions](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/membership-agreement-form#instructions) · [Membership Agreement §2](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/membership-agreement-form#ma-2) · [Project Sponsorship Agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/sponsorship-agreement) · [Payment terms](../reference/membership-levels.md) · [FAQ](../reference/faq.md)

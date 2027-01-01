@@ -253,3 +253,7 @@ article .theme-admonition-caution:first-of-type > div:first-child { margin-botto
 .steplist__owners { display: inline-flex; gap: 0.25rem; flex: 0 0 auto; }
 .cctag { display: inline-block; margin-left: 0.45rem; padding: 0 0.45rem; border-radius: 999px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; color: #16a34a; border: 1px solid #16a34a; }
 [data-theme='dark'] .cctag { color: #4ade80; border-color: #4ade80; }
+
+.sharelinks { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.7rem 0 0.2rem; padding: 0.55rem 0.8rem; border-radius: 8px; font-size: 0.85rem; background: color-mix(in srgb, var(--role-org, #d97706) 10%, transparent); border: 1px dashed #d97706; }
+.sharelinks strong { margin-right: 0.3rem; }
+.sharelinks__pill { padding: 0.1rem 0.6rem; border-radius: 999px; border: 1px solid var(--ifm-color-emphasis-400); background: var(--ifm-background-surface-color); font-weight: 600; white-space: nowrap; }

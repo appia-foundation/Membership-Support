@@ -25,6 +25,8 @@ Three things to know at the start:
 - The agreement is the same for every member and is signed as is. It cannot be changed and we do not agree side letters.
 - There are three membership levels: Steering, General and Contributor. Steering and General also require Linux Foundation membership.
 
+Our member guide sets this out in full: [what Appia is](https://appia-foundation.github.io/membership_and_governance/docs/discover/what-is-appia), [why organisations join](https://appia-foundation.github.io/membership_and_governance/docs/discover/why-join), the [membership levels and fees](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/membership-levels) and the [Membership Agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement).
+
 I remain your contact for anything about the Foundation's work and direction.
 
 Best regards,
@@ -77,14 +79,14 @@ Thank you for your interest in the Appia Foundation. I'm [PM], the Linux Foundat
 
 **How joining works**
 
-1. **Review the Membership Agreement Package.** It is on our website: [link]. It sets out the terms and the three membership levels (Steering, General and Contributor), with their annual fees.
-2. **Apply online.** Use the online application here: https://join.appiafoundation.org/ You will be asked for your organisation's details, the level you are joining at, and three contacts: an authorised signatory, a primary contact and a billing contact.
+1. **Review the Membership Agreement.** Our member guide [explains the agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement), the [intellectual property terms](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/intellectual-property) and the three [membership levels and fees](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/membership-levels). Your legal team can start here.
+2. **Apply online.** Use the online application here: https://join.appiafoundation.org/ You will be asked for your organisation's details, the level you are joining at, and three contacts: an authorised signatory, a primary contact and a billing contact. [What to have ready](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/joining#have-ready).
 3. **We review your application and send the agreement.** Once we have validated your application, the agreement is sent to your authorised signatory by DocuSign.
 4. **You review and sign.** Your legal team may want to review it first. That is expected.
 5. **The Chair countersigns.** The Appia Steering Committee Chair countersigns for the Project, and the agreement is then in force.
 6. **We onboard you.** We will ask you to confirm a project lead, send a logo and publicity permission, and have your colleagues register for access to GitHub, the shared drives and Slack.
 
-**One important point.** The Membership Agreement is the same for every member and is signed as is. It cannot be changed, and we do not agree side letters. All of our members signed the same agreement, so that everyone works on the same terms and conditions. This is described on the website: [link].
+**One important point.** The Membership Agreement is the same for every member and is signed as is. It cannot be changed, and we do not agree side letters. All of our members signed the same agreement, so that everyone works on the same terms and conditions. This is explained here: [Signed as is, by every member](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement#signed-as-is).
 
 [If Steering or General: These levels also require Linux Foundation membership. [Organisation] [is already / does not appear to be] a Linux Foundation member. [Next step or link.]]
 
@@ -94,6 +96,8 @@ Kind regards,
 [PM]
 
 </details>
+
+**Use the member guide first.** The [membership and governance site](https://appia-foundation.github.io/membership_and_governance/docs/getting-started) now covers what the attachments used to: send its links in place of copies.
 
 **Extras that have been sent with the joining pack.** Recent emails have also attached the Governance Summary, the Launch White Paper, the Membership Tiers document and a one-page "internal support" note for the applicant to use inside their own organisation. **[TO CONFIRM: put the current versions on the website and link to them here, rather than attaching copies.]**
 

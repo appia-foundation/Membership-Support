@@ -3,6 +3,10 @@ sidebar_position: 3
 title: FAQ
 ---
 
+:::info Member-facing version
+For organisations, send the [member FAQ](https://appia-foundation.github.io/membership_and_governance/docs/reference/faq). The answers below are the team's wording for replies.
+:::
+
 Standard answers. Click a question to open it.
 
 ## From applicants
@@ -36,7 +40,7 @@ You do. A member keeps the copyright in its contribution and grants the Project 
 
 </summary>
 
-In this guide: the [full text](../membership-agreement.md), or the [PDF (27 pages)](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf). It contains the Membership Agreement, Project Charter, Working Group Charter and Project Sponsorship Agreement. It is not yet linked from the Appia website. **[TO CONFIRM which link the joining pack should use.]**
+In this guide: the [full text](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement), or the [PDF (27 pages)](/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf). It contains the Membership Agreement, Project Charter, Working Group Charter and Project Sponsorship Agreement. It is not yet linked from the Appia website. **[TO CONFIRM which link the joining pack should use.]**
 
 </details>
 
@@ -159,7 +163,7 @@ Do not offer or agree a deed, side letter or assignment. They change the agreeme
 
 </summary>
 
-**[TO CONFIRM]** ([G2](open-questions.md#g2)) The Charter says new parties join "upon Approval of the Steering Committee" ([Charter §3](../membership-agreement.md#pc-3)). How that approval is given, or delegated, is not documented. Do not tell applicants they have been "approved".
+**[TO CONFIRM]** ([G2](open-questions.md#g2)) The Charter says new parties join "upon Approval of the Steering Committee" ([Charter §3](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-3)). How that approval is given, or delegated, is not documented. Do not tell applicants they have been "approved".
 
 </details>
 

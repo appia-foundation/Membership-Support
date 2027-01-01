@@ -6,6 +6,9 @@ const P = '/docs/emails/prospect-emails';
 const A = '/docs/emails/agreement-emails';
 const O = '/docs/emails/onboarding-emails';
 
+// The member-facing guide. Stages link to it instead of repeating it.
+export const GOV = 'https://appia-foundation.github.io/membership_and_governance/docs';
+
 export const ROLES = {
   ed: {label: 'ED', long: 'Executive Director'},
   pm: {label: 'PM', long: 'Appia PM'},
@@ -14,6 +17,7 @@ export const ROLES = {
   org: {label: 'Organisation', long: 'Applicant organisation'},
 };
 
+// Stage field `share`: pages on the membership and governance site to send the organisation at this stage.
 // Step fields:
 //   owner  who does the step (a key of ROLES)
 //   also   other roles that share it, e.g. ['pmo']
@@ -23,6 +27,7 @@ export const ROLES = {
 export const STAGES = [
   {
     id: 'enquiry',
+    share: [{label: 'What is Appia?', to: `${GOV}/discover/what-is-appia`}, {label: 'Why join?', to: `${GOV}/discover/why-join`}, {label: 'Membership levels and fees', to: `${GOV}/onboarding/membership-levels`}, {label: 'Start here: the member journey', to: `${GOV}/getting-started`}],
     title: 'Enquiry',
     lead: 'pm',
     when: 'Reply within 2 working days',
@@ -43,6 +48,7 @@ export const STAGES = [
   },
   {
     id: 'application',
+    share: [{label: 'How joining and signing work', to: `${GOV}/onboarding/joining`}, {label: 'What to have ready', to: `${GOV}/onboarding/joining#have-ready`}, {label: 'Understanding the agreement', to: `${GOV}/membership-agreement`}],
     title: 'Application',
     lead: 'pm',
     when: 'Check the Project Team mailbox every working day',
@@ -64,6 +70,7 @@ export const STAGES = [
   },
   {
     id: 'agreement',
+    share: [{label: 'Walk through the agreement', to: `${GOV}/membership-agreement/what-you-sign`}, {label: 'Signed as is', to: `${GOV}/membership-agreement#signed-as-is`}, {label: 'Intellectual property', to: `${GOV}/membership-agreement/intellectual-property`}, {label: 'FAQ', to: `${GOV}/reference/faq`}],
     title: 'Agreement',
     lead: 'pmo',
     when: 'Check in after 1 week, then every 2 weeks',
@@ -86,6 +93,7 @@ export const STAGES = [
   },
   {
     id: 'countersignature',
+    share: [{label: 'How signing works', to: `${GOV}/membership-agreement#how-signing-works`}],
     title: 'Countersignature',
     lead: 'chair',
     when: 'Handled by DocuSign as soon as the organisation signs',
@@ -103,6 +111,7 @@ export const STAGES = [
   },
   {
     id: 'onboarding',
+    share: [{label: 'After you join', to: `${GOV}/onboarding/after-joining`}, {label: 'Technical orientation', to: `${GOV}/onboarding/technical-orientation`}, {label: 'Working Groups and committees', to: `${GOV}/governance/working-groups`}],
     title: 'Onboarding',
     lead: 'pm',
     when: 'Start when the fully executed notification arrives',
@@ -123,6 +132,7 @@ export const STAGES = [
   },
   {
     id: 'after-joining',
+    share: [{label: 'Governance overview', to: `${GOV}/governance/overview`}, {label: 'Decision making', to: `${GOV}/governance/decision-making`}, {label: 'Technical orientation', to: `${GOV}/onboarding/technical-orientation`}],
     title: 'After joining',
     lead: 'pm',
     when: 'Once the member has access',
@@ -131,7 +141,7 @@ export const STAGES = [
     steps: [
       {owner: 'pm', text: "Owns the member's people joining the technical working groups."},
       {owner: 'ed', text: "With the marketing team, owns the member's marketing engagement."},
-      {owner: 'pm', text: 'Points the member to the governance guide on what to do after joining.', link: {label: 'After you join', to: 'https://appia-foundation.github.io/membership_and_governance/docs/onboarding/after-joining'}},
+      {owner: 'pm', text: 'Points the member to the governance guide on what to do after joining.', link: {label: 'After you join', to: `${GOV}/onboarding/after-joining`}},
     ],
     trouble: [],
   },

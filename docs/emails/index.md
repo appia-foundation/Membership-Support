@@ -13,7 +13,7 @@ The [six ground rules](../getting-started.md#six-ground-rules) apply, including 
 | **Address the right person** | Agreements go to the authorised signatory, with the applicant copied. Take addresses from the application. |
 | **Name the owner** | Say who the applicant should write to. |
 | **Fill every [square bracket]** | Delete any guidance before sending. |
-| **Link, do not attach** | Point to the [Membership Agreement Package](../membership-agreement.md) so everyone has the same version. |
+| **Link, do not attach** | Point to the [Membership Agreement Package](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement) so everyone has the same version. |
 | **Never promise** | A change to the agreement, a fee waiver or a free tier. See [Open questions](../reference/open-questions.md). |
 | **Offer a call and state your time zone** | Or link to a booking page. |
 
