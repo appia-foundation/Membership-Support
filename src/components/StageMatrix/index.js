@@ -45,9 +45,9 @@ export default function StageMatrix() {
                     </span>
                   </th>
                   {COLS.map((r) => (
-                    <td key={r} className={clsx(role && role !== r && styles.dim, s.lead === r && styles.lead)}>
+                    <td key={r} className={clsx(role && role !== r && styles.dim, s.lead.includes(r) && styles.lead)}>
                       {s.summary[r] || <span className={styles.none}>–</span>}
-                      {s.lead === r && <span className={styles.leadTag}>Lead</span>}
+                      {s.lead.includes(r) && <span className={styles.leadTag}>Owner</span>}
                     </td>
                   ))}
                   <td className={clsx(role && styles.dim)}>

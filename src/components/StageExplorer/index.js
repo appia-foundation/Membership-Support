@@ -27,7 +27,7 @@ export default function StageExplorer() {
             <span className={styles.stageTitle}>{st.title}</span>
             <span className={styles.stageGoal}>{st.goal}</span>
             <span className={styles.stageLead}>
-              <span className={`role role--${st.lead}`}>{ROLES[st.lead].label}</span>
+              {st.lead.map((r) => <span key={r} className={`role role--${r}`}>{ROLES[r].label}</span>)}
               <span className={styles.count}>{st.steps.length} steps</span>
               <span className={styles.open}>{sel === i ? 'Close' : 'Show steps'}</span>
             </span>

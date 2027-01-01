@@ -13,7 +13,7 @@ export default function QuickGuide({stage}) {
   return (
     <div className={styles.guide} style={{'--stage': `var(--stage-${Math.min(i + 1, 5)})`}}>
       <div className={styles.meta}>
-        <div><span className={styles.k}>Lead</span><span className={styles.v}><span className={`role role--${s.lead}`}>{ROLES[s.lead].label}</span></span></div>
+        <div><span className={styles.k}>Owners</span><span className={styles.v}>{s.lead.map((r) => <span key={r} className={`role role--${r}`} style={{marginRight: '0.3rem'}}>{ROLES[r].label}</span>)}</span></div>
         <div><span className={styles.k}>When</span><span className={styles.v}>{s.when}</span></div>
         <div><span className={styles.k}>Goal</span><span className={styles.v}>{s.goal}</span></div>
         <div><span className={styles.k}>Done when</span><span className={styles.v}>{s.doneWhen}</span></div>

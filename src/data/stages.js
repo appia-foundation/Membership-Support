@@ -23,6 +23,7 @@ export const ROLES = {
 // Stage field `share`: pages on the membership and governance site to send the organisation at this stage.
 // Stage field `summary`: one line per role on what it does in the stage (process overview).
 // Stage field `memberGuide`: the matching steps in the member guide.
+// Stage field `lead`: the roles that own the stage, main owner first.
 // Step fields:
 //   owner  who does the step (a key of ROLES)
 //   also   other roles that share it, e.g. ['pmo']
@@ -36,7 +37,7 @@ export const STAGES = [
     memberGuide: {label: 'Step 1', to: `${GOV}/onboarding/membership-levels`},
     share: [{label: 'What is Appia?', to: `${GOV}/discover/what-is-appia`}, {label: 'Why join?', to: `${GOV}/discover/why-join`}, {label: 'Membership levels and fees', to: `${GOV}/onboarding/membership-levels`}, {label: 'Start here: the member journey', to: `${GOV}/getting-started`}],
     title: 'Enquiry',
-    lead: 'pm',
+    lead: ['ed', 'pm', 'pmo'],
     when: 'Reply within 2 working days',
     goal: 'Give every interested organisation a fast, consistent answer and a named owner.',
     doneWhen: 'The joining pack is sent and the organisation is in the Org enquiries tracker.',
@@ -59,7 +60,7 @@ export const STAGES = [
     memberGuide: {label: 'Steps 2 and 3', to: `${GOV}/onboarding/joining`},
     share: [{label: 'How joining and signing work', to: `${GOV}/onboarding/joining`}, {label: 'What to have ready', to: `${GOV}/onboarding/joining#have-ready`}, {label: 'Understanding the agreement', to: `${GOV}/membership-agreement`}],
     title: 'Application',
-    lead: 'pm',
+    lead: ['pm', 'pmo'],
     when: 'Check the Project Team mailbox every working day',
     goal: 'Turn a submitted application into a validated request the PMO can act on.',
     doneWhen: 'The application is validated and the PMO has been asked to issue the agreement.',
@@ -85,7 +86,7 @@ export const STAGES = [
     memberGuide: {label: 'Steps 4 and 5', to: `${GOV}/membership-agreement/what-you-sign`},
     share: [{label: 'Walk through the agreement', to: `${GOV}/membership-agreement/what-you-sign`}, {label: 'Signed as is', to: `${GOV}/membership-agreement#signed-as-is`}, {label: 'Intellectual property', to: `${GOV}/membership-agreement/intellectual-property`}, {label: 'FAQ', to: `${GOV}/reference/faq`}],
     title: 'Agreement',
-    lead: 'pmo',
+    lead: ['pmo'],
     when: 'Check in after 1 week, then every 2 weeks',
     goal: 'Get the right agreement to the right person and keep it moving without pressure.',
     doneWhen: 'The organisation has signed.',
@@ -110,7 +111,7 @@ export const STAGES = [
     memberGuide: {label: 'Steps 6 and 7', to: `${GOV}/membership-agreement#how-signing-works`},
     share: [{label: 'How signing works', to: `${GOV}/membership-agreement#how-signing-works`}],
     title: 'Countersignature',
-    lead: 'chair',
+    lead: ['chair'],
     when: 'Handled by DocuSign as soon as the organisation signs',
     goal: 'The agreement is countersigned and the membership takes effect.',
     doneWhen: 'The agreement is fully executed. The organisation is now a member.',
@@ -130,7 +131,7 @@ export const STAGES = [
     memberGuide: {label: 'Steps 8 and 9', to: `${GOV}/onboarding/after-joining`},
     share: [{label: 'After you join', to: `${GOV}/onboarding/after-joining`}, {label: 'Technical orientation', to: `${GOV}/onboarding/technical-orientation`}, {label: 'Working Groups and committees', to: `${GOV}/governance/working-groups`}],
     title: 'Onboarding',
-    lead: 'pm',
+    lead: ['ed', 'pm', 'marketing'],
     when: 'Start when the fully executed notification arrives',
     goal: "The member has named contacts, is announced as agreed, and its people have access.",
     doneWhen: 'Contacts are confirmed and access is granted.',
@@ -154,7 +155,7 @@ export const STAGES = [
     memberGuide: {label: 'After you join', to: `${GOV}/onboarding/after-joining`},
     share: [{label: 'Governance overview', to: `${GOV}/governance/overview`}, {label: 'Decision making', to: `${GOV}/governance/decision-making`}, {label: 'Technical orientation', to: `${GOV}/onboarding/technical-orientation`}],
     title: 'After joining',
-    lead: 'pm',
+    lead: ['ed', 'pm', 'marketing'],
     when: 'Once the member has access',
     goal: 'The member takes part, and knows what is expected of it.',
     doneWhen: 'Someone from the member is active in a working group.',
