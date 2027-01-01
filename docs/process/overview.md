@@ -11,6 +11,19 @@ Every stage and step on one page. Colours show who owns each step. Pick a role t
 
 <JourneyBoard />
 
+## How this maps to the member guide
+
+Organisations see joining as [nine steps](https://appia-foundation.github.io/membership_and_governance/#how-joining-works) on the membership and governance site. Those are the same journey as the six stages here, seen from the organisation's side.
+
+| Stage in this guide | Steps in the member guide |
+| --- | --- |
+| 1. Enquiry | 1. Review the agreement and levels |
+| 2. Application | 2. Apply online · 3. Application reviewed |
+| 3. Agreement | 4. Agreement sent by DocuSign · 5. Signatory signs |
+| 4. Countersignature | 6. Countersigned · 7. Fully executed |
+| 5. Onboarding | 8. Welcome and onboarding · 9. Participants get access |
+| 6. After joining | After step 9: [After you join](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/after-joining) |
+
 ## Timing
 
 :::note The organisation's legal review

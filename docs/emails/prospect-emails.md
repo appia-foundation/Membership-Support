@@ -17,7 +17,7 @@ Hi [Name],
 
 It was good to talk [on date / at event]. We would be delighted to have [Organisation] as a member.
 
-On the mechanics of joining, I am connecting you with [PM], the Linux Foundation lead for Appia, who is copied here with [PMO] from Linux Foundation membership operations. [PM] is your contact for the joining process and will send you the steps.
+On the mechanics of joining, I am connecting you with [PM], the Appia PM, who is copied here with [PMO] from the Appia PMO. [PM] is your contact for the joining process and will send you the steps.
 
 Three things to know at the start:
 
@@ -34,7 +34,7 @@ Best regards,
 
 </details>
 
-## P1. Handoff to the LF team
+## P1. Handoff to the PM and PMO
 
 **From:** ED  **To:** PM, PMO
 **When:** The ED passes on an enquiry without writing to the organisation, for example after a call.
@@ -75,7 +75,7 @@ Thanks,
 
 Hi [Name],
 
-Thank you for your interest in the Appia Foundation. I'm [PM], the Linux Foundation lead for Appia, and I'll be your point of contact for joining. [ED] and [PMO] are copied so everyone on our side is in the picture.
+Thank you for your interest in the Appia Foundation. I'm [PM], the Appia PM, and I'll be your point of contact for joining. [ED] and [PMO] are copied so everyone on our side is in the picture.
 
 **How joining works**
 

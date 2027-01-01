@@ -46,7 +46,7 @@ The ED also takes any membership policy question to the Steering Committee. See 
 </TabItem>
 <TabItem value="pm" label="PM roles and responsibilities">
 
-**The PM owns the joining process**: the single point of contact for the organisation, the tracker, validation, onboarding and access. The PM is the Linux Foundation programme manager for Appia.
+**The PM owns the joining process**: the single point of contact for the organisation, the tracker, validation, onboarding and access.
 
 <RoleSteps role="pm" />
 
@@ -55,7 +55,7 @@ The PM also reviews the [tracker](reference/tracker.md) against HubSpot each wee
 </TabItem>
 <TabItem value="pmo" label="PMO roles and responsibilities">
 
-**The PMO owns the paperwork and the records**: agreements, DocuSign, HubSpot and invoicing. The PMO is Linux Foundation membership operations.
+**The PMO owns the paperwork and the records**: agreements, DocuSign, HubSpot and invoicing.
 
 <RoleSteps role="pmo" />
 

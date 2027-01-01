@@ -24,8 +24,8 @@ Each template has a **Copy email** and a **Copy subject** button. Open "Show the
 | Short form | Who |
 | --- | --- |
 | ED | Appia Foundation Executive Director |
-| PM | Linux Foundation programme manager for Appia |
-| PMO | Linux Foundation membership operations |
+| PM | Appia PM |
+| PMO | Appia PMO |
 | Chair | Appia Chair (Vice Chair during the Chair's absence) |
 
 ## Index
@@ -35,7 +35,7 @@ Each template has a **Copy email** and a **Copy subject** button. Open "Show the
 | # | Email | From | To | Cc |
 | --- | --- | --- | --- | --- |
 | P0 | Introduction to the PM | ED | Prospect | PM, PMO |
-| P1 | Handoff to the LF team (internal) | ED | PM, PMO | |
+| P1 | Handoff to the PM and PMO (internal) | ED | PM, PMO | |
 | P2 | Joining pack | PM or PMO | Prospect | ED |
 | P3 | Follow-up after the joining pack | PM | Prospect | ED, PMO |
 | P4 | Application received | PM | Applicant | ED, PMO |

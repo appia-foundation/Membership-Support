@@ -11,7 +11,7 @@ The single place that says how an organisation joins the Appia Foundation: the s
 
 | | |
 | --- | --- |
-| **Who it is for** | The Executive Director (ED), the Linux Foundation programme manager for Appia (PM) and Linux Foundation membership operations (PMO). The Appia Chair for countersignature. |
+| **Who it is for** | The Executive Director (ED), the Appia PM and the Appia PMO. The Appia Chair for countersignature. |
 | **What it covers** | First contact, application, agreement, countersignature, onboarding and the first 90 days. |
 | **Status** | Draft. Anything marked **TO CONFIRM** is not yet agreed. All of them are listed in [Open questions](reference/open-questions.md). |
 | **Based on** | The Membership Agreement Package (JDF v6.0 APPIA 1.0, 2 April 2026), the Appia website and how the team has handled joiners so far. |
@@ -37,8 +37,8 @@ The single place that says how an organisation joins the Appia Foundation: the s
 | Term | Meaning |
 | --- | --- |
 | **ED** | Executive Director. Owns the relationship with prospects and members. |
-| **PM** | The Linux Foundation programme manager for Appia. Owns the joining process, the tracker and onboarding. |
-| **PMO** | Linux Foundation membership operations. Owns agreements, DocuSign, HubSpot records and invoicing. |
+| **PM** | The Appia PM. Owns the joining process, the tracker and onboarding. |
+| **PMO** | The Appia PMO. Owns agreements, DocuSign, HubSpot records and invoicing. |
 | **The three** | ED, PM and PMO together. |
 | **Appia Chair** | The Chairperson of the Steering Committee ([Charter §6.2](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/project-charter#pc-6)), who countersigns for the Project. The Vice Chair countersigns during the Chair's absence. |
 | **Package** | The [Membership Agreement Package](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement): Membership Agreement, Project Charter, Working Group Charter, appendices and Project Sponsorship Agreement. |
