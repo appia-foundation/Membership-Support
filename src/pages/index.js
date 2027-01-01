@@ -26,10 +26,10 @@ function HomepageHeader() {
       <div className="container">
         <p className={styles.eyebrow}>Appia Foundation</p>
         <Heading as="h1" className="hero__title">
-          Membership Support
+          How an organisation joins
         </Heading>
         <p className="hero__subtitle">
-          How an organisation joins the Appia Foundation, and who does what at each stage.
+          The six stages of joining the Appia Foundation, and who does what at each one.
           Draft for review in January 2027.
         </p>
       </div>
@@ -58,7 +58,7 @@ function GoTo() {
 export default function Home() {
   return (
     <Layout
-      title="Membership Support"
+      title="How an organisation joins"
       description="How an organisation joins the Appia Foundation: the stages, who owns each step and the emails to send.">
       <HomepageHeader />
       <main className={styles.layout}>

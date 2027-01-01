@@ -3,18 +3,27 @@ import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import {ROLES} from '@site/src/data/stages';
 
+// True when a role owns or shares a step.
+export const involves = (step, role) => step.owner === role || (step.also || []).includes(role);
+
 // One numbered list of steps with owner badges. Shared by every view.
 export default function StepList({steps, filter = 'all', compact = false, showEmails = true}) {
   return (
     <ol className={clsx('steplist', compact && 'steplist--compact')}>
       {steps.map((s, i) => (
-        <li key={s.text} className={clsx(filter !== 'all' && filter !== s.owner && 'steplist__dim')}>
+        <li key={s.text} className={clsx(filter !== 'all' && !involves(s, filter) && 'steplist__dim')}>
           <span className="steplist__n">{i + 1}</span>
-          <span className={`role role--${s.owner}`}>{ROLES[s.owner].label}</span>
+          <span className="steplist__owners">
+            {[s.owner, ...(s.also || [])].map((o) => <span key={o} className={`role role--${o}`}>{ROLES[o].label}</span>)}
+          </span>
           <span className="steplist__text">
             {s.text}
             {s.auto === 'yes' && <span className="autotag" title="Happens automatically today">⚙ Automated</span>}
             {s.auto === 'requested' && <span className="autotag autotag--req" title="Requested from the PMO. Not yet in place.">⚙ Requested</span>}
+            {s.cc && <span className="cctag" title={`${ROLES[s.cc].long} is copied for awareness`}>cc {ROLES[s.cc].label}</span>}
+            {showEmails && s.link && (
+              <Link className="emailpill" to={s.link.to} target="_blank" rel="noopener noreferrer">{s.link.label} ↗</Link>
+            )}
             {showEmails && s.email && (
               <Link className="emailpill" to={s.email.to} target="_blank" rel="noopener noreferrer">✉ {s.email.label}</Link>
             )}

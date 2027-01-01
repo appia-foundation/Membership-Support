@@ -11,6 +11,8 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 ## In detail
 
+The member-facing guide to what happens next is [After you join](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/after-joining) on the membership and governance site.
+
 <details>
 <summary>
 

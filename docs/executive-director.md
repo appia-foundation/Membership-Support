@@ -16,7 +16,7 @@ Who does what when an organisation joins. Pick a role to see every step it owns.
 <Tabs queryString="role" className="role-tabs">
 <TabItem value="ed" label="ED roles and responsibilities" default>
 
-**The Executive Director owns the relationship** with prospects and members, and takes policy questions to the Steering Committee. The PM and PMO run the process and keep the ED informed.
+**The Executive Director owns the relationship** with prospects and members, and takes policy questions to the Steering Committee. The PM and PMO run the process. The ED is copied at each step, so he sees everything without having to chase it.
 
 <RoleSteps role="ed" />
 
@@ -36,7 +36,7 @@ The ED also takes any membership policy question to the Steering Committee. See 
 | The ED wants to know | Where to look | Who to ask |
 | --- | --- | --- |
 | Whether an organisation has applied | Automated message on submission (requested) | <span className="role role--pm">PM</span> |
-| Whether an agreement is fully executed | Automated message on closing (requested) | <span className="role role--pmo">PMO</span> |
+| Whether an agreement is fully executed | Automated message on full execution (requested) | <span className="role role--pm">PM</span> |
 | Where an application stands | The [HubSpot board for Appia](https://app.hubspot.com/contacts/8112310/objects/0-3/views/all/board?query=appia), or the weekly or fortnightly status report (both requested) | <span className="role role--pm">PM</span> |
 | What the agreement or Charter means, or a request for an exception | The [Membership Agreement](membership-agreement.md) | The governance and legal contact, through the <span className="role role--pm">PM</span> |
 | Membership policy | [Charter §6.7, Policies](membership-agreement.md#pc-6-7) and [Open questions](reference/open-questions.md) | Steering Committee |
@@ -90,11 +90,11 @@ What is automated today, and what has been requested so the ED is told of each s
 | Where | Why | What happens |
 | --- | --- | --- |
 | Between enquiry and application | Interest was expressed but no application was submitted | The PM follows up at 2 and 4 weeks |
-| The organisation's legal review | Their legal team reviews the agreement, and may ask for changes that cannot be made | The PM checks in after 1 week, then every 2 weeks. The ED contacts the sponsor at 5 weeks. |
+| The organisation's legal review | Their legal team reviews the agreement, and may ask for changes that cannot be made | The PM checks in after 1 week, and contacts the organisation's sponsor at 3 weeks. |
 | Signed outside LFX AutoJoin | The organisation used its own signing process, so nothing was recorded | The PMO obtains the signed document. The PM or PMO tells the ED. |
-| Waiting for countersignature | The request is missed | DocuSign reminder, then a personal reminder from the PM |
+| Waiting for countersignature | The DocuSign request is missed | DocuSign reminder. The PM sends a gentle reminder if the agreement is not fully executed after 2 weeks. |
 | Signed but not onboarded | The onboarding request went to the wrong contact | The PM sends the onboarding email the same day and follows up at day 5 and day 10 |
-| Joined but not taking part | Nobody followed up after access was granted | The ED checks in at 30 and 90 days |
+| Joined but not taking part | Nobody followed up after access was granted | The PM owns working group participation. The ED and the marketing team own marketing engagement. |
 
 </details>
 
@@ -112,10 +112,9 @@ Suggested targets for our side, for agreement at the January 2027 process meetin
 | Acknowledge an enquiry and send the joining pack | 2 working days | PM |
 | Validate an application | 2 working days from the notification | PM |
 | Send the agreement | 2 working days from validation | PMO |
-| Follow up an unsigned agreement | After 1 week, then every 2 weeks | PM |
-| Countersignature | 3 working days from the member's signature | Appia Chair |
+| Follow up an unsigned agreement | After 1 week. Contact the sponsor at 3 weeks. | PM |
+| Chase an agreement that is not fully executed | 2 weeks after the organisation signs | PM |
 | Onboarding email | Same working day the agreement is fully executed | PM |
-| Check-ins | 30 and 90 days after joining | ED |
 
 </details>
 

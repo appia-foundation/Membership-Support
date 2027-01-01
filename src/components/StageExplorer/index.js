@@ -1,51 +1,58 @@
-import React, {useState} from 'react';
+import React, {useEffect, useRef, useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
-import StepList, {RoleFilter} from '@site/src/components/StepList';
+import StepList from '@site/src/components/StepList';
 import {ROLES, STAGES, stagePath} from '@site/src/data/stages';
 import styles from './styles.module.css';
 
-// Home page: pick a stage, see who does what, open the stage page.
+// Home page: six stage cards. Clicking a card opens one large card with that stage's steps.
 export default function StageExplorer() {
-  const [sel, setSel] = useState(0);
-  const [filter, setFilter] = useState('all');
-  const s = STAGES[sel];
-  const count = (st) => st.steps.filter((x) => x.owner === filter).length;
+  const [sel, setSel] = useState(null);
+  const panel = useRef(null);
+  const s = sel === null ? null : STAGES[sel];
+  useEffect(() => {
+    if (sel !== null && panel.current) panel.current.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+  }, [sel]);
   return (
     <section id="joining" className={styles.explorer}>
-      <div className={styles.head}>
-        <h2>How an organisation joins</h2>
-        <RoleFilter filter={filter} setFilter={setFilter} />
-      </div>
-      <div className={styles.track} role="tablist" aria-label="Stages">
+      <p className={styles.hint}>Six stages, in order. Select a stage to see its steps, who owns each one and the email to use.</p>
+      <div className={styles.track}>
         {STAGES.map((st, i) => (
-          <button key={st.id} type="button" role="tab" aria-selected={sel === i}
-            className={clsx(styles.stage, sel === i && styles.stageOn, filter !== 'all' && count(st) === 0 && styles.stageDim)}
+          <button key={st.id} type="button" aria-expanded={sel === i} aria-controls="stage-panel"
+            className={clsx(styles.stage, sel === i && styles.stageOn)}
             style={{'--stage': `var(--stage-${Math.min(i + 1, 5)})`}}
-            onClick={() => setSel(i)}>
+            onClick={() => setSel(sel === i ? null : i)}>
             <span className={styles.stageNum}>Stage {i + 1}</span>
             <span className={styles.stageTitle}>{st.title}</span>
+            <span className={styles.stageGoal}>{st.goal}</span>
             <span className={styles.stageLead}>
               <span className={`role role--${st.lead}`}>{ROLES[st.lead].label}</span>
-              {filter !== 'all' && <span className={styles.count}>{count(st)} for {ROLES[filter].label}</span>}
+              <span className={styles.count}>{st.steps.length} steps</span>
+              <span className={styles.open}>{sel === i ? 'Close' : 'Show steps'}</span>
             </span>
           </button>
         ))}
       </div>
-      <div className={styles.panel} role="tabpanel" style={{'--stage': `var(--stage-${Math.min(sel + 1, 5)})`}}>
-        <div className={styles.panelHead}>
-          <div>
-            <h3>Stage {sel + 1}: {s.title}</h3>
-            <p>{s.goal}</p>
+      {s && (
+        <div id="stage-panel" ref={panel} className={styles.panel} style={{'--stage': `var(--stage-${Math.min(sel + 1, 5)})`}}>
+          <div className={styles.panelHead}>
+            <div>
+              <h2>Stage {sel + 1}: {s.title}</h2>
+              <p>{s.goal}</p>
+            </div>
+            <button type="button" className={styles.close} aria-label="Close" onClick={() => setSel(null)}>×</button>
           </div>
-          <Link className="button button--primary button--sm" to={stagePath(s.id)}>Open Stage {sel + 1} →</Link>
+          <div className={styles.facts}>
+            <span><strong>When:</strong> {s.when}</span>
+            <span><strong>Done when:</strong> {s.doneWhen}</span>
+          </div>
+          <StepList steps={s.steps} />
+          <div className={styles.panelFoot}>
+            <span className={styles.key}><span className="cctag">cc ED</span> the ED is copied for awareness; the step belongs to the role shown.</span>
+            <Link className="button button--primary button--sm" to={stagePath(s.id)}>More detail on Stage {sel + 1} →</Link>
+          </div>
         </div>
-        <div className={styles.facts}>
-          <span><strong>When:</strong> {s.when}</span>
-          <span><strong>Done when:</strong> {s.doneWhen}</span>
-        </div>
-        <StepList steps={s.steps} filter={filter} />
-      </div>
+      )}
     </section>
   );
 }

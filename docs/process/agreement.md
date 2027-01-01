@@ -37,8 +37,7 @@ The Membership Agreement takes effect when the Project countersigns it. The fee 
 | Time since the agreement was sent | Action | Who |
 | --- | --- | --- |
 | 1 week | Friendly [check-in](../emails/agreement-emails.md#a3-agreement-check-in) | PM |
-| 3 weeks | Second check-in. Ask what is holding it up. | PM |
-| 5 weeks | Raise it with the organisation's sponsor | Executive Director |
+| 3 weeks | Contact the organisation's sponsor. Ask what is holding it up. | PM |
 | 8 weeks | Agree whether to put it on hold or close it | All three |
 
 **[TO CONFIRM]** ([T9](../reference/open-questions.md#t9)) These intervals are proposals.

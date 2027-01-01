@@ -63,7 +63,7 @@ Thanks,
 
 ## P2. Joining pack
 
-**From:** PM  **To:** Prospect  **Cc:** ED, PMO
+**From:** PM or PMO  **To:** Prospect  **Cc:** ED
 **When:** Within 2 working days of the enquiry.
 
 <details>

@@ -249,3 +249,7 @@ article .theme-admonition-caution:first-of-type > div:first-child { margin-botto
 .rolefilter__chip { cursor: pointer; font: inherit; font-size: 0.8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.75rem; border-radius: 999px; border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); }
 .rolefilter__chip--on { border-color: var(--ifm-color-primary); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ifm-color-primary) 35%, transparent); }
 .rolefilter__dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; }
+
+.steplist__owners { display: inline-flex; gap: 0.25rem; flex: 0 0 auto; }
+.cctag { display: inline-block; margin-left: 0.45rem; padding: 0 0.45rem; border-radius: 999px; font-size: 0.7rem; font-weight: 700; white-space: nowrap; color: #16a34a; border: 1px solid #16a34a; }
+[data-theme='dark'] .cctag { color: #4ade80; border-color: #4ade80; }

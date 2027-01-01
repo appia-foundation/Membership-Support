@@ -20,6 +20,8 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 The Membership Agreement becomes effective when the Project countersigns it. Until then the organisation is not a member and cannot be given access.
 
+DocuSign handles the routing. Once the organisation has signed, the agreement goes to the Appia Chair, and where a Linux Foundation membership agreement is also needed it is signed in the same process. The ED and the PM are then notified that the agreement is fully executed. That notification was requested from the PMO on 21 December 2026 and is **[TO CONFIRM]** as in place ([T11](../reference/open-questions.md#t11)). If it has not arrived after 2 weeks, the PM sends a gentle reminder.
+
 Who signs which document is set out in [Stage 3: What is signed, and by whom](agreement.md#what-is-signed-and-by-whom). The order of the two countersignatures is still to be confirmed ([T8](../reference/open-questions.md#t8)).
 
 </details>
@@ -33,7 +35,7 @@ Who signs which document is set out in [Stage 3: What is signed, and by whom](ag
 
 | The Chair... | Notes |
 | --- | --- |
-| Countersigns within 3 working days | Proposed target |
+| Countersigns when DocuSign sends the agreement | DocuSign sends its own reminders |
 | Is covered by the Vice Chair during the Chair's absence | The Chairperson may delegate responsibilities ([Charter §6.2](../membership-agreement.md#pc-6-2)). **[TO CONFIRM that the delegation is recorded.]** ([T8](../reference/open-questions.md#t8)) |
 | Raises any concern about an organisation before signing | With the Executive Director |
 

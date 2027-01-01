@@ -75,7 +75,7 @@ HubSpot holds the registration submissions. The registration form has failed for
 | --- | --- | --- |
 | 5 | [Reminder 1](../emails/onboarding-emails.md#o2-reminder-1-day-5) | PM |
 | 10 | [Reminder 2](../emails/onboarding-emails.md#o3-reminder-2-day-10) | PM |
-| After that | Personal contact. Check the emails are going to the right person. | Executive Director |
+| After that | Personal contact. Check the emails are going to the right person. | PM, copying the ED |
 
 </details>
 

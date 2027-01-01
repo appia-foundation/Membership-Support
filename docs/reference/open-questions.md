@@ -27,7 +27,7 @@ Every item in this guide marked **TO CONFIRM**, with an identifier so other page
 | <span id="t4">T4</span> | Which application link do we use everywhere? | Resolved 19 December 2026: the AutoJoin link, https://join.appiafoundation.org/. It redirects to the LFX enrolment address, so both reach the same application. | PM |
 | <span id="t5">T5</span> | Which registration form do we use? One has failed for several people. | One working form | PM |
 | <span id="t6">T6</span> | How do new HubSpot registrations reach the PM? | | PMO |
-| <span id="t7">T7</span> | Who announces a new member to the Steering Committee? | Executive Director | Executive Director |
+| <span id="t7">T7</span> | Who announces a new member to the Steering Committee? | Resolved 1 January 2027: the PM, copying the ED. | PM |
 | <span id="t8">T8</span> | Who can countersign when the Chair is away, and in what order are the two agreements countersigned? | The Vice Chair countersigns during the Chair's absence. To record: the delegation, and the order of the two signatures. | Chair, PMO |
 | <span id="t9">T9</span> | Are the service levels and follow-up intervals right? | As on the [ED roles and responsibilities](../executive-director.md) page | All three |
 | <span id="t11">T11</span> | Can the ED have HubSpot access, notifications and a status report? | Requested from the PMO on 21 December 2026. Pending: who administers HubSpot, and a data processing agreement for access. | PMO |

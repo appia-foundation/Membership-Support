@@ -5,7 +5,7 @@ title: Onboarding Emails
 
 ## O1. Welcome and onboarding request
 
-**From:** PM  **To:** Member project contact  **Cc:** ED, PMO
+**From:** PM  **To:** Authorised signatory  **Cc:** ED, PMO
 **When:** The same working day the agreement is fully executed.
 
 <details>
@@ -93,7 +93,7 @@ Regards,
 
 ## O4. Steering Committee notification
 
-**From:** ED  **To:** Steering Committee list  **Cc:** PM
+**From:** PM  **To:** Steering Committee list  **Cc:** ED
 
 <details>
 <summary>Show the email</summary>
@@ -107,14 +107,14 @@ I'm pleased to let you know that [Organisation] has joined the Appia Foundation 
 - Project lead: [name]
 - Primary contact: [name]
 
-[PM] is onboarding them now. Please do not share the news outside the Steering Committee until we have confirmed publicity permission with [Organisation].
+We are onboarding them now. Please do not share the news outside the Steering Committee until we have confirmed publicity permission with [Organisation].
 
 Thanks,
-[ED]
+[PM]
 
 </details>
 
-**Short form** (as used in recent announcements to a Steering Committee list): "I am pleased to announce that [Organisation] has joined [Appia] as a [level] member. The onboarding of their members is now underway." Sent by [PM] where the Executive Director is away. **[TO CONFIRM who sends it.]** ([T7](../reference/open-questions.md#t7))
+**Short form** (as used in recent announcements to a Steering Committee list): "I am pleased to announce that [Organisation] has joined [Appia] as a [level] member. The onboarding of their members is now underway."
 
 ## O5. Marketing notification
 

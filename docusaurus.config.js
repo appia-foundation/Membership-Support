@@ -9,7 +9,7 @@ const ICON_COLOUR = 'img/Appia-logo_icon-color.svg';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Appia Foundation: Membership Support',
+  title: 'Appia Foundation: How an organisation joins',
   tagline: 'How an organisation joins the Appia Foundation, from first enquiry to onboarded member',
   favicon: ICON_COLOUR,
 
@@ -49,8 +49,8 @@ const config = {
       tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
       colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
       navbar: {
-        title: 'Membership Support',
-        logo: { alt: 'Appia Membership Support home', src: ICON_WHITE },
+        title: 'How an organisation joins',
+        logo: { alt: 'How an organisation joins: home', src: ICON_WHITE },
         items: [
           { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
           { to: '/docs/executive-director', label: 'ED, PM and PMO Roles', position: 'left' },

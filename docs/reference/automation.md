@@ -62,9 +62,9 @@ Proposals only. None is built. "Draft" means an email prepared for a person to r
 | [1. Enquiry](../process/enquiry.md) | Manual | Create the tracker row when the [introduction](../emails/prospect-emails.md#p0-introduction-to-the-pm) is sent. Draft the [joining pack](../emails/prospect-emails.md#p2-joining-pack), and follow-ups at 2 and 4 weeks. | Scheduled mailbox check |
 | [2. Application](../process/application.md) | Manual validation | Daily list of new or unclaimed submissions, with the validation checklist pre-filled | Scheduled mailbox check |
 | [3. Agreement](../process/agreement.md) | Emailed request, manual check-ins | A HubSpot stage change triggers the DocuSign envelope. DocuSign reminders to the signatory. Check-in emails drafted at 1 and 3 weeks. | PMO, scheduled mailbox check |
-| [4. Countersignature](../process/countersignature.md) | DocuSign reminder, manual confirmation | Alert the PM if unsigned after 3 working days. DocuSign completion updates the HubSpot stage. | PMO |
+| [4. Countersignature](../process/countersignature.md) | DocuSign reminder, manual confirmation | Alert the PM if not fully executed after 2 weeks. DocuSign completion updates the HubSpot stage. | PMO |
 | [5. Onboarding](../process/onboarding.md) | Manual | Draft the [welcome email](../emails/onboarding-emails.md#o1-welcome-and-onboarding-request) and the Steering Committee and marketing notifications on full execution. A GitHub workflow invites each registered username. | PMO, PM, Linux Foundation IT |
-| [6. After joining](../process/after-joining.md) | Manual | Calendar reminders at 30 and 90 days, with the [check-in email](../emails/onboarding-emails.md#o7-30-day-check-in) drafted | Scheduled task |
+| [6. After joining](../process/after-joining.md) | Manual | A prompt to the PM when a new person registers for a working group | PM |
 
 ## Keep manual
 
