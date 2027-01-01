@@ -62,7 +62,7 @@ I wanted to check in on your onboarding. We are still waiting for:
 
 [Delete any items already received.]
 
-Once the registration forms are in, we can set up access straight away. Happy to talk anything through.
+Once the registration forms are in, we can set up access straight away. The steps for each person are in [After you join](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/after-joining). Happy to talk anything through.
 
 Regards,
 [PM]
@@ -251,7 +251,7 @@ Regards,
 
 Hi [Name],
 
-[If the person works for the member: The simplest route is to add them as part of your team. Please ask them to complete the registration form: [link], using their [Organisation] email address. All their contributions will be subject to the membership terms.]
+[If the person works for the member: The simplest route is to add them as part of your team. Please ask them to complete the registration form: [link], using their [Organisation] email address. All their contributions will be subject to the membership terms. The steps are in [After you join](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/after-joining).]
 
 [If the person is an outside guest: That is fine. We need to tell the meeting attendees that a non-member will be joining and which company they are from. The Steering Committee's policy is that non-members can join [number] meetings before they need to become members. **[TO CONFIRM: confirm the current policy.]**]
 

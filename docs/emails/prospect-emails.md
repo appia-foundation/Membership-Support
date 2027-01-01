@@ -115,6 +115,8 @@ Hi [Name],
 
 I wanted to check in on [Organisation]'s plans for joining the Appia Foundation. Is there anything we can help with, for example a call with your legal or procurement team, or more background for your internal discussions?
 
+If it is useful for those discussions, our member guide covers [why organisations join](https://appia-foundation.github.io/membership_and_governance/docs/discover/why-join), the [membership levels and fees](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/membership-levels) and the [agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement).
+
 When you are ready, the online application is here: https://join.appiafoundation.org/
 
 Kind regards,
@@ -139,9 +141,9 @@ Thank you for applying to join the Appia Foundation as a [level] member. We have
 **What happens next**
 
 1. [PMO] will send the Membership Agreement to [signatory name] by DocuSign [today / within two working days]. Please look out for it, including in spam.
-2. Your signatory reviews and signs. As a reminder, the agreement is signed as is.
+2. Your signatory reviews and signs. As a reminder, the agreement is signed as is. There are three areas to sign: [Walk through the agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement/what-you-sign).
 3. Once you have signed, our Steering Committee Chair countersigns, and we will confirm when the agreement is in force.
-4. We then start onboarding straight away.
+4. We then start onboarding straight away. What that involves: [After you join](https://appia-foundation.github.io/membership_and_governance/docs/onboarding/after-joining).
 
 **Please note:** organisations' internal legal reviews can take some time, so we will check in with you periodically. If anything is holding things up, tell us and we will help where we can.
 

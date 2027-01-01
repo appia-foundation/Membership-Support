@@ -13,7 +13,7 @@ const GO_TO = [
   {label: 'ED, PM and PMO roles', to: '/docs/executive-director'},
   {label: 'Process overview', to: '/docs/process/overview'},
   {label: 'Email templates', to: '/docs/emails'},
-  {label: 'Membership Agreement', to: '/docs/membership-agreement'},
+  {label: 'Membership Agreement ↗', to: 'https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement', external: true},
   {label: 'Levels and fees', to: '/docs/reference/membership-levels'},
   {label: 'FAQ', to: '/docs/reference/faq'},
   {label: 'Open questions', to: '/docs/reference/open-questions'},
@@ -44,7 +44,7 @@ function GoTo() {
       <ol className={styles.tocList}>
         {GO_TO.map((t, i) => (
           <li key={t.to}>
-            <Link to={t.to} className={styles.tocLink} style={{'--c': 'var(--stage-3)'}}>
+            <Link to={t.to} className={styles.tocLink} style={{'--c': 'var(--stage-3)'}} {...(t.external ? {target: '_blank', rel: 'noopener noreferrer'} : {})}>
               <span className={styles.tocNum}>{i + 1}</span>
               <span>{t.label}</span>
             </Link>

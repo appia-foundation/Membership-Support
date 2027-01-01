@@ -2,9 +2,9 @@
 // overview board, the panel at the top of each stage page and the role tables
 // are all drawn from this file. Edit a step here and every view updates.
 
-const P = '/docs/emails/prospect-emails';
-const A = '/docs/emails/agreement-emails';
-const O = '/docs/emails/onboarding-emails';
+const P = '/docs/emails';
+const A = '/docs/emails';
+const O = '/docs/emails';
 
 // The member-facing guide. Stages link to it instead of repeating it.
 export const GOV = 'https://appia-foundation.github.io/membership_and_governance/docs';

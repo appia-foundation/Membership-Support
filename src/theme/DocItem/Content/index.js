@@ -2,39 +2,7 @@ import React, {useEffect} from 'react';
 import {useLocation} from '@docusaurus/router';
 import Admonition from '@theme/Admonition';
 import Content from '@theme-original/DocItem/Content';
-
-function toPlain(node) {
-  if (node.tagName === 'UL' || node.tagName === 'OL') {
-    return Array.from(node.children).map((li) => `- ${toPlain(li)}`).join('\n');
-  }
-  const clone = node.cloneNode(true);
-  clone.querySelectorAll('a').forEach((a) => {
-    const text = a.textContent.trim();
-    const href = a.getAttribute('href') || '';
-    a.replaceWith(/^https?:/.test(href) && text !== href ? `${text} (${href})` : text);
-  });
-  return clone.textContent.trim();
-}
-
-async function copy(html, text, button) {
-  const original = button.dataset.label;
-  try {
-    if (html && navigator.clipboard && window.ClipboardItem) {
-      await navigator.clipboard.write([
-        new ClipboardItem({
-          'text/html': new Blob([html], {type: 'text/html'}),
-          'text/plain': new Blob([text], {type: 'text/plain'}),
-        }),
-      ]);
-    } else {
-      await navigator.clipboard.writeText(text);
-    }
-    button.textContent = 'Copied ✓';
-  } catch (e) {
-    button.textContent = 'Copy failed. Select the text instead.';
-  }
-  setTimeout(() => { button.textContent = original; }, 2000);
-}
+import {toPlain, copy} from '@site/src/utils/emailCopy';
 
 function makeButton(label, onClick, primary) {
   const b = document.createElement('button');

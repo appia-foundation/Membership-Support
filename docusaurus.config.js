@@ -70,7 +70,7 @@ const config = {
               { label: 'About this guide', to: '/docs/getting-started' },
               { label: 'ED, PM and PMO roles', to: '/docs/executive-director' },
               { label: 'The joining process', to: '/docs/process/overview' },
-              { label: 'Membership Agreement', to: '/docs/membership-agreement' },
+              { label: 'Membership Agreement', href: 'https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement' },
               { label: 'Email templates', to: '/docs/emails' },
             ],
           },

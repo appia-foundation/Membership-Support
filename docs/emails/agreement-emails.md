@@ -73,7 +73,7 @@ Hi [Name],
 
 I wanted to check on the Appia Membership Agreement we sent on [date]. Is it with your legal team, or is there anything we can help with?
 
-We are happy to arrange a short call to go through the agreement and answer questions. As a reminder, it is signed as is, so there is no need to prepare comments.
+We are happy to arrange a short call to go through the agreement and answer questions. As a reminder, it is signed as is, so there is no need to prepare comments. For your legal team: [Understanding the agreement](https://appia-foundation.github.io/membership_and_governance/docs/membership-agreement) and the [FAQ](https://appia-foundation.github.io/membership_and_governance/docs/reference/faq).
 
 Kind regards,
 [PM]
